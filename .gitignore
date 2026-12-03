@@ -1,21 +1,23 @@
 # Angular specific
-/dist/
-/out-tsc/
-/tmp/
-/coverage/
-/e2e/test-output/
-/.angular/
+*/dist/
+*/out-tsc/
+*/tmp/
+*/coverage/
+*/e2e/test-output/
+*/.angular/
+*/.vscode/
 .angular/
 
 # Node modules and dependency files
-/node_modules/
+*/node_modules/
+package-lock.json
 
 # Environment files
-/.env
+*/.env
 
 # Angular CLI and build artefacts
-/.angular-cli.json
-/.ng/
+*/.angular-cli.json
+*/.ng/
 
 # TypeScript cache
 *.tsbuildinfo
@@ -24,3 +26,7 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+*.db
+
+*/logs/
