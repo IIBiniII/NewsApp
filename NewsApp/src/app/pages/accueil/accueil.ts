@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, OnInit, signal } from '@angular/core';
 import { Card } from '../../components/card/card';
 
 @Component({
@@ -9,18 +9,23 @@ import { Card } from '../../components/card/card';
 })
 
 
-export class Accueil {}
+export class Accueil implements OnInit {
+  news = signal<any[]>([]);
 
-try{
-  const response = await fetch("http://localhost:8002/news");
-  
-  if (!response.ok) {
-      throw new Error(`Erreur HTTP : ${response.status}`);
+  async ngOnInit() {
+    try {
+      const response = await fetch('http://localhost:8002/news/tri');
+
+      if (!response.ok) {
+        throw new Error(`Erreur HTTP : ${response.status}`);
+      }
+
+      const data = await response.json();
+      console.log(data);
+      this.news.set(data);
+    } catch (error) {
+      console.error('Erreur lors de la récupération des news :', error);
+    }
   }
-  
-  const news = await response.json();
-  console.log(news);
-
-}catch{
-  console.log("Erreur")
 }
+

@@ -32,14 +32,31 @@ async function startServer() {
 
 app.get('/news', async (req, res) => { 
     const news = await main();
-    const feed = await getNews();
+    // const feed = await getNews();
 
-    await saveInfos(feed);
+    // await saveInfos(feed);
     if (news) {
         res.json(news);
     } else {
         res.status(500).json({ error: "Impossible de récupérer les news" });
     }
+});
+
+app.get('/news/tri', async (req, res) => { 
+  const news = await testChat();
+  const newsBd = await main();
+
+  const bdMap = new Map(newsBd.map(item => [item.id, item]));
+
+  const newsFusionnees = news.map(item => ({
+    ...item,
+    ...bdMap.get(item.id)
+  }));
+  if (news) {
+      res.json(newsFusionnees);
+  } else {
+      res.status(500).json({ error: "Impossible de récupérer les news" });
+  }
 });
 
 
@@ -276,22 +293,20 @@ Règles :
     .sort((a, b) => b.score - a.score);
 
     const mapSujets = new Map();
-
     for (const article of tableauTrie) {
         const cle = article.sujet_cle.toLowerCase().trim();
 
         if (!mapSujets.has(cle)) {
-            mapSujets.set(cle, {
-                ...article,
-                doublons_ids: [] 
-            });
+          mapSujets.set(cle, {
+            ...article,
+            doublons_ids: [] 
+          });
         } else {
             mapSujets.get(cle).doublons_ids.push(article.id);
         }
     }
-
-    
-    console.log(Array.from(mapSujets.values()));
+    // console.log(Array.from(mapSujets.values()));
+    return tableauTrie;
 
 }
 
