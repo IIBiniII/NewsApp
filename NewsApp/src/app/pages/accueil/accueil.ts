@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { Card } from '../../components/card/card';
 
 @Component({
   selector: 'app-accueil',
-  imports: [],
+  imports: [Card],
   templateUrl: './accueil.html',
   styleUrl: './accueil.css',
 })
@@ -10,11 +11,16 @@ import { Component } from '@angular/core';
 
 export class Accueil {}
 
-const response = await fetch("http://localhost:8002/news");
+try{
+  const response = await fetch("http://localhost:8002/news");
+  
+  if (!response.ok) {
+      throw new Error(`Erreur HTTP : ${response.status}`);
+  }
+  
+  const news = await response.json();
+  console.log(news);
 
-if (!response.ok) {
-    throw new Error(`Erreur HTTP : ${response.status}`);
+}catch{
+  console.log("Erreur")
 }
-
-const news = await response.json();
-console.log(news);

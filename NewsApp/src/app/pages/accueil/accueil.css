@@ -1,0 +1,21 @@
+.content{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    max-height: max-content;
+}   
+
+ul{
+    display: flex;
+    flex-direction: row;
+    z-index: 0;
+    gap: -10px ;
+
+}
+
+ul>li:hover {
+    z-index: 10;
+    background-color: blue;
+
+}
