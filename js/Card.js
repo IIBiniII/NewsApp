@@ -16,7 +16,9 @@ class Card extends HTMLElement {
             background: white;
             min-width:300px;
             width:300px;
-            height:500px;
+            min-height:500px;
+            height:fit-content;
+
             margin-top:25px;
             margin-left:25px;
             }

@@ -2,7 +2,7 @@ let lastCategorie = null;
 
 document.addEventListener("DOMContentLoaded", async () => {
     const news = await lireJson();
-    const categorieUniques = [...new Set(news.articles.map(u => u.categorie))];
+    const categorieUniques = [...new Set(news?.articles.map(u => u.categorie))];
     const catDivs = document.getElementById("categories");
     const cardsDiv = document.getElementById("cards");
     const dateSpan = document.getElementById("date");
