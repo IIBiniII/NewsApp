@@ -15,11 +15,12 @@ class Button extends HTMLElement {
                 border: 1px solid #e60000ff;
                 border-radius: 8px;
                 background: white;
-                min-width: 300px;
                 width: 300px;
+                max-width: 100%;
+                min-width: 0;
                 height: 150px;
-                margin-top: 25px;
-                margin-left: 25px;
+                margin: 12px;
+                box-sizing: border-box;
                 transition: background-color 0.2s, color 0.2s;
             }
 

@@ -1,14 +1,20 @@
 body{
     background-color: rgb(255, 252, 252);
+    margin: 0;
+    padding: 0 12px;
+    box-sizing: border-box;
 }
 
 #categories{
     display: flex;
-    
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 #cards{
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 h1 {

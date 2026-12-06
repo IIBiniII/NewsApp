@@ -20,11 +20,11 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         categorie.addEventListener("click", () => {
             if (cat === lastCategorie) {
-                cardsDiv.classList.toggle("hide");
+                cardsDiv.innerHTML = ""
+                lastCategorie=null;
                 return;
             }
 
-            cardsDiv.classList.remove("hide");
             cardsDiv.innerHTML = "";
 
             news.articles
