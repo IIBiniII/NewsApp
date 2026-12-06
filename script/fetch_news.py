@@ -298,7 +298,7 @@ def nettoyer_texte(texte: str) -> str:
 
 def extraire_date_locale(entry: dict, fuseau_local: ZoneInfo) -> datetime | None:
     # feedparser fournit `published_parsed` en UTC (time.struct_time)
-    struct_time = entry.get("published_parsed")
+    struct_time = entry.get("published_parsed") or entry.get("updated_parsed")
     if not struct_time:
         return None
 
@@ -568,9 +568,11 @@ if __name__ == "__main__":
                 for item in raw
             ]
 
-        if len(articles) >= 2:
-            textes = [construire_texte_embedding(a) for a in articles]
-            paires = trouver_proches_par_embedding(textes, seuil=0.85)
+        if len(articles) >= 1:
+            paires: list[tuple[int, int, float]] = []
+            if len(articles) >= 2:
+                textes = [construire_texte_embedding(a) for a in articles]
+                paires = trouver_proches_par_embedding(textes, seuil=0.85)
 
             llm = ChatGoogleGenerativeAI(
                 model="gemini-3.5-flash-lite",
@@ -582,7 +584,7 @@ if __name__ == "__main__":
                 articles=articles,
                 llm=llm,
                 paires=paires,
-                taille_lot=12,
+                taille_lot=20,
                 pause_secondes=1.5,
             )
 
