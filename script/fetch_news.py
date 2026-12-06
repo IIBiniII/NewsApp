@@ -7,6 +7,7 @@ from dataclasses import asdict, dataclass
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
+from typing import Callable, TypeVar
 from zoneinfo import ZoneInfo
 
 import feedparser
@@ -209,6 +210,37 @@ def trouver_articles_proches(
 
 
 # ---------------------------------------------------------------------------
+# Réessai des appels LLM
+# ---------------------------------------------------------------------------
+
+T = TypeVar("T")
+
+
+def appeler_avec_reessai(
+    fonction: Callable[..., T],
+    *args,
+    tentatives_max: int = 5,
+    delai_initial: float = 5.0,
+    facteur: float = 2.0,
+    **kwargs,
+) -> T:
+    """Appelle `fonction` et réessaie avec un backoff exponentiel en cas d'échec."""
+    delai = delai_initial
+    for tentative in range(1, tentatives_max + 1):
+        try:
+            return fonction(*args, **kwargs)
+        except Exception as erreur:
+            if tentative == tentatives_max:
+                raise
+            print(
+                f"Échec de l'appel LLM (tentative {tentative}/{tentatives_max}) : "
+                f"{erreur}. Nouvelle tentative dans {delai:.0f}s..."
+            )
+            time.sleep(delai)
+            delai *= facteur
+
+
+# ---------------------------------------------------------------------------
 # Similarité par embeddings
 # ---------------------------------------------------------------------------
 
@@ -241,7 +273,7 @@ def trouver_proches_par_embedding(
         api_key=api_key,
         output_dimensionality=768,  # 768, 1536 ou 3072 : plus léger à stocker/comparer
     )
-    vecteurs = embeddings_model.embed_documents(textes)
+    vecteurs = appeler_avec_reessai(embeddings_model.embed_documents, textes)
 
     resultats: list[tuple[int, int, float]] = []
     for i in range(len(vecteurs)):
@@ -408,7 +440,9 @@ def traiter_par_lots(
             print(f"=== Lot {debut // taille_lot + 1} ===")
             print(prompt)
         else:
-            reponse: LotArticlesAnalyse = structured_llm.invoke(prompt)
+            reponse: LotArticlesAnalyse = appeler_avec_reessai(
+                structured_llm.invoke, prompt
+            )
             resultats.extend(reponse.articles)
 
         if fin < len(articles) and pause_secondes > 0:
