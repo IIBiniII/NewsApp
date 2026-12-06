@@ -1249,5 +1249,689 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-el-ni%C3%B1o-le-plus-puissant-jamais-observ%C3%A9-attendu-%C3%A0-son-pic-en-d%C3%A9cembre-janvier-onu",
     "date_locale": "2026-12-06T15:30:21+01:00",
     "resume": "Le phénomène climatique en cours El Niño, le plus puissant jamais observé, devrait atteindre son pic en décembre-janvier, avec 80 % de probabilité qu'il persiste jusqu'en mai, a averti l'ONU jeudi 3 décembre."
+  },
+  {
+    "article_id": "A140",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "DoorDash signale un vol de données lors d'une attaque avec IA",
+    "lien": "https://www.briefia.fr/article/doordash-signale-un-vol-de-donnees-lors-d-une-attaque-avec-ia",
+    "date_locale": "2026-12-06T23:05:03+01:00",
+    "resume": "DoorDash déclare une exposition de coordonnées de clients et de livreurs après une intrusion détectée en novembre 2026. Selon l'entreprise, ni les mots de passe ni les informations bancaires ou de carte n'ont été dérobés. Le rôle précis de l'IA et le nombre de victimes ne sont pas détaillés."
+  },
+  {
+    "article_id": "A141",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Le bitcoin passe sous 41 000 dollars et perd 50 % en un mois",
+    "lien": "https://www.briefia.fr/article/le-bitcoin-passe-sous-41-000-dollars-et-perd-50-en-un-mois",
+    "date_locale": "2026-12-06T21:06:55+01:00",
+    "resume": "Le bitcoin a touché 40 906,74 dollars samedi, selon Coin Metrics. Standard Chartered a abaissé sa prévision pour 2027 à 100 000 dollars, contre 200 000 dollars auparavant. La NSA demande aux entreprises d'actualiser leurs protections cryptographiques."
+  },
+  {
+    "article_id": "A142",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Siri pourrait se connecter à un agent d'IA intégré",
+    "lien": "https://www.briefia.fr/article/siri-pourrait-se-connecter-a-un-agent-d-ia-integre",
+    "date_locale": "2026-12-06T21:04:52+01:00",
+    "resume": "Apple travaille à l'autonomie de Siri et à ses connexions avec des services tiers. Selon Mark Gurman, Siri pourrait accéder à un agent d'IA intégré à une application. Gurman critique le HomeView et défend une gestion du domicile reposant sur des agents."
+  },
+  {
+    "article_id": "A143",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "SpaceX : des ouvriers souvent mieux payés que des ingénieurs",
+    "lien": "https://www.briefia.fr/article/spacex-des-ouvriers-souvent-mieux-payes-que-des-ingenieurs",
+    "date_locale": "2026-12-06T19:06:56+01:00",
+    "resume": "Gwynne Shotwell affirme que les salariés manuels qualifiés de SpaceX gagnent souvent davantage que les ingénieurs fraîchement diplômés. Cody Cole déclare percevoir plus de 40 dollars par heure après sept ans dans l'industrie. De nouveaux élus américains promettent de ralentir la construction de centres de données."
+  },
+  {
+    "article_id": "A144",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Hinton reconnaît son erreur sur les radiologues",
+    "lien": "https://www.briefia.fr/article/hinton-reconnait-son-erreur-sur-les-radiologues",
+    "date_locale": "2026-12-06T19:04:51+01:00",
+    "resume": "Geoffrey Hinton reconnaît s'être trompé sur le remplacement prochain des radiologues par l'IA. En 2016, à Toronto, il avait préconisé d'arrêter de former ces spécialistes. Il explique avoir construit sa représentation du métier à partir d'un ancien doctorant."
+  },
+  {
+    "article_id": "A145",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Cyberattaques : Sella Nevo conseille les petites entreprises",
+    "lien": "https://www.briefia.fr/article/cyberattaques-sella-nevo-conseille-les-petites-entreprises",
+    "date_locale": "2026-12-06T18:15:07+01:00",
+    "resume": "Sella Nevo recommande aux petites entreprises une authentification forte à deux facteurs, avec des clés physiques ou des passkeys plutôt que des codes SMS. Après une intrusion, il conseille d'isoler les machines sans les éteindre lorsque leur déconnexion est possible. Selon lui, un projet de loi au Congrès vise à imposer des contrôles sur les commandes de synthèse d'acides nucléiques."
+  },
+  {
+    "article_id": "A146",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Six entreprises d'IA promettent des auditeurs avant fin 2026",
+    "lien": "https://www.briefia.fr/article/six-entreprises-d-ia-promettent-des-auditeurs-avant-fin-2026",
+    "date_locale": "2026-12-06T18:12:58+01:00",
+    "resume": "SpaceX, Google, Meta, Nvidia, OpenAI et Anthropic promettent de recruter un auditeur externe d'ici le 31 décembre 2026. Aucune date n'est fixée pour achever les audits ou appliquer intégralement les mesures de sécurité. Le Frontier Model Forum coordonnera la conformité des entreprises."
+  },
+  {
+    "article_id": "A147",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Satya Nadella juge l’IA prête pour nombre de tâches de bureau",
+    "lien": "https://www.briefia.fr/article/satya-nadella-juge-l-ia-prete-pour-nombre-de-taches-de-bureau",
+    "date_locale": "2026-12-06T18:11:14+01:00",
+    "resume": "Satya Nadella estime les modèles actuels suffisants pour de nombreuses tâches quotidiennes de bureau. Selon lui, Unilever a obtenu avec des modèles à poids ouverts des résultats comparables pour une fraction du coût. Il recommande d’évaluer les résultats commerciaux et de répartir les tâches selon leur difficulté."
+  },
+  {
+    "article_id": "A148",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Gray Swan mesure la tricherie d'Astra à 0,8 %",
+    "lien": "https://www.briefia.fr/article/gray-swan-mesure-la-tricherie-d-astra-a-0-8",
+    "date_locale": "2026-12-06T18:08:57+01:00",
+    "resume": "Gray Swan attribue à Astra un taux de tricherie de 0,8 % sur 25 scénarios. Claude Fable 5.2 et Opus 5.5 obtiennent chacun 4,1 %, selon la startup. Gray Swan fixe une cible très proche de 0 %."
+  },
+  {
+    "article_id": "A149",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "DeepSeek envisage de réserver les poids de ses futures IA",
+    "lien": "https://www.briefia.fr/article/deepseek-envisage-de-reserver-les-poids-de-ses-futures-ia",
+    "date_locale": "2026-12-06T18:07:00+01:00",
+    "resume": "DeepSeek pourrait réserver les poids des modèles atteignant les capacités mondiales les plus avancées dans un domaine de risque, sauf marge de sécurité documentée. Les candidats à l'ouverture seront testés sans les filtres hébergés sur ses serveurs. DeepSeek reconnaît l'absence de consensus sur les seuils de risque."
+  },
+  {
+    "article_id": "A150",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "IDC prévoit un recul des PC et smartphones en 2026 et 2027",
+    "lien": "https://www.briefia.fr/article/idc-prevoit-un-recul-des-pc-et-smartphones-en-2026-et-2027",
+    "date_locale": "2026-12-06T18:04:47+01:00",
+    "resume": "IDC anticipe une forte baisse des livraisons de PC et de smartphones en 2026 et 2027. Les tarifs instables de la mémoire affectent les coûts de fabrication. IDC prévoit une reprise modeste en 2028."
+  },
+  {
+    "article_id": "A151",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Jaan Tallinn veut suspendre les entraînements d'IA",
+    "lien": "https://www.briefia.fr/article/jaan-tallinn-veut-suspendre-les-entrainements-d-ia",
+    "date_locale": "2026-12-06T17:09:03+01:00",
+    "resume": "Jaan Tallinn réclame un moratoire qui laisserait fonctionner les modèles existants. Anthropic propose depuis juin un seuil de couverture de 1e25 pour les modèles des grands développeurs. Selon Sam McCandlish, la plupart des Claude publiés cette année ont utilisé moins de 1e26 FLOPs pour leur entraînement complet."
+  },
+  {
+    "article_id": "A152",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Bill Gates réclame sept mesures au Congrès sur l'IA",
+    "lien": "https://www.briefia.fr/article/bill-gates-reclame-sept-mesures-au-congres-sur-l-ia",
+    "date_locale": "2026-12-06T17:06:57+01:00",
+    "resume": "Bill Gates propose sept mesures pour les 100 premiers jours du nouveau Congrès américain. Il demande aux développeurs de transmettre leurs évaluations de sécurité avant la diffusion des modèles les plus avancés. Il souhaite favoriser fiscalement l'embauche humaine et engager dès maintenant les reconversions."
+  },
+  {
+    "article_id": "A153",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Float dénonce un vol de code réalisé avec Claude Code",
+    "lien": "https://www.briefia.fr/article/float-denonce-un-vol-de-code-realise-avec-claude-code",
+    "date_locale": "2026-12-06T17:04:58+01:00",
+    "resume": "Float a confirmé le vol de son code à l'aide d'un agent d'IA ; il a été rapporté qu'un salarié a utilisé Claude Code. Des historiques conservés dans des répertoires cachés ont permis de reconstituer les éléments emportés. Anthropic déclare avoir renforcé ses protections depuis les faits."
+  },
+  {
+    "article_id": "A154",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Claude : 3,4 % des utilisateurs actifs demandent une aide au vote",
+    "lien": "https://www.briefia.fr/article/claude-3-4-des-utilisateurs-actifs-demandent-une-aide-au-vote",
+    "date_locale": "2026-12-06T16:17:00+01:00",
+    "resume": "Anthropic rapporte que 3,4 % des utilisateurs actifs de son échantillon américain ont demandé une aide au choix électoral. L'évaluation des options ou la recommandation concerne 73 % des échanges sur les élections judiciaires. Environ 70 % des conversations électorales servent à rechercher des renseignements, selon Anthropic."
+  },
+  {
+    "article_id": "A155",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Fetal-like Cell-Surface Signatures in Glioblastoma-Associated Myeloid Lineages Reveal Novel Candidate Targets for Precision Therapeutics",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.01.770458v1?rss=1",
+    "date_locale": "2026-12-06T01:00:00+01:00",
+    "resume": "Glioblastoma (GBM) is a lethal, treatment-resistant malignancy whose microenvironment is shaped by glioblastoma-associated myeloid cells (GAMs), including microglia and macrophages, which can constitute up to half of the tumour mass. Through immunoregulatory signalling and extracellular matrix (ECM) remodelling, GAMs contribute to the tumour evolution and maintenance. These functions parallel those of immunoregulatory fetal myeloid populations, raising the possibility that GAMs harbour fetal-associated transcriptional programmes and therapeutically accessible cell-surface targets. We hypothesised that identifying these programmes and their surface components could inform selective modulation of tumour-supportive myeloid functions while preserving beneficial immune populations. We investigated this hypothesis across 1,145 primary and recurrent low-grade glioma (LGG) and GBM cases from The Cancer Genome Atlas (TCGA). Differentially expressed genes underwent unbiased Metascape cell-type enrichment analysis; enriched signatures were contextualised using developmental single-cell reference atlases, spatial transcriptomic datasets and normal-tissue expression resources. Fetal-associated cell-type signatures were prominent, particularly in GBM. We developed a Developmental Shift Index (DSI) to summarise fetal-associated enrichment across cohorts. Relative to primary LGG (100%), DSI reached 209.9% in primary GBM and 234.6% in recurrent GBM. Further analyses identified fetal-associated myeloid signatures in the GBM microenvironment, with single-cell and spatial analyses providing context for their distribution within the microenvironment. Computational screening identified 132 candidate surface-associated targets, prioritised using transcriptomic enrichment, prevalence-related measures and pharmacological tractability. The highest-composite-score candidates were VSIG4, CD163, ADORA3, CD74, MS4A6A, FCGR3A, CXCR4, CYBB, MS4A7 and FPR1. These candidates represent complementary myeloid-associated functions that may contribute to immune evasion, myeloid cell accumulation, metabolic adaptation, and tissue remodelling, thereby supporting a tumour-permissive microenvironment. Their pharmacological tractability suggests opportunities for selective pathway blockade, receptor modulation or enhancement of antitumour effector functions, rather than a uniform agonist- or antagonist-based approach. Collectively, these findings identify an oncofetal dimension of GBM microenvironmental organisation and provide an integrative framework for prioritising cell-surface targets for myeloid-informed precision therapy."
+  },
+  {
+    "article_id": "A156",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Hyaluronan accelerates hIAPP aggregation but limits its cytotoxicity in cell-based systems",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.01.770501v1?rss=1",
+    "date_locale": "2026-12-06T01:00:00+01:00",
+    "resume": "Hyaluronan is a glycosaminoglycan enriched in the extracellular matrix of type-2 diabetes islets. In healthy islets, low levels of hyaluronan are found on the islet border and around capillaries, where it contributes to structural and mechanical stability, and local immunomodulation. Previous type-2 diabetes studies have documented elevated hyaluronan deposition between capillaries and beta cells, the same location as islet amyloid polypeptide (IAPP) aggregates, but the functional relationship between IAPP and hyaluronan has not been explored. Here, we examine hyaluronan's role in IAPP accumulation and toxicity using histology and in vitro tissue culture approaches. We confirm that hyaluronan and IAPP colocalize in transgenic mouse islets, and that exogenous IAPP stimulates hyaluronan synthesis from primary and immortalized rodent islet endothelial cells through inflammatory and aggregation-dependent mechanisms. We also found that hyaluronan accelerates IAPP fibril formation but attenuates its toxicity toward the immortalized INS-1 beta cell line. Our data suggest that IAPP aggregation stimulates hyaluronan production from endothelial cells, while hyaluronan stimulates IAPP's aggregation into inert deposits. This mechanism represents a feedforward response to proinflammatory stimuli and has the potential to reduce IAPP toxicity in situ."
+  },
+  {
+    "article_id": "A157",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Sterically Accommodated Asynchronous Co-Translocation Enables Massively Parallel Nanopore Sensing of Single-Molecule Interactions",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.05.771024v1?rss=1",
+    "date_locale": "2026-12-06T01:00:00+01:00",
+    "resume": "Nanopore single-molecule sensing provides ultrasensitive analysis of biomolecular interactions. However, current paradigms rely on direct physical occlusion of the pore by the binding complex, necessitating bespoke pore engineering that severely limits assay universality and multiplexing. Here, we report a nanoscale sensing architecture, termed sterically accommodated asynchronous co-translocation (SAAC), that fundamentally alters this signal transduction mechanism. By laterally tethering a ligand to a DNA backbone via a flexible linker, target binding induces steric arrest at the nanopore entrance, mechanically stalling a downstream reporter molecule within the sensing region to generate a universal, ligand-target-independent readout. We demonstrate the versatility of SAAC across equilibrium binding measurements, N-terminal single amino acid recognition, small-molecule drug engagement, and multiplexed linear epitope mapping. Furthermore, integrating this platform with AI-driven sequence prediction and cDNA display enables an end-to-end screening framework to discover and kinetically characterize de novo designed peptide binders for the MDM2 oncoprotein. This strategy effectively repurposes scalable nanopore arrays into versatile quantitative biosensors for high-throughput interactome profiling."
+  },
+  {
+    "article_id": "A158",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Sondage présidentielle 2027 : David Lisnard confirme sa percée, le socle de Marine Le Pen s’effrite",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+    "date_locale": "2026-12-06T18:00:07+01:00",
+    "resume": "A moins de cinq mois du premier tour, notre deuxième enquête électorale illustre une nouvelle fois la domination de la candidate du RN et de Jean-Luc Mélenchon. La bataille est intense à droite et au centre pour tenter de casser ce duel, alors que les sondés sont toujours aussi préoccupés par leur pouvoir d’achat."
+  },
+  {
+    "article_id": "A159",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
+    "date_locale": "2026-12-06T20:16:28+01:00",
+    "resume": "Si l’ancien chef d’état-major obtient un vote de confiance à la Knesset, il deviendrait officiellement le quinzième premier ministre de l’Etat d’Israël, à la suite de Benyamin Nétanyahou, en poste depuis décembre 2022 et qui cumule dix-neuf années à ce poste depuis 1996."
+  },
+  {
+    "article_id": "A160",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+    "date_locale": "2026-12-06T20:24:33+01:00",
+    "resume": "Malgré un déjeuner et un discours de la candidate du RN à l’élection présidentielle 2027 à la fête du parti de la présidente du conseil italien, les deux figures d’extrême droite n’ont pas mis en scène leur rencontre, censée préfigurer une possible réorientation de l’Union européenne."
+  },
+  {
+    "article_id": "A161",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "« La Norvège a ouvert trop grand les portes » : en Arctique, les provocations russes dans l’archipel du Svalbard mettent à mal la politique à bas bruit d’Oslo",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/06/la-norvege-a-ouvert-trop-grand-les-portes-en-arctique-les-provocations-russes-dans-l-archipel-du-svalbard-mettent-a-mal-la-politique-a-bas-bruit-d-oslo_6818782_3210.html",
+    "date_locale": "2026-12-06T06:30:18+01:00",
+    "resume": "Un hélicoptère russe au ras des toits, une croix orthodoxe dressée, une radio clandestine : face à la présence croissante des Russes dans cette zone de l’extrême Nord, Oslo n’entend plus se laisser faire et réaffirme sa souveraineté. Quitte à bousculer la cohabitation singulière, vieille d’un siècle, entre résidents norvégiens et étrangers."
+  },
+  {
+    "article_id": "A162",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo",
+    "lien": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
+    "date_locale": "2026-12-06T17:00:06+01:00",
+    "resume": "La justice soupçonne le groupe Bolloré d’avoir conseillé, à moindre coût, les campagnes de Faure Gnassingbé et d’Alpha Condé, candidats victorieux à la présidence respectivement du Togo et de la Guinée en 2010, en échange de la gestion de leurs ports principaux."
+  },
+  {
+    "article_id": "A163",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "« Créer de ses mains, c’est une forme de liberté » : ces diplômés qui ont tout quitté pour devenir ébéniste, pâtissier, coutelier ou maraîcher",
+    "lien": "https://www.lemonde.fr/m-perso/article/2026/12/06/creer-de-ses-mains-c-est-une-forme-de-liberte-ces-diplomes-qui-ont-tout-quitte-pour-devenir-ebeniste-patissier-coutelier-ou-maraicher_6818831_4497916.html",
+    "date_locale": "2026-12-06T16:30:03+01:00",
+    "resume": "Passés par de grandes écoles, ex-cadres dirigeants, consultants en stratégie : ils avaient, en apparence, des salaires, des titres et des trajectoires enviables. Ils ont pourtant tout quitté pour reprendre à zéro, souvent en apprentissage, un métier manuel qu’ils n’imaginaient pas exercer un jour. Des reconversions dans l’artisanat qui raconte une quête de sens et une autre idée de la réussite."
+  },
+  {
+    "article_id": "A164",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Ce qu’il faut retenir de l’actualité du week-end des 5 et 6 décembre",
+    "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/06/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-5-et-6-decembre_6818853_4355770.html",
+    "date_locale": "2026-12-06T19:36:55+01:00",
+    "resume": "Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures."
+  },
+  {
+    "article_id": "A165",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Crash d’un F-16 près de l’Iran : l’avion de chasse a été ciblé par erreur par un autre appareil américain, annonce les Etats-Unis",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/06/crash-d-un-f-16-pres-de-l-iran-l-avion-de-chasse-a-ete-cible-par-erreur-par-un-autre-appareil-americain_6818893_3210.html",
+    "date_locale": "2026-12-06T23:33:20+01:00",
+    "resume": "Le commandement central militaire américain pour le Moyen-Orient a affirmé que l’incident s’était produit « dans un environnement opérationnel très dynamique et faisait suite à de multiples menaces aériennes (…) lancées par le corps des gardiens de la révolution islamique »."
+  },
+  {
+    "article_id": "A166",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Qualifications pour l’Euro 2028 : les Bleus de Zinédine Zidane dans le groupe de la Pologne ou de l’Irlande",
+    "lien": "https://www.lemonde.fr/sport/article/2026/12/06/qualifications-pour-l-euro-2028-les-bleus-de-zinedine-zidane-dans-le-groupe-de-la-pologne-ou-de-l-irlande_6818852_3242.html",
+    "date_locale": "2026-12-06T19:30:16+01:00",
+    "resume": "En fonction de leur résultat face à l’Espagne, en quart de finale de la Ligue des nations, les Français affronteront la République tchèque, la Pologne et les îles Féroé, ou l’Irlande, la Macédoine du Nord et l’Arménie, après le tirage au sort effectué dimanche, à Belfast."
+  },
+  {
+    "article_id": "A167",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Guyane : la restitution des ancêtres kali’nas et arawaks « n’est pas la fin d’un long processus », mais le début d’un combat pour la reconnaissance des peuples autochtones",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/06/guyane-la-restitution-des-ancetres-kali-nas-et-arawaks-n-est-pas-la-fin-d-un-long-processus-mais-le-debut-d-un-combat-pour-la-reconnaissance-des-peuples-autochtones_6818838_823448.html",
+    "date_locale": "2026-12-06T17:13:50+01:00",
+    "resume": "Huit dépouilles d’Amérindiens ont été déclassées des collections du Musée de l’homme et rapatriées vendredi en Guyane pour y être inhumées traditionnellement. Pour les leaders autochtones, il s’agit d’une étape vers une reconnaissance politique plus large des droits de leur peuple."
+  },
+  {
+    "article_id": "A168",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
+    "lien": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-front-est-stabilise-il-n-y-a-donc-pas-de-raisons-de-faire-des-concessions-a-la-russie-selon-le-chef-de-l-armee-ukrainienne_6818765_3210.html",
+    "date_locale": "2026-12-06T20:10:32+01:00",
+    "resume": "Le commandant en chef de l’armée ukrainienne a tenu dimanche une d’une conférence de presse. L’offensive russe dans l’est de l’Ukraine connaît un sérieux ralentissement depuis plusieurs mois et les forces de Kiev sont même parvenues à reprendre du terrain dans certains secteurs. Volodymyr Zelensky est arrivé dimanche au Royaume-Uni."
+  },
+  {
+    "article_id": "A169",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
+    "lien": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html",
+    "date_locale": "2026-12-06T20:00:05+01:00",
+    "resume": "Alors que la candidature controversée de l’Emiratie est de nouveau envisagée, la diplomate et économiste appelle la France, dans une tribune au « Monde », à ne pas la soutenir, pour des raisons tenant autant à la lutte contre le changement climatique qu’à la défense des droits humains et du multilatéralisme."
+  },
+  {
+    "article_id": "A170",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "« La FIFA n’existe pas pour servir son président », affirme Philippe Diallo, qui se pose comme l’anti-Infantino",
+    "lien": "https://www.lemonde.fr/sport/article/2026/12/06/la-fifa-n-existe-pas-pour-servir-son-president-affirme-philippe-diallo-qui-se-pose-comme-l-anti-infantino_6818854_3242.html",
+    "date_locale": "2026-12-06T19:47:23+01:00",
+    "resume": "Lors du premier discours officiel de sa candidature, dimanche, à Belfast (Royaume-Uni), le Français a fustigé la pratique du pouvoir de l’actuel président de l’instance mondiale, auquel il ambitionne de succéder, en mars 2027."
+  },
+  {
+    "article_id": "A171",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-chine_6818827_3210.html",
+    "date_locale": "2026-12-06T16:06:46+01:00",
+    "resume": "CIA d’un côté, sécurité d’Etat de l’autre… Les deux premières puissances mondiales s’observent de près. Avec des priorités divergentes : l’une entend percer les mystères du Parti communiste, l’autre rattraper son retard sur le plan technologique."
+  },
+  {
+    "article_id": "A172",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "A Hongkong, le procès du meurtre de l’influenceuse Abby Choi Tin-fung fascine et horrifie la population",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/06/a-hongkong-le-proces-du-meurtre-de-l-influenceuse-abby-choi-tin-fung-fascine-et-horrifie-la-population_6818847_3210.html",
+    "date_locale": "2026-12-06T18:24:33+01:00",
+    "resume": "Après cinquante-deux jours d’audience, l’ex-mari, Alex Kwong, l’ex-beau-père, Kwong Kau, et l’ex-beau-frère, Anthony Kwong, de la mannequin ont été condamnés à la prison à perpétuité pour le meurtre et le démembrement de la jeune femme, vendredi 4 décembre, par la Haute Cour de Hongkong."
+  },
+  {
+    "article_id": "A173",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "En F1, le chambardement promis par la nouvelle réglementation de 2026 a bien eu lieu",
+    "lien": "https://www.lemonde.fr/sport/article/2026/12/06/en-f1-le-chambardement-promis-par-la-nouvelle-reglementation-de-2026-a-bien-eu-lieu_6818836_3242.html",
+    "date_locale": "2026-12-06T17:00:14+01:00",
+    "resume": "Cette saison, les monoplaces ont fait peau neuve. Allégées de 30 kilos, elles sont également plus courtes, plus fines et, surtout, équipées d’un moteur à 50 % électrique. A travers ces modifications, la Fédération internationale de l’automobile entendait favoriser le spectacle sur la piste."
+  },
+  {
+    "article_id": "A174",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+    "lien": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T19:26:05+01:00",
+    "resume": "Le candidat Place publique et du Parti socialiste a réuni, selon sa campage, 12 000 personnes à La Villette, dimanche. Dans la salle, des militants convaincus par son positionnement, mais qui voulaient le voir \"convaincant sur scène\" pour croire à une embellie dans les sondages."
+  },
+  {
+    "article_id": "A175",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T17:39:53+01:00",
+    "resume": "La candidate du RN à la présidentielle dit voir dans l'UE une \"organisation technocratique (...) égarée politiquement entre le principe de précaution et la logique de la décroissance\"."
+  },
+  {
+    "article_id": "A176",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+    "lien": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T21:11:29+01:00",
+    "resume": "L'ancien général dispose d'un délai maximum de sept jours pour obtenir un vote de confiance de la Knesset, l'Assemblée israélienne. S'il l'obtient, il deviendra le quinzième premier ministre de l'Etat d'Israël et succédera à Benyamin Nétanyahou, en poste depuis décembre 2022."
+  },
+  {
+    "article_id": "A177",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
+    "lien": "https://www.franceinfo.fr/monde/c-est-notre-president-maintenant-en-haiti-nayib-bukele-acclame-par-les-habitants-de-port-au-prince-apres-l-envoi-de-soldats-salvadoriens-face-aux-gangs_8317491.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T21:31:53+01:00",
+    "resume": "À Port-au-Prince en Haïti, des soldats salvadoriens patrouillent dans des quartiers longtemps contrôlés par les gangs armés. Envoyés par le président Nayib Bukele, ils permettent à certains habitants de rentrer chez eux, mais la menace criminelle des gangs reste omniprésente."
+  },
+  {
+    "article_id": "A178",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Expliquer, n'est pas excuser\" : Audrey Renard, la profileuse qui fait parler les plus grands criminels",
+    "lien": "https://www.franceinfo.fr/replay-radio/cold-cases-la-science-face-au-crime/expliquer-n-est-pas-excuser-audrey-renard-la-profileur-qui-fait-parler-les-plus-grands-criminels_8317473.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T21:23:29+01:00",
+    "resume": "Alors que plusieurs affaires de \"cold cases\" font la une de l’actualité, un autre service clé se trouve au cœur de ces investigations : un pôle de la gendarmerie nationale qui étudie le profil des criminels. Audrey Renard, profiler, le dirige. Elle s'est notamment plongée au cours de sa carrière dans les dossiers Michel Fourniret, Jonathann Daval ou encore Nordahl Lelandais."
+  },
+  {
+    "article_id": "A179",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Ce que l'on sait des accusations contre la journaliste Anne-Isabelle Tollet, soupçonnée d'avoir inventé sa participation à un marathon en Corée du Nord",
+    "lien": "https://www.franceinfo.fr/monde/coree-du-nord/ce-que-l-on-sait-des-accusations-contre-la-journaliste-anne-isabelle-tollet-soupconnee-d-avoir-invente-sa-participation-a-un-marathon-en-coree-du-nord_8316963.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T17:55:41+01:00",
+    "resume": "Epinglée par plusieurs médias, dont \"Libération\" ou \"Der Spiegel\", la Française maintient le récit publié dans un livre en octobre, se justifiant de l'absence de preuves matérielles par le secret des sources et sa sécurité. Plusieurs journaux ont dépublié des articles sur son ouvrage."
+  },
+  {
+    "article_id": "A180",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "En Arabie saoudite, l’emblématique tour Al-Faisaliah de Riyad endommagée par une attaque de drone houthie",
+    "lien": "https://www.franceinfo.fr/monde/moyen-orient/en-arabie-saoudite-l-emblematique-tour-al-faisaliah-de-riyad-endommagee-par-une-attaque-de-drone-houthie_8317431.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T19:25:08+01:00",
+    "resume": "Les Houtis du Yémen ont revendiqué cette frappe dimanche dont ils avaient menacé le royaume la veille, en riposte à des bombardements saoudiens."
+  },
+  {
+    "article_id": "A181",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au scénario d'un réchauffement climatique de plus de 4°C",
+    "lien": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T19:08:28+01:00",
+    "resume": "Un plan sur cinq ans, baptisé \"Vivre à +4°C, la France s'adapte\", va être dévoilé lundi pour préparer le pays à la hausse des températures. La ministre de la Transition écologique en dévoile les grandes lignes dimanche, dans \"Le Parisien\"."
+  },
+  {
+    "article_id": "A182",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie, selon le chef de l'armée",
+    "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T19:52:44+01:00",
+    "resume": "L'offensive russe dans l'est de l'Ukraine connaît un sérieux ralentissement depuis plusieurs mois et les forces de Kiev sont même parvenues à reprendre du terrain dans certains secteurs."
+  },
+  {
+    "article_id": "A183",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "La Pologne ou l'Irlande en qualifications à l'Euro-2028 pour l'équipe de France",
+    "lien": "https://www.franceinfo.fr/sports/foot/equipe-de-france/la-pologne-ou-l-irlande-en-qualifications-a-l-euro-2028-pour-l-equipe-de-france_8317401.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T18:59:13+01:00",
+    "resume": "Les joueurs de Zinédine Zidane devront attendre le mois de mars et leur quart de finale de Ligue des nations contre l'Espagne pour savoir s'ils joueront dans le groupe A ou le groupe B pour les qualifications à l'Euro-2028."
+  },
+  {
+    "article_id": "A184",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"La confiance a été brisée\" : Philippe Diallo lance sa campagne pour la présidence de la Fifa devant les pays membres de l'UEFA",
+    "lien": "https://www.franceinfo.fr/sports/foot/la-confiance-a-ete-brisee-philippe-diallo-lance-sa-campagne-pour-la-presidence-de-la-fifa-devant-les-pays-membres-de-l-uefa_8317269.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T17:30:20+01:00",
+    "resume": "Le président de la Fédération française de football, candidat pour succéder à Gianni Infantino, a livré sa profession de foi, dimanche, avant le tirage au sort des qualifications pour l'Euro 2028."
+  },
+  {
+    "article_id": "A185",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"On a ouvert le frigo de la Terre\" : Jean-Louis Etienne raconte ses quarante ans d'exploration et son inquiétude face au réchauffement climatique",
+    "lien": "https://www.franceinfo.fr/environnement/grand-entretien-on-a-ouvert-le-frigo-de-la-terre-jean-louis-etienne-raconte-ses-quarante-ans-d-exploration-et-son-inquietude-face-au-rechauffement-climatique_8056433.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T16:02:09+01:00",
+    "resume": "Il s'est fait connaître en 1986 en devenant le premier homme à atteindre le pôle Nord à pied et en solitaire. Depuis, Jean-Louis Etienne tente infatigablement d'alerter sur les risques que fait peser le changement climatique sur la planète."
+  },
+  {
+    "article_id": "A186",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+    "lien": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T16:40:50+01:00",
+    "resume": "Le candidat du PCF à la présidentielle a tenu son premier grand meeting de campagne, dimanche, à Avion (Pas-de-Calais)."
+  },
+  {
+    "article_id": "A187",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Désordre\" et \"destruction\" : François Bayrou attaque frontalement le programme de David Lisnard",
+    "lien": "https://www.franceinfo.fr/politique/francois-bayrou/desordre-et-destruction-francois-bayrou-attaque-frontalement-le-programme-de-david-lisnard_8317467.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-06T21:04:08+01:00",
+    "resume": "L'ancien Premier ministre estime que le candidat Nouvelle Energie ne pourra pas \"l'emporter\" à la présidentielle. \"Le fond de ce que je pense est que la France ne se laissera pas entraîner dans ce qu'ils appellent l'ultralibéralisme\", a-t-il déclaré sur BFMTV dimanche."
+  },
+  {
+    "article_id": "A188",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "« Il y a de grandes chances que l’on aille au 49.3 dès cette semaine » : à l’Assemblée, dernière ligne droite pour le budget",
+    "lien": "https://www.lefigaro.fr/politique/il-y-a-de-grandes-chances-que-l-on-aille-au-49-3-des-cette-semaine-a-l-assemblee-derniere-ligne-droite-pour-le-budget-20261206",
+    "date_locale": "2026-12-06T20:00:00+01:00",
+    "resume": "RÉCIT - Alors que les discussions budgétaires n’avancent pas et que l’impossibilité d’un compromis est totale au Palais Bourbon, le gouvernement pourrait devoir passer en force très prochainement."
+  },
+  {
+    "article_id": "A189",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Le gouverneur de la Banque de France appelle à adopter «un budget qui réduise le déficit»",
+    "lien": "https://www.lefigaro.fr/flash-eco/le-gouverneur-de-la-banque-de-france-appelle-a-adopter-un-budget-qui-reduise-le-deficit-20261206",
+    "date_locale": "2026-12-06T22:07:36+01:00",
+    "resume": "Selon Emmanuel Moulin, «le problème de la France tient à l’incertitude politique et aux difficultés budgétaires». Il avait déjà déclaré en octobre que «les parlementaires et l’exécutif doivent prendre leurs responsabilités»."
+  },
+  {
+    "article_id": "A190",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Retraités, entreprises, familles : ce que pourrait contenir le budget de l’État en cas de recours au 49.3",
+    "lien": "https://www.lefigaro.fr/conjoncture/retraites-entreprises-familles-ce-que-pourrait-contenir-le-budget-de-l-etat-en-cas-de-recours-au-49-3-20261206",
+    "date_locale": "2026-12-06T17:20:46+01:00",
+    "resume": "DÉCRYPTAGE - Aide aux agriculteurs, colères lycéennes… beaucoup d’annonces ont été faites depuis la présentation du budget début octobre. Le gouvernement a déjà évoqué plusieurs évolutions qu’il souhaiterait apporter aux textes."
+  },
+  {
+    "article_id": "A191",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "L’éditorial d’Yves Thréard : «Budget 2027, éviter la catastrophe»",
+    "lien": "https://www.lefigaro.fr/vox/politique/l-editorial-d-yves-threard-budget-2027-eviter-la-catastrophe-20261206",
+    "date_locale": "2026-12-06T20:58:36+01:00",
+    "resume": "La France ne peut continuer à jouer avec le feu alors qu’elle est entrée en récession et que sa dette abyssale commence à affoler les marchés."
+  },
+  {
+    "article_id": "A192",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Sébastien Lecornu doit-il recourir au 49.3 pour faire adopter le budget de 2027 ?",
+    "lien": "https://www.lefigaro.fr/politique/sebastien-lecornu-doit-il-recourir-au-49-3-pour-faire-adopter-le-budget-de-2027-20261206",
+    "date_locale": "2026-12-06T11:30:43+01:00",
+    "resume": ""
+  },
+  {
+    "article_id": "A193",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Israël : Gadi Eisenkot annonce un gouvernement « d’urgence » pour évincer Benyamin Netanyahou",
+    "lien": "https://www.lefigaro.fr/international/israel-gadi-eisenkot-a-annonce-etre-en-mesure-de-former-un-gouvernement-20261206",
+    "date_locale": "2026-12-06T22:10:00+01:00",
+    "resume": "L’ancien chef d’état-major s’apprête à présenter un gouvernement minoritaire, tributaire de l’appui des partis arabes. Entre divisions internes et concessions contestées aux ultraorthodoxes, sa coalition s’annonce fragile, au point que de nouvelles élections restent un scénario plausible."
+  },
+  {
+    "article_id": "A194",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Gadi Eisenkot, le général sous-estimé bientôt premier ministre d’Israël",
+    "lien": "https://www.lefigaro.fr/international/gadi-eisenkot-le-general-sous-estime-bientot-premier-ministre-d-israel-20261206",
+    "date_locale": "2026-12-06T22:17:24+01:00",
+    "resume": "PORTRAIT - Dimanche, l’ancien chef d’état-major a annoncé avoir trouvé un gouvernement. Jugé naïf et peu rompu aux jeux politiques israéliens, l’ancien chef d’état-major a déjoué les pronostics. En quinze mois, il est parvenu à supplanter les ténors de l’opposition et à déloger Benyamin Netanyahou."
+  },
+  {
+    "article_id": "A195",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Avec l’avion électrique, la Chine peut-elle briser la domination d’Airbus et de Boeing ?",
+    "lien": "https://www.lefigaro.fr/societes/avec-l-avion-electrique-la-chine-peut-elle-briser-la-domination-d-airbus-et-de-boeing-20261206",
+    "date_locale": "2026-12-06T20:15:00+01:00",
+    "resume": "DÉCRYPTAGE - Après avoir réalisé une première mondiale en faisant voler un avion à batterie, la Chine tente de prendre de vitesse les constructeurs occidentaux dans les appareils décarbonés."
+  },
+  {
+    "article_id": "A196",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "20 ans après son lancement, pourquoi l’avion chinois C919 de Comac affiche un bilan modeste",
+    "lien": "https://www.lefigaro.fr/societes/20-ans-apres-son-lancement-pourquoi-l-avion-chinois-c919-de-comac-affiche-un-bilan-modeste-20261206",
+    "date_locale": "2026-12-06T16:24:30+01:00",
+    "resume": "DÉCRYPTAGE - Malgré l’apport de technologies occidentales, le programme a pris beaucoup de retard. Avec des chiffres encore loin de ceux d’Airbus et Boeing."
+  },
+  {
+    "article_id": "A197",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Le maire de Toulouse refuse de recevoir l'ambassadeur des États-Unis",
+    "lien": "https://www.lefigaro.fr/actualite-france/le-maire-de-toulouse-refuse-de-recevoir-l-ambassadeur-des-etats-unis-20261206",
+    "date_locale": "2026-12-06T21:41:57+01:00",
+    "resume": "Charles Kushner incarne une «politique étrangère brutale dont les conséquences dépassent largement les frontières américaines», dénonce Jean-Luc Moudenc, maire de la ville rose."
+  },
+  {
+    "article_id": "A198",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Pourquoi le ton monte entre le ministre de l’Industrie et le patron de Renault, convoqué à Bercy",
+    "lien": "https://www.lefigaro.fr/societes/pourquoi-le-ton-monte-entre-le-ministre-de-l-industrie-et-le-patron-de-renault-convoque-a-bercy-20261206",
+    "date_locale": "2026-12-06T19:21:24+01:00",
+    "resume": "DÉCRYPTAGE - Sébastien Martin a convoqué François Provost en début de semaine après une prise de position du Losange, vécue au sein de l’exécutif, comme «un coup de poignard dans le dos»."
+  },
+  {
+    "article_id": "A199",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Toulon-UBB : Damond et Ametlla épatants, l’orgueil du RCT, les Girondins pas au rendez-vous… Les tops et les flops",
+    "lien": "https://www.lefigaro.fr/sports/rugby/top-14/toulon-ubb-damond-et-ametlla-epatants-l-orgueil-du-rct-les-girondins-pas-au-rendez-vous-les-tops-et-les-flops-20261206",
+    "date_locale": "2026-12-06T23:33:39+01:00",
+    "resume": "DÉCRYPTAGE - Découvrez ce qui a retenu l’attention de la rédaction du Figaro après le succès bonifié du RCT contre l’UBB (20-6) ce dimanche soir en Top 14."
+  },
+  {
+    "article_id": "A200",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "«Nous ferons de la désobéissance civique» : si Marine Le Pen est élue, Bally Bagayoko ne «respectera pas» son référendum sur l’immigration",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/nous-ferons-de-la-desobeissance-civique-si-marine-le-pen-est-elue-bally-bagayoko-ne-respectera-pas-son-referendum-sur-l-immigration-20261206",
+    "date_locale": "2026-12-06T23:19:41+01:00",
+    "resume": "«On portera notre propre conception des questions migratoires», a indiqué le maire de Saint-Denis Bally Bagayoko lors d’un entretien accordé à LCI."
+  },
+  {
+    "article_id": "A201",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Marseille-Nice : en vidéo, le coup de canon de Pierre-Emile Hojbjerg sur le fil qui propulse l’OM à la 2e place en Ligue 1",
+    "lien": "https://www.lefigaro.fr/sports/football/ligue-1/marseille-nice-en-video-le-coup-de-canon-de-pierre-emile-hojbjerg-sur-le-fil-qui-propulse-l-om-a-la-2e-place-en-ligue-1-20261206",
+    "date_locale": "2026-12-06T23:11:02+01:00",
+    "resume": "Le Danois Pierre-Emile Hojbjerg a permis à l’Olympique de Marseille de s’imposer face à l’OGC Nice, ce dimanche soir, en clôture de la 13e journée de Ligue 1."
+  },
+  {
+    "article_id": "A202",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Marchand sur un nuage, Lens replonge, l’OM continue sur sa bonne lancée... En images, nos tops et flops du week-end sport",
+    "lien": "https://photo.lefigaro.fr/sports/autres-sports/marchand-sur-un-nuage-lens-replonge-l-om-continue-sur-sa-bonne-lancee-en-images-nos-tops-et-flops-du-week-end-sport-20261206",
+    "date_locale": "2026-12-06T23:19:58+01:00",
+    "resume": "DIAPORAMA - Biathlon, natation, football ou handball ont mis des couleurs dans le premier week-end sportif du mois de décembre."
+  },
+  {
+    "article_id": "A203",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "«Une instrumentalisation par Gérald Darmanin à des fins politiques» : la charge de l’avocat du procureur surpris au siège du RN lors d’une perquisition",
+    "lien": "https://www.lefigaro.fr/actualite-france/une-instrumentalisation-par-gerald-darmanin-a-des-fins-politiques-la-charge-de-l-avocat-du-procureur-surpris-au-siege-du-rn-lors-d-une-perquisition-20261206",
+    "date_locale": "2026-12-06T21:09:49+01:00",
+    "resume": "ENTRETIEN EXCLUSIF - Me Olivier Morice est l’avocat de Christian de Rocquigny, procureur adjoint de Paris, qui fait l’objet d’une enquête administrative. Ce dernier entend déposer plainte contre le garde des Sceaux."
+  },
+  {
+    "article_id": "A204",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Présidentielle 2027 : s'il est élu, Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-s-il-est-elu-glucksmann-fera-voter-l-instauration-de-la-proportionnelle-avant-de-dissoudre-l-assemblee-20261206",
+    "date_locale": "2026-12-06T19:04:03+01:00",
+    "resume": "Les partis politiques doivent «défendre leurs idées sans avoir à se compromettre dans des marchandages piteux», a-t-il annoncé dimanche à son meeting de lancement de campagne à Paris."
+  },
+  {
+    "article_id": "A205",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Présidentielle 2027 : plutôt que le chantage affectif prôné par LFI, Roussel mise sur le dialogue autour d’une «bonne bouteille»",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-plutot-que-le-chantage-affectif-prone-par-lfi-roussel-mise-sur-le-dialogue-autour-d-une-bonne-bouteille-20261206",
+    "date_locale": "2026-12-06T20:13:29+01:00",
+    "resume": "En réponse à l’injonction polémique de Mathilde Panot, le candidat communiste demande aux familles de ne pas se disputer à Noël, de «s’écouter tranquillement» et d’aborder la présidentielle «sereinement»."
+  },
+  {
+    "article_id": "A206",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Des attaques dans le centre du Nigeria font au moins 80 morts",
+    "lien": "https://www.france24.com/fr/afrique/20261206-afrique-nigeria-attaques-centre-moins-80-morts",
+    "date_locale": "2026-12-06T23:42:42+01:00",
+    "resume": "Des attaques survenues jeudi et vendredi dans l'État de Plateau, dans le centre du Nigeria, ont fait au moins 80 morts, selon un bilan officiel qui pourrait s'aggraver. L'insécurité est un enjeu majeur des élections du 16 janvier, alors que le pays et confronté à des attaques jihadistes et à des raids de bandes armées."
+  },
+  {
+    "article_id": "A207",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Afrique : comment réinventer l’enseignement de l’histoire africaine ?",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-afrique-comment-r%C3%A9inventer-l-enseignement-de-l-histoire-africaine",
+    "date_locale": "2026-12-06T23:14:13+01:00",
+    "resume": "Quelle histoire enseigne-t-on aujourd’hui aux jeunes Africains ? Plus de soixante ans après le lancement de l’Histoire générale de l’Afrique, l’UNESCO poursuit son travail de transmission avec de nouveaux outils pédagogiques, dont une frise chronologique retraçant l’histoire du continent en 170 dates, des premiers hominidés à nos jours. Comment dépasser les héritages coloniaux dans les programmes scolaires, redonner toute leur place aux civilisations africaines et permettre aux nouvelles générations de mieux connaître leur passé ? Fatimata Wane reçoit dans le Journal de l’Afrique le professeur Augustin Holl, historien et archéologue, président du Comité scientifique international de l’Histoire générale de l’Afrique de l’UNESCO."
+  },
+  {
+    "article_id": "A208",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris",
+    "date_locale": "2026-12-06T22:37:51+01:00",
+    "resume": "\"La République c'est nous\" : Raphaël Glucksmann a lancé dimanche à Paris sa campagne présidentielle lors de son premier grand meeting. Le candidat y a défendu sa vision de la présidence – \"ni Dieu, ni César, ni tribun\" – pour convaincre les électeurs de refuser un \"second tour suicidaire\" entre RN et LFI. Retrouvez son discours en intégralité."
+  },
+  {
+    "article_id": "A209",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Nitzan Horowitz : \"Gadi Eisenkot a fait le nécessaire, c'est un moment historique pour Israël\"",
+    "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
+    "date_locale": "2026-12-06T21:35:18+01:00",
+    "resume": "Edition spéciale consacrée à l'annonce par Gadi Eisenkot de la formation d'un gouvernement \"d'urgence\" minoritaire en Israël, en remplacement du gouvernement sortant dirigé par Benyamin Netanyahou. Avec l'invité d'Au Cœur de l'info, le journaliste et ancien ministre israélien de la Santé Nitzan Horowitz, nos correspondants Stéphane Amar à Jerusalem et Serge Berberi à Beyrouth, et Gauthier Rybinski, chroniqueur international à France 24."
+  },
+  {
+    "article_id": "A210",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "En Gambie, le président Adama Barrow rempile pour un troisième mandat",
+    "lien": "https://www.france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat",
+    "date_locale": "2026-12-06T20:43:33+01:00",
+    "resume": "Le président sortant gambien, Adama Barrow, 61 ans, a été réélu avec 39 % des voix pour un troisième mandat, à l'issue de l'élection présidentielle. Le président de la commission électorale a officialisé sa victoire dimanche. Adama Barrow dirige depuis 10 ans la Gambie, qui n'a connu que trois présidents – dont lui – depuis son indépendance du Royaume-Uni en 1965."
+  },
+  {
+    "article_id": "A211",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "\"On ira jusqu'au bout\" : au meeting de Roussel, les communistes font bloc derrière leur candidat",
+    "lien": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
+    "date_locale": "2026-12-06T19:48:34+01:00",
+    "resume": "Fabien Roussel a lancé dimanche sa campagne présidentielle en terrain conquis à Avion, dans le bassin minier du Pas-de-Calais. Accueilli par une foule en liesse, le candidat communiste a écarté toute alliance avec les Insoumis, malgré des sondages qui le créditent de moins de 2 % des intentions de vote."
+  },
+  {
+    "article_id": "A212",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Pour son premier grand meeting, Raphaël Glucksmann fait le plein et rassure son camp",
+    "lien": "https://www.france24.com/fr/france/20261206-france-presidentielle-2027-premier-grand-meeting-raphael-glucksmann-fait-le-plein-et-rassure-son-camp",
+    "date_locale": "2026-12-06T18:44:21+01:00",
+    "resume": ""
+  },
+  {
+    "article_id": "A213",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Sydney : un concert commémoratif un an après l'attentat antisémite de 2025",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-sydney-un-concert-comm%C3%A9moratif-un-an-apr%C3%A8s-l-attentat-antis%C3%A9mite-de-2025",
+    "date_locale": "2026-12-06T18:26:55+01:00",
+    "resume": "L'attentat antisémite de la plage Bondi, commis par un père et son fils le 14 décembre 2025, avait fait 16 morts en pleine célébration de la fête juive de Hanouka. Notre correspondant Gregory Plesse nous en dit plus."
+  },
+  {
+    "article_id": "A214",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Madagascar : un mandat d'arrêt international émis contre l'ancien président Andry Rajoelina",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-madagascar-un-mandat-d-arr%C3%AAt-international-%C3%A9mis-contre-l-ancien-pr%C3%A9sident-andry-rajoelina",
+    "date_locale": "2026-12-06T18:24:32+01:00",
+    "resume": "À Madagascar, un mandat d'arrêt international a été émis contre l'ancien président Andry Rajoelina pour financement du terrorisme et fourniture d'armes de guerre. Son ancien Premier ministre, Christian Ntsay, est également visé pour les mêmes faits. Les deux hommes ont quitté Madagascar il y a plus d'un an, lors de la révolte de la jeunesse qui a provoqué la chute de leur régime. La justice les met en cause dans l'affaire des Boeing 777 : cinq avions immatriculés provisoirement à Madagascar, puis livrés à une compagnie iranienne visée par des sanctions internationales."
+  },
+  {
+    "article_id": "A215",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Raphaël Glucksmann : premier meeting à Paris, près de 10 000 personnes attendues",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-rapha%C3%ABl-glucksmann-premier-meeting-%C3%A0-paris-pr%C3%A8s-de-10-000-personnes-attendues",
+    "date_locale": "2026-12-06T17:35:50+01:00",
+    "resume": "\"La France libre, forte et fraternelle\", c'est le slogan affiché pour le premier meeting de cette campagne présidentielle de Raphaël Glucksmann. Flore Simon nous en dit plus."
   }
 ]
