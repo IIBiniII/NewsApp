@@ -1,0 +1,3545 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "fuseau": "Europe/Paris",
+  "statut": "termine",
+  "cree_le": "2026-12-06T15:00:21.357837+00:00",
+  "maj_le": "2026-12-06T15:04:03.367707+00:00",
+  "modeles": {
+    "embedding": "gemini-embedding-001",
+    "analyse": "gemini-3.5-flash-lite",
+    "version_prompt": 1
+  },
+  "articles": [
+    {
+      "article_id": "A1",
+      "categorie": "Avancé informatique",
+      "source": "Next - Flux Complet",
+      "titre": "Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?",
+      "lien": "https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/",
+      "date_locale": "2026-12-05T16:49:00+01:00",
+      "resume": "Les résultats de notre concours sont là, avec 15 gagnants, et une sélection des « mauvaises » réponses proposées par certains. Cet été nous vous avons proposé des petits jeux basés sur des idées et des réalisations graphiques de Flock, puis développés en partie avec l&#8217;aide d&#8217;IA génératives. Vous aviez jusqu’à fin septembre pour répondre [&#8230;]",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?",
+        "resume_court": "Annonce des 15 gagnants du concours estival organisé par Next, incluant une sélection de réponses humoristiques.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 0,
+          "impact_temporel_actuel": 1,
+          "profondeur_technique_ou_scientifique": 0,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A2",
+      "categorie": "Avancé informatique",
+      "source": "Les news de Korben",
+      "titre": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
+      "lien": "https://korben.info/opend2k-dune-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date_locale": "2026-12-06T11:25:25+01:00",
+      "resume": "OpenD2K refait tourner Dune 2000 nativement sur Windows, Mac, Linux, Android et iPhone, avec les règles d'origine, un 2D modernisé, un mode 3D et du multi en coop. Il faut juste apporter les fichiers du jeu.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
+        "resume_court": "OpenD2K permet de rejouer à Dune 2000 de manière native sur de multiples plateformes (Windows, Mac, Linux, Android, iOS) avec divers ajouts modernes.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 4,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A3",
+      "categorie": "Avancé informatique",
+      "source": "Les news de Korben",
+      "titre": "Il achète un routeur 5G d'occasion qui ouvre son réseau sur le Tailscale d'un inconnu",
+      "lien": "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date_locale": "2026-12-06T10:36:48+01:00",
+      "resume": "Un Telstra 5G Modem 2 revendu « débloqué » est arrivé déjà inscrit au réseau Tailscale d'un inconnu, nommé d'après son acheteur, avec un shell root sans mot de passe dans le firmware. Ce qu'il permettait, ce qu'on ignore, et quoi vérifier si vous en avez un.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Il achète un routeur 5G d'occasion qui ouvre son réseau sur le Tailscale d'un inconnu",
+        "resume_court": "Un routeur 5G d'occasion a été vendu préconfiguré sur le réseau Tailscale d'un tiers et doté d'un accès root non sécurisé, soulevant des questions de sécurité.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A4",
+      "categorie": "Avancé informatique",
+      "source": "Les news de Korben",
+      "titre": "Le code de Left 4 Dead 2 fuite, et son ancêtre avec",
+      "lien": "https://korben.info/left-4-dead-2-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "date_locale": "2026-12-06T09:46:42+01:00",
+      "resume": "Le code source de Left 4 Dead 2 a fuité, moins d'une semaine après Portal 2, avec des fichiers présentés comme ceux du tout premier Terror Strike. Ce que montrent vraiment les captures, pourquoi Terror Strike n'est pas une découverte, et ce qu'il faut retenir si vous jouez encore en ligne.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Le code de Left 4 Dead 2 fuite, et son ancêtre avec",
+        "resume_court": "Le code source de Left 4 Dead 2 a fuité en ligne, accompagné de fichiers relatifs à son ancêtre Terror Strike.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 4,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A5",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Tidal prévoit le retrait de 29 millions de titres issus de l’IA",
+      "lien": "https://www.briefia.fr/article/tidal-prevoit-le-retrait-de-29-millions-de-titres-issus-de-l-ia",
+      "date_locale": "2026-12-06T14:06:55+01:00",
+      "resume": "Tidal prévoit de retirer environ 29 millions de titres qu'il considère comme entièrement générés par IA à partir du 9 décembre. Ircam Amplify annonce moins de 0,02 % de faux positifs ; les artistes disposent d'un recours. Selon Robert Andersen, la démonétisation instaurée cet été n'a pas arrêté l'afflux de morceaux.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Tidal prévoit le retrait de 29 millions de titres issus de l’IA",
+        "resume_court": "À partir du 9 décembre, Tidal retirera 29 millions de morceaux générés par IA, tout en mettant en place un système de recours pour les artistes.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A6",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Anthropic explore une attaque quantique, sans rupture pratique",
+      "lien": "https://www.briefia.fr/article/anthropic-explore-une-attaque-quantique-sans-rupture-pratique",
+      "date_locale": "2026-12-06T14:05:22+01:00",
+      "resume": "Anthropic a publié fin novembre 2026 des recherches dont le résultat principal est un algorithme quantique théorique, selon le CIRG. Aucune rupture pratique de ML-KEM ou ML-DSA n'est démontrée. Le 2 décembre 2026, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle ont soutenu une migration post-quantique accélérée.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Anthropic explore une attaque quantique, sans rupture pratique",
+        "resume_court": "Anthropic a publié des recherches sur un algorithme quantique théorique ne représentant pas de menace immédiate pour la cryptographie actuelle.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 8,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A7",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "OpenAI et Anthropic avancent leur migration cryptographique à 2027",
+      "lien": "https://www.briefia.fr/article/openai-et-anthropic-avancent-leur-migration-cryptographique-a-2027",
+      "date_locale": "2026-12-06T13:08:57+01:00",
+      "resume": "OpenAI et Anthropic visent la première moitié de 2027 pour leur migration cryptographique, avec une échéance antérieure pour les systèmes critiques. Les deux entreprises affirment que les faiblesses découvertes ne menacent pas immédiatement le public. Elles limitent l'accès aux résultats et renforcent les protections de leurs modèles.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "OpenAI et Anthropic avancent leur migration cryptographique à 2027",
+        "resume_court": "OpenAI et Anthropic prévoient d'accélérer leur migration vers de nouveaux protocoles cryptographiques pour le premier semestre 2027.",
+        "ids_articles_proches": [
+          "A24",
+          "A28",
+          "A34"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A8",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Le PDG de Pangram met en garde contre son détecteur d’IA",
+      "lien": "https://www.briefia.fr/article/le-pdg-de-pangram-met-en-garde-contre-son-detecteur-d-ia",
+      "date_locale": "2026-12-06T13:06:54+01:00",
+      "resume": "LessWrong a refusé une contribution d’Eric S. Raymond après un signalement automatisé de Pangram. Dans son test WildChat Edits, Pangram 4 a correctement identifié 65,17 % des textes mixtes. Max Spero reconnaît que le détecteur peut surestimer la contribution de l’IA.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Le PDG de Pangram met en garde contre son détecteur d’IA",
+        "resume_court": "Le dirigeant de Pangram admet que son détecteur de contenu IA peut surestimer la part générée artificiellement dans certains textes.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 5,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A9",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Stanford transfère des signaux entre IA sans réentraînement",
+      "lien": "https://www.briefia.fr/article/stanford-transfere-des-signaux-entre-ia-sans-reentrainement",
+      "date_locale": "2026-12-06T13:04:51+01:00",
+      "resume": "Des chercheurs de Stanford ont transféré des signaux internes entre modèles sans les réentraîner. Les expériences réunissaient 12 modèles appartenant à 8 familles. Les travaux restent au stade de la recherche fondamentale.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Stanford transfère des signaux entre IA sans réentraînement",
+        "resume_court": "Des chercheurs de Stanford ont réussi à transférer des signaux internes entre différents modèles d'IA sans phase de réentraînement.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 7,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 8,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A10",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Cyberattaques : Johnson préconise un contrôle tous les 30 jours",
+      "lien": "https://www.briefia.fr/article/cyberattaques-johnson-preconise-un-controle-tous-les-30-jours",
+      "date_locale": "2026-12-06T12:09:03+01:00",
+      "resume": "Brett Shannon Johnson recommande une recherche des failles au moins tous les 30 jours, suivie de corrections immédiates. Il préconise de préparer le confinement d'une intrusion avant qu'elle survienne. Selon lui, l'IA peut aider les escrocs à entretenir simultanément davantage de relations avec leurs victimes.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Cyberattaques : Johnson préconise un contrôle tous les 30 jours",
+        "resume_court": "Brett Shannon Johnson conseille d'effectuer des audits de sécurité mensuels pour contrer des attaques de plus en plus automatisées par l'IA.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A11",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "McKinsey adresse un bilan IA à 35 000 salariés",
+      "lien": "https://www.briefia.fr/article/mckinsey-adresse-un-bilan-ia-a-35-000-salaries",
+      "date_locale": "2026-12-06T12:07:04+01:00",
+      "resume": "McKinsey a envoyé un bilan personnalisé d’usage de l’IA à 35 000 salariés. Le cabinet évite les classements publics d’utilisation de l’IA. Une plateforme interne permet de partager des instructions et des agents réutilisables.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "McKinsey adresse un bilan IA à 35 000 salariés",
+        "resume_court": "McKinsey a envoyé des bilans d'utilisation de l'IA personnalisés à ses 35 000 employés pour encourager les bonnes pratiques internes.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 4,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A12",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "DoorDash signale une intrusion menée avec des outils d'IA",
+      "lien": "https://www.briefia.fr/article/doordash-signale-une-intrusion-menee-avec-des-outils-d-ia",
+      "date_locale": "2026-12-06T12:04:50+01:00",
+      "resume": "DoorDash affirme que les attaquants ont utilisé des outils d'IA pour accéder aux données d'utilisateurs. Le nombre de clients concernés n'a pas été communiqué. Deliveroo comme Wolt n'ont pas été touchées.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "DoorDash signale une intrusion menée avec des outils d'IA",
+        "resume_court": "DoorDash a subi une cyberattaque exploitant des outils d'intelligence artificielle, compromettant des données d'utilisateurs.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A13",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Ai2 lance DR Tulu 2, entraîné sur un web simulé à 17,52 $",
+      "lien": "https://www.briefia.fr/article/ai2-lance-dr-tulu-2-entraine-sur-un-web-simule-a-17-52",
+      "date_locale": "2026-12-06T11:07:07+01:00",
+      "resume": "Ai2 a lancé DR Tulu 2, un agent de 4 milliards de paramètres entraîné dans un environnement simulé construit pour 17,52 dollars. Sur trois évaluations, les agents entraînés en simulation ont obtenu 38,2 points en moyenne, contre 35,4 pour ceux entraînés sur le web réel. Ai2 diffuse le modèle, le code et les environnements d'entraînement.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Ai2 lance DR Tulu 2, entraîné sur un web simulé à 17,52 $",
+        "resume_court": "L'Institut Ai2 a présenté DR Tulu 2, un modèle entraîné à bas coût dans un environnement web simulé avec de bons résultats d'évaluation.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 8,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A14",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "OpenAI dit réfuter la conjecture de Poincaré lisse en 4D",
+      "lien": "https://www.briefia.fr/article/openai-dit-refuter-la-conjecture-de-poincare-lisse-en-4d",
+      "date_locale": "2026-12-06T11:04:53+01:00",
+      "resume": "OpenAI revendique une réfutation de la conjecture de Poincaré lisse en quatre dimensions. L'évaluation indépendante du résultat reste attendue. Six manuscrits datés du 4 décembre présentent l'argumentation.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "OpenAI dit réfuter la conjecture de Poincaré lisse en 4D",
+        "resume_court": "OpenAI revendique la réfutation mathématique de la conjecture de Poincaré lisse en dimension 4, en attendant une confirmation par les pairs.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 9,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 10,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A15",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Meta envisage un téléphone conçu autour de son agent Muse",
+      "lien": "https://www.briefia.fr/article/meta-envisage-un-telephone-concu-autour-de-son-agent-muse",
+      "date_locale": "2026-12-06T10:06:50+01:00",
+      "resume": "Meta envisage un appareil proche d'un smartphone autour de Muse. Selon Andrew Bosworth, les premières ventes de Muse Charm dépassent ses attentes. Muse demeure indisponible en France et se déploie au Brésil.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Meta envisage un téléphone conçu autour de son agent Muse",
+        "resume_court": "Meta étudierait le développement d'un smartphone dédié à son assistant IA Muse, dont les premiers accessoires connaissent un bon démarrage.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 6,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A16",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Ingénierie : l’IA face aux difficultés de recrutement",
+      "lien": "https://www.briefia.fr/article/ingenierie-l-ia-face-aux-difficultes-de-recrutement",
+      "date_locale": "2026-12-06T08:07:04+01:00",
+      "resume": "Selon l’IET, en 2025, 76 % des employeurs britanniques en ingénierie signalent des difficultés à recruter certaines compétences. Selon l’IET, les entrées en apprentissage en ingénierie et technologies de fabrication en Angleterre ont reculé de 23 % entre 2018-2019 et 2024-2025. Pete Wood estime que l’IA peut accélérer les recherches techniques, mais pas l’acquisition du jugement.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Ingénierie : l’IA face aux difficultés de recrutement",
+        "resume_court": "Un rapport de l'IET met en lumière les tensions de recrutement dans l'ingénierie britannique et la baisse des apprentissages.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A17",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "YouTube écarte les morceaux intégralement produits par IA",
+      "lien": "https://www.briefia.fr/article/youtube-ecarte-les-morceaux-integralement-produits-par-ia",
+      "date_locale": "2026-12-06T08:04:48+01:00",
+      "resume": "YouTube commence à exclure les morceaux intégralement générés par IA des versements provenant de ses abonnements musicaux. La méthode de distinction avec les créations assistées par IA n'est pas précisée. Universal Music Group a salué les deux mesures.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "YouTube écarte les morceaux intégralement produits par IA",
+        "resume_court": "YouTube exclut de ses revenus d'abonnements musicaux les pistes entièrement générées par l'intelligence artificielle.",
+        "ids_articles_proches": [
+          "A41"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A18",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Google lance MedGemma 2, utilisable hors ligne",
+      "lien": "https://www.briefia.fr/article/google-lance-medgemma-2-utilisable-hors-ligne",
+      "date_locale": "2026-12-06T06:05:07+01:00",
+      "resume": "Google lance MedGemma 2, dont les poids sont ouverts. Selon Google, E4B nécessite environ 4 à 5 Go de mémoire en configuration optimisée. Google demande une adaptation et une validation avant tout usage clinique.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Google lance MedGemma 2, utilisable hors ligne",
+        "resume_court": "Google lance MedGemma 2, un modèle médical à poids ouverts optimisé pour fonctionner localement et hors ligne.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 7,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A19",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "SOAPA : des agents IA pour les enquêtes des SOC en 2026",
+      "lien": "https://www.briefia.fr/article/soapa-des-agents-ia-pour-les-enquetes-des-soc-en-2026",
+      "date_locale": "2026-12-06T03:13:19+01:00",
+      "resume": "Le concepteur de SOAPA décrit pour 2026 des agents spécialisés qui coordonnent des enquêtes de sécurité. De nombreuses plateformes SIEM peuvent interroger leur stockage et des lacs de données cloud au moyen de requêtes fédérées. Des entreprises autorisent les agents à effectuer des actions de bas niveau, mais exigent une intervention humaine pour les décisions plus critiques.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "SOAPA : des agents IA pour les enquêtes des SOC en 2026",
+        "resume_court": "Présentation des architectures SOAPA intégrant des agents IA spécialisés pour automatiser les investigations des centres de sécurité (SOC).",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A20",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Dix modèles à poids ouverts lancés en octobre 2026",
+      "lien": "https://www.briefia.fr/article/dix-modeles-a-poids-ouverts-lances-en-octobre-2026",
+      "date_locale": "2026-12-06T03:07:19+01:00",
+      "resume": "Dix modèles à poids ouverts notables ont été lancés en octobre 2026, surnommé « Open October ». Dory applique 56 blocs Transformer avec 36 blocs distincts grâce à ses deux passages par défaut. Muse Spark Open réduit la largeur des représentations de 8 192 à 4 096 pour le calcul des experts routés. Ling-3.1-flash associe 63 couches KDA à neuf couches MLA.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Dix modèles à poids ouverts lancés en octobre 2026",
+        "resume_court": "Rétrospective sur les dix principaux modèles d'IA à poids ouverts sortis au cours du mois d'octobre 2026.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 5,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A21",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Antigravity : 5 millions d’utilisateurs actifs par semaine",
+      "lien": "https://www.briefia.fr/article/antigravity-5-millions-d-utilisateurs-actifs-par-semaine",
+      "date_locale": "2026-12-06T03:04:57+01:00",
+      "resume": "Google annonce 5 millions d’utilisateurs actifs hebdomadaires pour Antigravity. Le quota Gemini a été remis à zéro pour tous les utilisateurs. Des tâches cloud peuvent fonctionner même lorsque l’ordinateur portable est fermé.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Antigravity : 5 millions d’utilisateurs actifs par semaine",
+        "resume_court": "Google annonce 5 millions d’utilisateurs actifs hebdomadaires pour Antigravity et remet à zéro le quota Gemini.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 1,
+          "importance_info": 6,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A22",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "La sous-commande llm donne accès aux commandes standard",
+      "lien": "https://www.briefia.fr/article/la-sous-commande-llm-donne-acces-aux-commandes-standard",
+      "date_locale": "2026-12-06T02:05:00+01:00",
+      "resume": "datasette-llm est disponible en version 0.2a0. Les commandes standard de LLM sont accessibles depuis Datasette. Datasette Agent installe automatiquement cette dépendance.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "La sous-commande llm donne accès aux commandes standard",
+        "resume_court": "La version 0.2a0 de datasette-llm intègre l'accès aux commandes standard directement depuis Datasette.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 0,
+          "importance_info": 4,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A23",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Gemini 4 : les consignes changent sans perdre le cache",
+      "lien": "https://www.briefia.fr/article/gemini-4-les-consignes-changent-sans-perdre-le-cache",
+      "date_locale": "2026-12-06T00:05:04+01:00",
+      "resume": "L’aperçu public est accessible aux modèles Gemini 4 via l’API Interactions en v1beta. Les jetons ajoutés sont facturés au tarif d’entrée habituel, sans supplément propre au mécanisme. Les modifications d’outils concernent les fonctions, pas les outils de serveurs MCP.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Gemini 4 : les consignes changent sans perdre le cache",
+        "resume_court": "L'aperçu public de Gemini 4 est accessible via l'API Interactions v1beta sans surcoût pour le cache.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A24",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "OpenAI et Anthropic signalent des failles de chiffrement",
+      "lien": "https://www.briefia.fr/article/openai-et-anthropic-signalent-des-failles-de-chiffrement",
+      "date_locale": "2026-12-05T21:06:51+01:00",
+      "resume": "OpenAI et Anthropic attribuent à leurs modèles non publiés la découverte de faiblesses cryptographiques. Les entreprises assurent que les normes post-quantiques du NIST ne sont pas touchées. Elles annoncent accélérer la migration de leurs systèmes pour le premier semestre de 2027.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "OpenAI et Anthropic signalent des failles de chiffrement",
+        "resume_court": "OpenAI et Anthropic rapportent que leurs modèles non publiés ont découvert des faiblesses cryptographiques mineures.",
+        "ids_articles_proches": [
+          "A28",
+          "A34"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A25",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Freehand confie presque toutes les décisions au modèle d’IA",
+      "lien": "https://www.briefia.fr/article/freehand-confie-presque-toutes-les-decisions-au-modele-d-ia",
+      "date_locale": "2026-12-05T21:04:47+01:00",
+      "resume": "Des chercheurs de Microsoft et d’universités chinoises ont développé Freehand. Le modèle de langage prend presque toutes les décisions de l’agent. Le logiciel transmet le contexte, exécute les commandes et renvoie les résultats.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Freehand confie presque toutes les décisions au modèle d’IA",
+        "resume_court": "Des chercheurs ont développé Freehand, un modèle de langage capable de piloter presque toutes les décisions d'un agent.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 6,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 8,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A26",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "GPTZero classe 42 % des posts LinkedIn comme issus de l’IA",
+      "lien": "https://www.briefia.fr/article/gptzero-classe-42-des-posts-linkedin-comme-issus-de-l-ia",
+      "date_locale": "2026-12-05T20:11:39+01:00",
+      "resume": "GPTZero classe près de 42 % des publications LinkedIn examinées comme générées par IA. LinkedIn revendique une baisse de 40 % des vues des contenus jugés répétitifs et de faible valeur depuis avril 2026. Les détecteurs peuvent attribuer à tort des textes humains à l'IA.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "GPTZero classe 42 % des posts LinkedIn comme issus de l’IA",
+        "resume_court": "GPTZero identifie 42 % des publications LinkedIn testées comme générées par IA, malgré des risques de faux positifs.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 5,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A27",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Docker corrige une faille menaçant les clés API des développeurs",
+      "lien": "https://www.briefia.fr/article/docker-corrige-une-faille-menacant-les-cles-api-des-developpeurs",
+      "date_locale": "2026-12-05T20:10:47+01:00",
+      "resume": "Docker a corrigé CVE-2026-136998 dans Docker Sandboxes 0.55.0. La reproduction menée par Peyton Kennedy concerne Anthropic ; les 12 autres services n'ont pas été démontrés indépendamment. Le journal sbx ne mentionne pas l'injection des identifiants.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Docker corrige une faille menaçant les clés API des développeurs",
+        "resume_court": "Docker corrige la vulnérabilité CVE-2026-136998 dans Docker Sandboxes 0.55.0 concernant les clés API.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 8,
+          "impact_temporel_actuel": 9,
+          "profondeur_technique_ou_scientifique": 8,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A28",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Cryptographie : Anthropic et OpenAI confirment leur alerte",
+      "lien": "https://www.briefia.fr/article/cryptographie-anthropic-et-openai-confirment-leur-alerte",
+      "date_locale": "2026-12-05T20:08:50+01:00",
+      "resume": "Anthropic et OpenAI déclarent avoir alerté ensemble le gouvernement sur des faiblesses cryptographiques. Les entreprises affirment que ces vulnérabilités ne présentent pas de danger immédiat pour le public. Elles prévoient de terminer la migration de leurs systèmes au premier semestre de 2027, plus tôt pour les systèmes critiques.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Cryptographie : Anthropic et OpenAI confirment leur alerte",
+        "resume_court": "Anthropic et OpenAI confirment avoir alerté conjointement le gouvernement sur des vulnérabilités cryptographiques.",
+        "ids_articles_proches": [
+          "A24",
+          "A34"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A29",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "L’IA étend la surface d’attaque mais sert aussi les défenses",
+      "lien": "https://www.briefia.fr/article/l-ia-etend-la-surface-d-attaque-mais-sert-aussi-les-defenses",
+      "date_locale": "2026-12-05T20:06:51+01:00",
+      "resume": "Les systèmes d’IA augmentent la surface d’attaque. L’IA fait aussi partie des moyens de détection et de réaction en temps réel. La cyber-résilience vise le maintien de l’activité lors des attaques.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "L’IA étend la surface d’attaque mais sert aussi les défenses",
+        "resume_court": "L'utilisation de l'IA complexifie la cybersécurité tout en fournissant de nouveaux outils de défense en temps réel.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 6
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A30",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Le FBI alerte sur des cyberattaques menées avec l’IA autonome",
+      "lien": "https://www.briefia.fr/article/le-fbi-alerte-sur-des-cyberattaques-menees-avec-l-ia-autonome",
+      "date_locale": "2026-12-05T20:04:49+01:00",
+      "resume": "Le FBI signale des cyberattaques recourant à l'IA autonome à l'échelle mondiale. Selon l'agence, les campagnes remontent au moins à octobre. Les outils restent dirigés par des humains, précise le FBI.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Le FBI alerte sur des cyberattaques menées avec l’IA autonome",
+        "resume_court": "Le FBI signale des campagnes mondiales de cyberattaques exploitant des outils d'IA autonome, toujours pilotés par l'homme.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 8,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A31",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "OpenAI prépare sa cotation, avec 2027 en ligne de mire",
+      "lien": "https://www.briefia.fr/article/openai-prepare-sa-cotation-avec-2027-en-ligne-de-mire",
+      "date_locale": "2026-12-05T19:11:28+01:00",
+      "resume": "OpenAI a effectué un dépôt confidentiel en juin ; Greg Brockman envisage une entreprise prête pour la Bourse en 2027. Oura a reporté une offre pouvant atteindre 2,2 milliards de dollars, sans nouvelle date. Anduril dispose, selon Matt Steckman, d'une équipe et d'un budget pour préparer sa cotation.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "OpenAI prépare sa cotation, avec 2027 en ligne de mire",
+        "resume_court": "OpenAI effectue un dépôt confidentiel en vue d'une potentielle introduction en Bourse en 2027.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 8,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A32",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Amazon soumet les jouets à IA à une autorisation préalable",
+      "lien": "https://www.briefia.fr/article/amazon-soumet-les-jouets-a-ia-a-une-autorisation-prealable",
+      "date_locale": "2026-12-05T19:08:56+01:00",
+      "resume": "Amazon impose une autorisation préalable aux jouets utilisant l’IA générative destinés aux moins de 14 ans. Selon le PIRG, deux des sept produits examinés fournissaient encore des réponses sexuellement explicites et des indications sur des objets dangereux. En Californie, Amazon interdit les ventes de jouets à IA conçus ou commercialisés pour les moins de 16 ans.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Amazon soumet les jouets à IA à une autorisation préalable",
+        "resume_court": "Amazon impose un contrôle préalable pour les jouets à IA générative destinés aux enfants de moins de 14 ans suite à des manquements.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A33",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "La cheffe du MI6 réclame des tests indépendants pour l’IA",
+      "lien": "https://www.briefia.fr/article/la-cheffe-du-mi6-reclame-des-tests-independants-pour-l-ia",
+      "date_locale": "2026-12-05T19:07:04+01:00",
+      "resume": "La cheffe du MI6 demande une évaluation indépendante des modèles avant leur diffusion, y compris pour ceux à poids ouverts. Elle propose à Pékin des lignes de crise et des ententes sur les incidents, les tests et le contrôle humain. Selon ses chiffres, l’AISI reçoit 80 millions de livres, contre plus de 2 000 milliards de livres investis annuellement dans l’IA mondiale.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "La cheffe du MI6 réclame des tests indépendants pour l’IA",
+        "resume_court": "La direction du MI6 demande des évaluations indépendantes obligatoires des modèles d'IA avant leur mise sur le marché.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A34",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "OpenAI et Anthropic signalent des failles cryptographiques",
+      "lien": "https://www.briefia.fr/article/openai-et-anthropic-signalent-des-failles-cryptographiques",
+      "date_locale": "2026-12-05T19:04:58+01:00",
+      "resume": "OpenAI et Anthropic disent avoir découvert séparément des faiblesses cryptographiques en testant des modèles non publiés. Elles visent le premier semestre de 2027 pour la migration de leurs systèmes, plus tôt pour les systèmes critiques. Selon elles, les normes post-quantiques du NIST ne sont pas affectées.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "OpenAI et Anthropic signalent des failles cryptographiques",
+        "resume_court": "OpenAI et Anthropic annoncent avoir découvert des faiblesses cryptographiques lors de tests et planifient une migration d'ici 2027.",
+        "ids_articles_proches": [
+          "A24",
+          "A28"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A35",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Gemini 4 attire des tentatives de copie en Chine",
+      "lien": "https://www.briefia.fr/article/gemini-4-attire-des-tentatives-de-copie-en-chine",
+      "date_locale": "2026-12-05T18:04:57+01:00",
+      "resume": "Des développeurs chinois chercheraient davantage à distiller Gemini 4 Carbon et Gemini 4 Neon. Anthropic affirme avoir réduit de 90 à 99 % l'extraction du raisonnement interne de Claude. Des chercheurs de DeepSeek estiment que, sans distillation, l'écart avec les meilleurs modèles américains pourrait atteindre neuf mois.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Gemini 4 attire des tentatives de copie en Chine",
+        "resume_court": "Des développeurs chinois tentent de distiller Gemini 4 Carbon et Neon, tandis qu'Anthropic affirme limiter l'extraction de son raisonnement.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A36",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Mistral dévoile Crashtral pour prédire les chocs frontaux",
+      "lien": "https://www.briefia.fr/article/mistral-devoile-crashtral-pour-predire-les-chocs-frontaux",
+      "date_locale": "2026-12-05T17:09:09+01:00",
+      "resume": "Mistral annonce les poids ouverts de Crashtral pour janvier 2027 sur Hugging Face. Selon Mistral, la version à 1,5 milliard de paramètres dépasse les spécialistes sur le déplacement et la déformation plastique. Des clients et partenaires commencent les évaluations avec leurs propres données.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Mistral dévoile Crashtral pour prédire les chocs frontaux",
+        "resume_court": "Mistral annonce la sortie en janvier 2027 des poids ouverts de Crashtral, un modèle spécialisé dans la prédiction de déformations plastiques.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 7,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 8,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A37",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Google Search ajoute Gemini 4 Neon à son mode IA",
+      "lien": "https://www.briefia.fr/article/google-search-ajoute-gemini-4-neon-a-son-mode-ia",
+      "date_locale": "2026-12-05T17:06:45+01:00",
+      "resume": "Gemini 4 Neon est accessible dans le mode IA de Google Search. Les utilisateurs d’AI Pro et d’AI Ultra peuvent choisir Neon ou Carbon. Gemini 4 Hydrogen reste sélectionné par défaut.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Google Search ajoute Gemini 4 Neon à son mode IA",
+        "resume_court": "Le modèle Gemini 4 Neon est désormais disponible dans le mode IA de Google Search pour les abonnés AI Pro et Ultra.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 1,
+          "importance_info": 6,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A38",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Claris ouvre FileMaker aux agents IA en accès anticipé",
+      "lien": "https://www.briefia.fr/article/claris-ouvre-filemaker-aux-agents-ia-en-acces-anticipe",
+      "date_locale": "2026-12-05T17:05:06+01:00",
+      "resume": "Claris propose un accès anticipé au développement agentique pour FileMaker. La Developer Preview peut être installée sans modifier l'environnement de production. Selon Claris, les changements générés sont examinables par un développeur avant leur mise en production.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Claris ouvre FileMaker aux agents IA en accès anticipé",
+        "resume_court": "Claris lance une Developer Preview permettant d'intégrer des agents IA à FileMaker sans perturber la production.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A39",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Otter.ai et Granola visés par des recours sur leurs assistants IA",
+      "lien": "https://www.briefia.fr/article/otter-ai-et-granola-vises-par-des-recours-sur-leurs-assistants-ia",
+      "date_locale": "2026-12-05T16:06:59+01:00",
+      "resume": "Otter.ai et Granola sont visés par des propositions de recours collectifs pour des enregistrements présumés sans consentement. En Californie, enregistrer une conversation confidentielle requiert généralement l'accord de chaque participant. Harvard interdit les assistants automatisés tiers et exige le consentement pour ceux qu'elle approuve.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Otter.ai et Granola visés par des recours sur leurs assistants IA",
+        "resume_court": "Otter.ai et Granola font face à des actions collectives en justice pour enregistrement de conversations sans consentement explicite.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A40",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "BIM Computing lance NanoNode, station IA dès 799 £",
+      "lien": "https://www.briefia.fr/article/bim-computing-lance-nanonode-station-ia-des-799",
+      "date_locale": "2026-12-05T16:04:51+01:00",
+      "resume": "BIM Computing ouvre les commandes du NanoNode au Royaume-Uni dès 799 £. Le fabricant annonce un délai de livraison de 6 à 12 semaines. Le modèle Low possède 32 Go de RAM ECC et un stockage NVMe de 1 To.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "BIM Computing lance NanoNode, station IA dès 799 £",
+        "resume_court": "BIM Computing commercialise le NanoNode au Royaume-Uni, une station dédiée à l'IA dotée de 32 Go de RAM ECC à partir de 799 £.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A41",
+      "categorie": "Avancé informatique",
+      "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+      "titre": "YOUTUBE exclut les titres entièrement générés par IA des revenus d’abonnement",
+      "lien": "https://www.frenchweb.fr/breaking-news/youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement/d45fe937-5fb7-4d9f-9f30-0fdf960e2006?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "date_locale": "2026-12-06T07:34:37+01:00",
+      "resume": "YOUTUBE exclut les titres entièrement générés par IA des revenus d’abonnement",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "YouTube exclut les titres entièrement générés par IA des revenus d’abonnement",
+        "resume_court": "YouTube décide de ne plus verser de revenus d'abonnement pour les titres de vidéos entièrement générés par intelligence artificielle.",
+        "ids_articles_proches": [
+          "A17"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A42",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Sébastien Ledoux, historien : « Le déni des violences policières est toujours extrêmement fort, ce qui rend la mémoire de Malik Oussekine criante d’actualité »",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/06/sebastien-ledoux-historien-le-deni-des-violences-policieres-est-toujours-extremement-fort-ce-qui-rend-la-memoire-de-malik-oussekine-criante-d-actualite_6818768_3232.html",
+      "date_locale": "2026-12-06T05:30:08+01:00",
+      "resume": "Les circonstances de la mort du jeune homme, tué par deux policiers voltigeurs dans la nuit du 5 au 6 décembre 1986, portent un très long héritage national, analyse le spécialiste des questions mémorielles, dans un entretien au « Monde ».",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Sébastien Ledoux : « Le déni des violences policières rend la mémoire de Malik Oussekine criante d’actualité »",
+        "resume_court": "Un entretien avec l'historien Sébastien Ledoux sur la persistance du déni des violences policières et l'actualité de la mort de Malik Oussekine.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 5,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A43",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
+      "lien": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html",
+      "date_locale": "2026-12-06T15:19:40+01:00",
+      "resume": "Dimanche matin, deux députés macronistes ont apporté leur soutien à David Lisnard, alors que François Bayrou a appelé les forces du centre à se rassembler pour 2027. Marine Le Pen est attendue en Italie aux côtés de Giorgia Meloni.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Présidentielle 2027 : Raphaël Glucksmann à Paris et Fabien Roussel dans le Pas-de-Calais en campagne",
+        "resume_court": "Suivi en direct des mouvements de campagne pour l'élection présidentielle de 2027, notamment avec les interventions de Raphaël Glucksmann et Fabien Roussel.",
+        "ids_articles_proches": [
+          "A58",
+          "A86",
+          "A123"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A44",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Allemagne : les débuts chaotiques de l’extrême droite en Saxe-Anhalt, trois mois après sa victoire",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/06/allemagne-les-debuts-chaotiques-de-l-extreme-droite-en-saxe-anhalt-trois-mois-apres-sa-victoire_6818775_3210.html",
+      "date_locale": "2026-12-06T06:00:13+01:00",
+      "resume": "Le très populaire candidat de l’AfD, Ulrich Siegmund, se présente, mardi 8 décembre, au poste de ministre-président, sorte de chancelier régional, lors d’un scrutin à l’issue incertaine au parlement de ce petit Land situé dans l’ex-Allemagne de l’Est.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Allemagne : les débuts chaotiques de l’extrême droite en Saxe-Anhalt",
+        "resume_court": "Trois mois après sa victoire électorale en Saxe-Anhalt, l'AfD s'apprête à présenter son candidat au poste de ministre-président lors d'un scrutin incertain.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A45",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
+      "date_locale": "2026-12-06T12:00:06+01:00",
+      "resume": "L’initiative lancée par l’ingénieur spécialiste des thématiques climatiques et énergétiques en est à mi-parcours. En février, les 150 citoyens tirés au sort décideront des propositions qu’ils souhaitent mettre en avant sur des sujets environnementaux, sociétaux ou économiques.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
+        "resume_court": "L'assemblée citoyenne initiée par Jean-Marc Jancovici atteint son mi-parcours avant des propositions prévues en février.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A46",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "La face cachée des « Misérables », la comédie musicale jouée au Théâtre du Châtelet, à Paris",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/06/la-face-cachee-des-miserables-la-comedie-musicale-jouee-au-theatre-du-chatelet-a-paris_6818779_3246.html",
+      "date_locale": "2026-12-06T06:30:05+01:00",
+      "resume": "Dans la salle où se donne la comédie musicale adaptée du roman de Victor Hugo, le public ignore qu’un ballet fou s’agite derrière les rideaux. Plongée dans les coulisses d’un spectacle qui n’existerait pas sans les équipes de la maison.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "La face cachée des « Misérables », la comédie musicale jouée au Théâtre du Châtelet",
+        "resume_court": "Immersion dans les coulisses techniques et artistiques de la comédie musicale « Les Misérables » jouée à Paris.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 3,
+          "impact_temporel_actuel": 2,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A47",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "« Parler de ma rupture m’a permis de valider ma période d’essai » : quand la vie privée s’invite au bureau",
+      "lien": "https://www.lemonde.fr/campus/article/2026/12/06/parler-de-ma-rupture-m-a-permis-de-valider-ma-periode-d-essai-quand-la-vie-privee-s-invite-au-bureau_6818802_4401467.html",
+      "date_locale": "2026-12-06T12:00:13+01:00",
+      "resume": "Relations familiales, santé, vie amoureuse… Au travail, les confidences peuvent rapprocher ou permettre de débloquer une situation. Si certains jeunes cadres attendent de la part de leur manageur écoute et compréhension, comment trouver la bonne distance ?",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Quand la vie privée s’invite au bureau : confidences et période d'essai",
+        "resume_court": "Analyse de la place de la vie privée et des confidences personnelles dans les relations professionnelles des jeunes cadres.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 3,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A48",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Etats-Unis à accentuer la pression sur Vladimir Poutine",
+      "lien": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-les-etats-unis-a-accentuer-la-pression-sur-vladimir-poutine_6818765_3210.html",
+      "date_locale": "2026-12-06T15:25:12+01:00",
+      "resume": "« Nous avons besoin d’un soutien fort et d’une forte pression sur Poutine. Cela brisera son moral et détruira sa tactique », a déclaré le président ukrainien dans un entretien au média américain Newsmax.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Guerre en Ukraine : Volodymyr Zelensky appelle les Etats-Unis à accentuer la pression sur Vladimir Poutine",
+        "resume_court": "Le président ukrainien demande un soutien accru des Etats-Unis pour faire plier la stratégie de Vladimir Poutine.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 8,
+          "impact_temporel_actuel": 9,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A49",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Mort de Quentin Deranque : le porte-parole du gouvernement appelle le député LFI Raphaël Arnault à démissionner",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html",
+      "date_locale": "2026-12-06T12:57:14+01:00",
+      "resume": "L’avocate du député a rappelé que ce dernier n’est « ni impliqué dans ces faits, ni partie à la procédure pénale », après l’enquête du « Figaro » selon laquelle il aurait été rapidement informé du lynchage du militant d’extrême droite radicale à Lyon en février, contrairement à ses affirmations.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Mort de Quentin Deranque : le porte-parole du gouvernement appelle Raphaël Arnault à démissionner",
+        "resume_court": "Le gouvernement demande la démission du député LFI Raphaël Arnault suite à des révélations concernant son information sur un lynchage à Lyon.",
+        "ids_articles_proches": [
+          "A71",
+          "A91"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A50",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html",
+      "date_locale": "2026-12-06T12:39:48+01:00",
+      "resume": "La recrudescence des affrontements dans l’Est « perturbe grandement la réponse à Ebola en Ituri, au Haut-Uele et au Nord-Kivu », l’épicentre de l’épidémie où plus de 95 % des nouveaux cas sont signalés, a déclaré, dimanche, le chef de l’OMS.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face aux violences armées",
+        "resume_court": "L'OMS prévient que les affrontements armés en République démocratique du Congo entravent fortement la lutte contre l'épidémie d'Ebola.",
+        "ids_articles_proches": [
+          "A74"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 8,
+          "impact_temporel_actuel": 9,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A51",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "La Monte Young, compositeur américain pionnier du minimalisme, est mort",
+      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/06/la-monte-young-compositeur-americain-pionnier-du-minimalisme-est-mort_6818821_3382.html",
+      "date_locale": "2026-12-06T14:51:37+01:00",
+      "resume": "Ce créateur hors norme, dont l’influence a dépassé le cadre de la musique contemporaine, est mort vendredi, à l’âge de 91 ans.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "La Monte Young, compositeur américain pionnier du minimalisme, est mort",
+        "resume_court": "Décès à 91 ans de La Monte Young, figure majeure de la musique contemporaine et pionnier du minimalisme.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 5,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 10
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A52",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Une dernière médaille pour Léon Marchand, en bronze sur le relais 4 x 100 m 4 nages, aux Mondiaux de natation",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/06/une-derniere-medaille-pour-leon-marchand-en-bronze-sur-le-relais-4-x-100-m-quatre-nages-aux-mondiaux-de-natation_6818813_3242.html",
+      "date_locale": "2026-12-06T13:49:04+01:00",
+      "resume": "Le Français de 24 ans a conclu ses premiers championnats du monde en petit bassin par une troisième place, dimanche, à Pekin, aux côtés de Lysander Osman, Carl Aït Kaci et Maxime Grousset. Les Etats-Unis se sont imposés devant la Russie.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Une dernière médaille de bronze pour Léon Marchand aux Mondiaux de natation en petit bassin",
+        "resume_court": "Léon Marchand et le relais français décrochent le bronze sur le 4x100 m 4 nages lors de la dernière journée des Mondiaux à Pékin.",
+        "ids_articles_proches": [
+          "A60",
+          "A104",
+          "A109",
+          "A117"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A53",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Robert Nouzaret, figure de Montpellier, ancien joueur et entraîneur, est mort",
+      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/06/football-figure-de-montpellier-l-ancien-joueur-et-entraineur-robert-nouzaret-est-mort_6818823_3382.html",
+      "date_locale": "2026-12-06T14:58:39+01:00",
+      "resume": "Ami d’enfance du président montpelliérain Louis Nicollin, le Marseillais, qui avait dirigé plusieurs clubs français et sélections africaines au cours de sa carrière, est mort, dimanche, à l’âge de 83 ans.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Robert Nouzaret, figure du football français, est mort à 83 ans",
+        "resume_court": "Ancien joueur, entraîneur et figure de Montpellier, Robert Nouzaret est décédé à l'âge de 83 ans.",
+        "ids_articles_proches": [
+          "A69"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 4,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 10
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A54",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
+      "date_locale": "2026-12-06T13:39:36+01:00",
+      "resume": "Le 14 décembre 2025, Naveed Akram et son père Sajid avaient ouvert le feu pendant une dizaine de minutes sur une foule rassemblée sur la plage de Sydney pour célébrer la fête juive de Hanoukka. Dimanche, des milliers de personnes ont rendu hommage aux 16 personnes qui ont été tuées.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
+        "resume_court": "Des milliers de personnes se sont rassemblées en Australie pour commémorer les victimes de l'attentat de Bondi commis un an plus tôt.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A55",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "FIFA : la justice, l’atout majeur de Philippe Diallo pour détrôner Gianni Infantino",
+      "lien": "https://www.lemonde.fr/sport/article/2026/12/06/la-justice-l-atout-majeur-de-philippe-diallo-pour-detroner-gianni-infantino-a-la-tete-de-la-fifa_6818797_3242.html",
+      "date_locale": "2026-12-06T10:51:00+01:00",
+      "resume": "Mal embarqué dans la campagne pour la présidence de la Fédération internationale de football, le Français, qui présente son projet, dimanche, pourrait compter sur les procédures qui visent l’actuel patron du football mondial pour le renverser lors de l’élection de mars 2027.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "FIFA : Philippe Diallo mise sur la justice pour défier Gianni Infantino",
+        "resume_court": "Le Français Philippe Diallo présente son projet pour la présidence de la FIFA en s'appuyant sur les affaires judiciaires visant Gianni Infantino.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 5,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A56",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Israël : un étudiant et militant palestinien écroué sans inculpation à Jérusalem malgré une vague d’indignation",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/06/israel-un-etudiant-et-militant-palestinien-ecroue-sans-inculpation-a-jerusalem-malgre-une-vague-d-indignation_6818819_3210.html",
+      "date_locale": "2026-12-06T14:32:37+01:00",
+      "resume": "Mahdi Tounsi, étudiant de 26 ans à l’Université hébraïque de Jérusalem, est détenu depuis son arrestation en novembre dans sa chambre universitaire. Une ONG israélo-palestinienne dans laquelle il milite dénonce « des méthodes de police secrète dignes de régimes obscurs ».",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Israël : un étudiant palestinien écroué sans inculpation à Jérusalem",
+        "resume_court": "L'incarcération sans inculpation de Mahdi Tounsi, étudiant et militant à Jérusalem, suscite l'indignation des ONG.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A57",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Aux Transmusicales de Rennes, les traditions bretonnes, basques et marocaines s’offrent une nouvelle jeunesse",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/06/aux-transmusicales-de-rennes-les-traditions-bretonnes-basques-et-marocaines-s-offrent-une-nouvelle-jeunesse_6818815_3246.html",
+      "date_locale": "2026-12-06T14:01:44+01:00",
+      "resume": "Toujours à l’avant-garde des musiques émergentes, le festival rennais, qui s’achève dimanche, a accueilli une myriade d’artistes venus du monde entier et puisant dans leurs racines pour les mêler à des influences contemporaines.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Aux Transmusicales de Rennes, les traditions musicales s'offrent une nouvelle jeunesse",
+        "resume_court": "Le festival des Transmusicales met à l'honneur des artistes mêlant traditions régionales et influences contemporaines.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 4,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A58",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Présidentielle 2027 : \"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+      "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T15:27:02+01:00",
+      "resume": "\"Nous voulons une France qui se bat pour ses enfants, pour le travail, la fiche de paye, les retraites, le climat, la paix, la dignité humaine\", a lancé, depuis le Pas-de-Calais, celui qui compte maintenir une candidature du PCF, malgré le ralliement d'une majorité de ses députés à Jean-Luc Mélenchon.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Présidentielle 2027 : Fabien Roussel plaide pour une gauche unie lors de son meeting",
+        "resume_court": "Depuis le Pas-de-Calais, le communiste Fabien Roussel a tenu son premier grand meeting de campagne en insistant sur la nécessité d'une gauche unie.",
+        "ids_articles_proches": [
+          "A43",
+          "A86"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A59",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
+      "lien": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T13:24:25+01:00",
+      "resume": "Trois cas de diphtérie ont été diagnostiqués au sein d’une même famille à Lille, dans le Nord. L’agence régionale de santé (ARS) a mis en place des mesures pour identifier les cas contact, vendredi 4 décembre.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Trois cas de diphtérie détectés dans le Nord : faut-il s'inquiéter ?",
+        "resume_court": "L'ARS a pris des mesures sanitaires suite à la découverte de trois cas de diphtérie au sein d'une même famille à Lille.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A60",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
+      "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T13:07:41+01:00",
+      "resume": "La délégation française repart de Chine avec six médailles, dont quatre en or, une en argent et donc une en bronze.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Mondiaux de natation : les nageurs français décrochent le bronze sur le 4x100 m 4 nages",
+        "resume_court": "La France termine les championnats du monde en petit bassin avec une médaille de bronze en relais grâce à Léon Marchand et Maxime Grousset.",
+        "ids_articles_proches": [
+          "A52",
+          "A104",
+          "A109",
+          "A117"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A61",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Max Verstappen remporte le dernier Grand Prix de la saison de Formule 1 à Abu Dhabi",
+      "lien": "https://www.franceinfo.fr/sports/auto-moto/formule-1/max-verstappen-remporte-le-dernier-grand-prix-de-la-saison-de-formule-1-a-abu-dhabi_8317176.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T15:36:48+01:00",
+      "resume": "Parti en quatrième position, le Néerlandais a gagné son duel avec Kimi Antonelli, dimanche, avant de prendre la tête dans l'avant-dernier tour.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Max Verstappen remporte le dernier Grand Prix de la saison de Formule 1 à Abu Dhabi",
+        "resume_court": "Parti en quatrième position, Max Verstappen a gagné la dernière course de la saison de Formule 1 à Abu Dhabi.",
+        "ids_articles_proches": [
+          "A97",
+          "A98"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 1,
+          "importance_info": 5,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A62",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Un réseau d'escroqueries à l'assurance démantelé, sept personnes interpellées dans le sud de la France et en région parisienne",
+      "lien": "https://www.franceinfo.fr/faits-divers/un-reseau-d-escroqueries-a-l-assurance-demantele-sept-personnes-interpellees-dans-le-sud-de-la-france-et-en-region-parisienne_8224597.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T11:45:31+01:00",
+      "resume": "Le réseau était actif depuis plusieurs années, et a engrangé plus de six millions d'euros entre 2021 et 2025.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Un réseau d'escroqueries à l'assurance démantelé, sept personnes interpellées dans le sud de la France et en région parisienne",
+        "resume_court": "Sept personnes ont été interpellées dans le cadre du démantèlement d'un réseau d'escroquerie à l'assurance actif depuis plusieurs années.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 4,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A63",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "\"Je suis triste pour mon pays\" : deux ans après la chute de Bachar Al-Assad en Syrie, les Alaouites toujours marqués par les massacres de mars 2025",
+      "lien": "https://www.franceinfo.fr/monde/syrie/reportage-je-suis-triste-pour-mon-pays-deux-ans-apres-la-chute-de-bachar-al-assad-en-syrie-les-alaouites-toujours-marques-par-les-massacres-de-mars-2025_8316837.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T14:58:28+01:00",
+      "resume": "À Lattaquié, sur la côte syrienne, Muna raconte le meurtre de son mari lors des représailles contre la communauté alaouite, en mars 2025, et la peur qui continue de rythmer son quotidien.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Deux ans après la chute de Bachar Al-Assad en Syrie, les Alaouites toujours marqués par les massacres de mars 2025",
+        "resume_court": "Un reportage à Lattaquié met en lumière la peur persistante de la communauté alaouite après les violences de mars 2025 en Syrie.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A64",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "L'ex-sélectionneur des Bleus Didier Deschamps nommé commandeur de l'ordre national du mérite pour ses \"40 ans de services\" en équipe de France",
+      "lien": "https://www.franceinfo.fr/sports/foot/didier-deschamps/l-ex-selectionneur-des-bleus-didier-deschamps-nomme-commandeur-de-l-ordre-national-du-merite-pour-ses-40-ans-de-services-en-equipe-de-france_8317179.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T15:49:38+01:00",
+      "resume": "L'homme de 58 ans avait fait ses adieux le 18 juillet dernier à 25 ans d'une vie en bleu, en tant que joueur puis sélectionneur.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "L'ex-sélectionneur des Bleus Didier Deschamps nommé commandeur de l'ordre national du mérite",
+        "resume_court": "Didier Deschamps a été élevé au rang de commandeur de l'ordre national du mérite pour ses quarante années au service de l'équipe de France.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 4,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A65",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
+      "lien": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T15:10:20+01:00",
+      "resume": "La municipalité va rebaptiser l'avenue Lamoricière, qui porte le nom d'une figure de la colonisation française de l'Algérie. Elle l'annonce alors qu'elle commémore, dimanche, la mémoire de cet étudiant français d'origine algérienne battu à mort par la police en marge de manifestations.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après sa mort",
+        "resume_court": "La mairie de Paris a annoncé renommer l'avenue Lamoricière en hommage à Malik Oussekine, à l'occasion du quarantième anniversaire de sa mort.",
+        "ids_articles_proches": [
+          "A116"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 6,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A66",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "\"C'est beau, c'est féerique\" : la magie de la Fête des Lumières opère à Lyon",
+      "lien": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T15:28:10+01:00",
+      "resume": "La très attendue Fête des Lumières a débuté samedi 5 décembre à Lyon. Jusqu'à mardi, la ville se transforme avec des projections monumentales, des trompe-l’œil ou encore des hologrammes. La tradition née en 1852 est devenue au fil du temps un spectacle grandiose, qui devrait attirer cette année 2 millions de visiteurs venus du monde entier.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "La magie de la Fête des Lumières opère à Lyon",
+        "resume_court": "L'édition de la Fête des Lumières a débuté à Lyon avec de nombreuses installations artistiques et lumineuses prévues jusqu'à mardi.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 4,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A67",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Les maisons Chanel et Dior mettent en lumière leurs savoir-faire artisanaux à travers leurs défilés respectifs à Rome et à Dublin",
+      "lien": "https://www.franceinfo.fr/culture/mode/metiers-art/les-maisons-chanel-et-dior-mettent-en-lumiere-leurs-savoir-faire-artisanaux-a-travers-leurs-defiles-respectifs-a-rome-et-a-dublin_8313984.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T14:14:34+01:00",
+      "resume": "Domaine d'excellence, la haute couture française est réservée à une élite fortunée et demeure le fruit du travail des créateurs mais aussi de leurs précieux collaborateurs, qui ont su transmettre des savoir-faire séculaires tout en innovant.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Les maisons Chanel et Dior mettent en lumière leurs savoir-faire artisanaux à Rome et à Dublin",
+        "resume_court": "Les marques de luxe Chanel et Dior ont présenté des défilés à Rome et Dublin pour valoriser leurs métiers d'art et leur artisanat.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 3,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A68",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Les biathlètes françaises remportent à Hochfilzen le premier relais de la saison de Coupe du monde",
+      "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T15:50:41+01:00",
+      "resume": "Camille Bened, Océane Michelon, Justine Braisaz-Bouchet et Julia Simon ont rendu une copie parfaite pour mater la concurrence en Autriche, dimanche.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Les biathlètes françaises remportent à Hochfilzen le premier relais de la saison de Coupe du monde",
+        "resume_court": "Le relais féminin français de biathlon a remporté la première épreuve de la saison de Coupe du monde à Hochfilzen en Autriche.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 1,
+          "importance_info": 5,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A69",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Robert Nouzaret, ancien joueur et entraîneur de foot, est décédé à l'âge de 83 ans",
+      "lien": "https://www.franceinfo.fr/sports/foot/robert-nouzaret-ancien-joueur-et-entraineur-de-foot-est-decede-a-l-age-de-83-ans_8317104.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T13:30:17+01:00",
+      "resume": "L'ex-milieu de l'Olympique lyonnais a été un acteur du monde du football professionnel pendant plus de 50 ans.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Robert Nouzaret, ancien joueur et entraîneur de foot, est décédé à l'âge de 83 ans",
+        "resume_court": "L'ancien milieu et entraîneur professionnel Robert Nouzaret est mort à l'âge de 83 ans.",
+        "ids_articles_proches": [
+          "A53"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 1,
+          "importance_info": 4,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 10
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A70",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "\"Je n'ai jamais vécu ça avant\" : la fièvre des fléchettes gagne la France",
+      "lien": "https://www.franceinfo.fr/sports/sport-et-loisirs/je-n-ai-jamais-vecu-ca-avant-la-fievre-des-flechettes-gagne-la-france_8316171.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T11:27:43+01:00",
+      "resume": "Longtemps considérée comme un \"sport de bistrot\", la discipline change d'image et attire désormais un public toujours plus large, notamment grâce aux grandes compétitions internationales.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "La fièvre des fléchettes gagne la France et séduit un public de plus en plus large",
+        "resume_court": "Longtemps perçu comme un loisir de café, le jeu de fléchettes gagne en popularité et se structure en discipline sportive en France.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 3,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A71",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
+      "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T13:40:01+01:00",
+      "resume": "Mathieu Lefèvre juge également que La France insoumise devrait \"désavouer\" et \"exclure\" son député, après un article du \"Figaro\" sur des messages échangés entre ce dernier et des militants antifascistes mis en cause dans l'enquête sur la mort du militant d'extrême droite.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Mort de Quentin Deranque : le porte-parole du gouvernement estime que le député LFI Raphaël Arnault doit démissionner",
+        "resume_court": "Mathieu Lefèvre demande la démission du député Raphaël Arnault après des révélations sur des messages liés à l'enquête sur la mort de Quentin Deranque.",
+        "ids_articles_proches": [
+          "A49",
+          "A91"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A72",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "\"Une vie ôtée n'est pas quelque chose que l'on fête\" : un homme tué par un peloton d'exécution au Texas, une première depuis 1945",
+      "lien": "https://www.franceinfo.fr/monde/usa/une-vie-otee-n-est-pas-quelque-chose-que-l-on-fete-un-homme-tue-par-un-peloton-d-execution-au-texas-une-premiere-depuis-1945_8317107.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T13:32:01+01:00",
+      "resume": "Pour la première fois depuis la fin de la Seconde guerre mondiale, l’armée américaine a fusillé un condamné à mort, Nidal Hasan, auteur de l’attentat djihadiste qui avait fait 13 morts dans une base militaire du Texas en 2009. Il a été exécuté sur cette même base dans la soirée du samedi 5 décembre.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Un homme exécuté par un peloton d'exécution au Texas, une première depuis 1945",
+        "resume_court": "Nidal Hasan, condamné pour l'attentat de Fort Hood en 2009, a été fusillé au Texas, constituant la première exécution par peloton depuis 1945.",
+        "ids_articles_proches": [
+          "A110",
+          "A102",
+          "A101",
+          "A103"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A73",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Le préfet du Rhône va saisir la justice pour xénophobie au sujet d'une banderole déployée par le collectif d'extrême droite Némésis à Lyon",
+      "lien": "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T10:40:21+01:00",
+      "resume": "Cette bannière ciblant les \"violeurs étrangers\" a été suspendue quelques secondes, samedi, sur la façade d'un immeuble du centre-ville de Lyon, en face de la mairie, en pleine Fête des Lumières.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Le préfet du Rhône va saisir la justice pour xénophobie après une banderole du collectif Némésis à Lyon",
+        "resume_court": "Le préfet du Rhône saisit la justice suite au déploiement d'une banderole jugée xénophobe par le collectif d'extrême droite Némésis en marge de la Fête des Lumières.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A74",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
+      "lien": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T11:42:03+01:00",
+      "resume": "\"Si la violence ne cesse pas immédiatement, il deviendra presque impossible de contenir le virus Ebola Bundibugyo\", a averti le patron de l'OMS.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "L'escalade de la violence en RDC rend la lutte contre Ebola presque impossible selon l'OMS",
+        "resume_court": "L'Organisation mondiale de la santé alerte sur l'impact critique des violences en République démocratique du Congo face à l'épidémie d'Ebola.",
+        "ids_articles_proches": [
+          "A50"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 8,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A75",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "L'acteur John Leguizamo, métamorphosé dans \"L'Odyssée\", rêve d'une première nomination aux Oscars",
+      "lien": "https://www.franceinfo.fr/culture/cinema/l-acteur-john-leguizamo-metamorphose-dans-l-odyssee-reve-d-une-premiere-nomination-aux-oscars_8316975.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T11:34:02+01:00",
+      "resume": "Avec plus de 100 films à son actif, l'acteur américano-colombien de 66 ans est une star confirmée d'Hollywood.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "L'acteur John Leguizamo évoque sa transformation dans 'L'Odyssée' et ses ambitions pour les Oscars",
+        "resume_court": "À l'affiche du film 'L'Odyssée', l'acteur John Leguizamo exprime son espoir d'obtenir une première nomination aux Oscars.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 3,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A76",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Le Téléthon 2026 s'est achevé avec 83,8 millions d'euros de promesses de dons, en légère hausse par rapport à l'année dernière",
+      "lien": "https://www.franceinfo.fr/societe/telethon/le-telethon-2026-s-est-acheve-avec-83-8-millions-d-euros-de-promesses-de-dons-en-legere-hausse-par-rapport-a-l-annee-derniere_8316816.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T07:19:44+01:00",
+      "resume": "C'est en 2006 que le compteur avait atteint son record, avec plus de 106 millions d'euros collectés.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Le Téléthon 2026 s'achève sur un montant de 83,8 millions d'euros de promesses de dons",
+        "resume_court": "L'édition 2026 du Téléthon a récolté 83,8 millions d'euros de promesses de dons, affichant une légère progression.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 1,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 10
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A77",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Derrière la rencontre entre Marine Le Pen et Giorgia Meloni à Rome, un rapprochement stratégique malgré des divergences politiques",
+      "lien": "https://www.franceinfo.fr/politique/marine-le-pen/derriere-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-a-rome-un-rapprochement-strategique-malgre-des-divergences-politiques_8313996.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T06:58:58+01:00",
+      "resume": "Après des années de relations plutôt distantes, les deux figures d'extrême droite s'affichent à nouveau ensemble, dimanche, lors d'un événement organisé par le parti de la dirigeante italienne. Elles entendent mettre en scène leurs convergences sur l'Europe et l'immigration, à l'approche des élections de 2027 dans les deux pays.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Marine Le Pen et Giorgia Meloni affichent un rapprochement stratégique à Rome",
+        "resume_court": "Marine Le Pen et Giorgia Meloni se sont rencontrées à Rome pour formaliser un rapprochement stratégique en dépit de certaines divergences.",
+        "ids_articles_proches": [
+          "A122",
+          "A113",
+          "A88"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A78",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Pour Noël, 40% des Français prévoient d'acheter leurs cadeaux à la dernière minute, selon une étude",
+      "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/pour-noel-40-des-francais-prevoient-d-acheter-leurs-cadeaux-a-la-derniere-minute-selon-une-etude_8292335.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T09:46:25+01:00",
+      "resume": "Les plus jeunes s'occupent des cadeaux de Noël plus tard que leurs aînés, les femmes anticipent plus que les hommes. Autre enseignement : le budget moyen pour les fêtes de fin d'année est plus élevé qu'en 2025.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Pour Noël, 40% des Français prévoient d'acheter leurs cadeaux à la dernière minute",
+        "resume_court": "Une étude montre qu'une large part des Français anticipe peu ses achats de Noël, tandis que le budget moyen des fêtes augmente.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 3,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A79",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Ours polaires, gazelles dorcas, girafes… Les zoos peuvent-ils vraiment sauver les espèces menacées ?",
+      "lien": "https://www.franceinfo.fr/environnement/biodiversite/ours-polaires-gazelles-dorcas-girafes-les-zoos-peuvent-ils-vraiment-sauver-les-especes-menacees_8316543.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T10:23:54+01:00",
+      "resume": "Dans un zoo au Danemark, une ourse polaire a donné naissance à trois petits, une portée exceptionnelle pour l'espèce menacée. Partout en Europe, les parcs animaliers défendent leurs programmes de reproduction pour préserver la biodiversité, mais les associations dénoncent une captivité qui ne s'attaque pas aux causes de leur disparition.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Ours polaires, gazelles, girafes : quel est le rôle réel des zoos dans la préservation des espèces ?",
+        "resume_court": "Alors qu'un zoo danois annonce la naissance de triplés chez les ours polaires, la pertinence des programmes de reproduction en captivité est débattue.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 5,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A80",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Israël annonce avoir tué le chef militaire du Hamas dans la bande de Gaza",
+      "lien": "https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T07:33:20+01:00",
+      "resume": "Le communiqué israélien affirme que Nafaz Sabih est \"le cinquième\" dirigeant de la branche militaire du Hamas tué par l'armée depuis l'attaque du 7-Octobre menée par le mouvement islamiste palestinien en Israël.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Israël annonce avoir abattu le chef militaire du Hamas dans la bande de Gaza",
+        "resume_court": "L'armée israélienne affirme avoir tué Nafaz Sabih, présenté comme un haut responsable de la branche armée du Hamas à Gaza.",
+        "ids_articles_proches": [
+          "A121"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 8,
+          "impact_temporel_actuel": 9,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A81",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "\"Un principe actif piquant et des substances pour le diffuser\" : la composition de la grenade lacrymogène MP7 dévoilée",
+      "lien": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-un-principe-actif-piquant-et-des-substances-pour-le-diffuser-la-composition-de-la-grenade-lacrymogene-mp7-devoilee_8314992.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T07:00:58+01:00",
+      "resume": "Le contenu des grenades lacrymogènes utilisées en France est confidentiel. La Cellule investigation de Radio France a pu avoir accès à la composition de l'une d'entre elles, la MP7. Cette grenade, qui libère sept palets de gaz, est soupçonnée d'avoir éborgné une adolescente à Mulhouse, le 17 octobre.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "\"Un principe actif piquant et des substances pour le diffuser\" : la composition de la grenade lacrymogène MP7 dévoilée",
+        "resume_court": "Une enquête révèle la composition confidentielle de la grenade lacrymogène MP7, soupçonnée d'avoir blessé une adolescente.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A82",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
+      "lien": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T15:03:08+01:00",
+      "resume": "Dimanche, 187 parlementaires ont réclamé l'organisation d'un débat entre les quatre candidats de la droite et du centre d'ici la mi-janvier.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
+        "resume_court": "Edouard Philippe accepte la proposition de débat formulée par des parlementaires entre les candidats de la droite et du centre.",
+        "ids_articles_proches": [
+          "A84",
+          "A87"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A83",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS ?",
+      "lien": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T06:58:26+01:00",
+      "resume": "Vainqueur de la primaire en octobre, l'eurodéputé de Place publique, en meeting à Paris dimanche, est officiellement soutenu par les socialistes dans son aventure présidentielle. Un retard à l'allumage est venu perturber cet attelage, alors que François Hollande reste en embuscade.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS ?",
+        "resume_court": "Analyse sur les difficultés de la campagne présidentielle de Raphaël Glucksmann et le soutien incertain du Parti socialiste.",
+        "ids_articles_proches": [
+          "A123"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 4,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 5
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A84",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "\"Chacun pourra y dire ce qu'il propose\" : 187 parlementaires appellent les candidats de la droite et du centre à débattre devant eux",
+      "lien": "https://www.franceinfo.fr/elections/chacun-pourra-y-dire-ce-qu-il-propose-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_8316834.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T10:01:45+01:00",
+      "resume": "\"Le temps d'une soirée, des parlementaires de chacun de nos groupes poseront leurs questions aux candidats, selon des règles identiques pour tous, sur les grands sujets qui engagent l'avenir du pays\", proposent ces élus de l'Assemblée nationale et du Sénat.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "\"Chacun pourra y dire ce qu'il propose\" : 187 parlementaires appellent les candidats de la droite et du centre à débattre devant eux",
+        "resume_court": "Près de 180 parlementaires demandent l'organisation d'un débat entre les candidats de la droite et du centre d'ici la mi-janvier.",
+        "ids_articles_proches": [
+          "A82",
+          "A87"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A85",
+      "categorie": "Les grandes info du jour",
+      "source": "franceinfo - Les Titres",
+      "titre": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée",
+      "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html#xtor=RSS-3-[lestitres]",
+      "date_locale": "2026-12-06T10:34:07+01:00",
+      "resume": "L'ancien ministre Guillaume Kasbarian et le député néo-calédonien David Metzdorf annoncent, dans deux interviews, qu'ils vont soutenir le candidat de Nouvelle Energie plutôt que celui de leur famille politique.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal",
+        "resume_court": "Deux députés de la majorité apportent leur parrainage à David Lisnard aux dépens de leur chef de groupe Gabriel Attal.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 5,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A86",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "EN DIRECT - Présidentielle 2027 : en meeting à Paris, Raphaël Glucksmann veut s’offrir sa première démonstration de force militante",
+      "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206",
+      "date_locale": "2026-12-06T13:58:02+01:00",
+      "resume": "Au lendemain du grand raout de Jean-Luc Mélenchon, le social-démocrate a donné rendez-vous à ses soutiens au «Paris Event Center» ce dimanche après-midi. Fabien Roussel tentera pendant ce temps de relancer sa candidature communiste à Avion, dans le Pas-de-Calais.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "EN DIRECT - Présidentielle 2027 : en meeting à Paris, Raphaël Glucksmann veut s’offrir sa première démonstration de force militante",
+        "resume_court": "Le point en direct sur les mouvements de campagne des candidats à la présidentielle de 2027 ce dimanche.",
+        "ids_articles_proches": [
+          "A123",
+          "A43",
+          "A58"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 5,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 6
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A87",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Présidentielle 2027 : après l’appel de 200 parlementaires, Philippe, Attal et Retailleau donnent leur accord pour un débat",
+      "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-philippe-attal-et-retailleau-d-accord-pour-debattre-20261206",
+      "date_locale": "2026-12-06T11:21:46+01:00",
+      "resume": "Les trois candidats de la droite et du centre ont répondu favorablement à la demande de débat devant les parlementaires, pour exposer leurs projets. David Lisnard n’a pas encore réagi.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Présidentielle 2027 : après l’appel de 200 parlementaires, Philippe, Attal et Retailleau donnent leur accord pour un débat",
+        "resume_court": "Edouard Philippe, Gabriel Attal et Bruno Retailleau ont accepté l'invitation à un débat formulée par des parlementaires.",
+        "ids_articles_proches": [
+          "A82",
+          "A84"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A88",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Marine Le Pen et Marion Maréchal en Italie pour sceller une « alliance » avec Giorgia Meloni",
+      "lien": "https://www.lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203",
+      "date_locale": "2026-12-06T11:31:06+01:00",
+      "resume": "DÉCRYPTAGE - Après des années à se regarder de loin, la candidate du RN à la présidentielle, accompagnée de sa nièce, va rencontrer en tête-à-tête la présidente du Conseil italien ce dimanche.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Marine Le Pen et Marion Maréchal en Italie pour sceller une « alliance » avec Giorgia Meloni",
+        "resume_court": "Marine Le Pen et Marion Maréchal rencontrent la présidente du Conseil italien Giorgia Meloni en Italie.",
+        "ids_articles_proches": [
+          "A113",
+          "A122",
+          "A77"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A89",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Présidentielle : Moscovici appelle à «laisser sa chance» à Glucksmann, face au doute d’une candidature Hollande",
+      "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-moscovici-appelle-a-laisser-sa-chance-a-glucksmann-face-au-doute-d-une-candidature-hollande-20261206",
+      "date_locale": "2026-12-06T11:31:51+01:00",
+      "resume": "L’ancien ministre socialiste Pierre Moscovici accuse le flou de François Hollande sur une éventuelle candidature de défavoriser le candidat PS.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Présidentielle : Moscovici appelle à «laisser sa chance» à Glucksmann, face au doute d’une candidature Hollande",
+        "resume_court": "Pierre Moscovici regrette l'ambiguïté de François Hollande qui pourrait nuire à la dynamique de Raphaël Glucksmann.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 4,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 6
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A90",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "«Laissez les grands-pères, laissez les grands-mères tranquilles !» : le porte-parole du gouvernement dénonce la «police de la pensée insupportable» exercée par LFI",
+      "lien": "https://www.lefigaro.fr/elections/presidentielles/laissez-les-grands-peres-laissez-les-grands-meres-tranquilles-le-porte-parole-du-gouvernement-denonce-la-police-de-la-pensee-insupportable-exercee-par-lfi-20261206",
+      "date_locale": "2026-12-06T13:20:11+01:00",
+      "resume": "Mathieu Lefèvre s’est insurgé, ce dimanche matin, des propos de Mathilde Panot, qui suggère à ses militants de faire pression sur leur famille lors des réunions de Noël.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "«Laissez les grands-pères, laissez les grands-mères tranquilles !» : le porte-parole du gouvernement dénonce la «police de la pensée insupportable» exercée par LFI",
+        "resume_court": "Mathieu Lefèvre critique vertement l'appel de LFI incitant ses militants à interpeller leurs proches sur la politique lors des repas de fêtes.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 4,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 6
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A91",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "«Une honte que personne à LFI n’ait daigné le désavouer» : le député Raphaël Arnault doit démissionner, selon le porte-parole du gouvernement",
+      "lien": "https://www.lefigaro.fr/politique/une-honte-que-personne-a-lfi-n-ait-daigne-le-desavouer-le-depute-raphael-arnault-doit-demissionner-selon-le-porte-parole-du-gouvernement-20261206",
+      "date_locale": "2026-12-06T13:40:23+01:00",
+      "resume": "Comme l’a révélé Le Figaro, le député a félicité des militants de la Jeune Garde sur une boucle Signal, après les affrontements ayant conduit à la mort de Quentin Deranque à Lyon, en février 2026.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "«Une honte que personne à LFI n’ait daigné le désavouer» : le député Raphaël Arnault doit démissionner, selon le porte-parole du gouvernement",
+        "resume_court": "Le gouvernement réclame la démission du député LFI Raphaël Arnault après la révélation de messages soutenant des militants violents.",
+        "ids_articles_proches": [
+          "A71",
+          "A49"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A92",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Totalement isolée en mer du Nord, ville flottante de 35.000 tonnes… Plongée dans les entrailles de Tyra II, la reine d’acier du gaz danois",
+      "lien": "https://www.lefigaro.fr/conjoncture/totalement-isolee-en-mer-du-nord-ville-flottante-de-35-000-tonnes-plongee-dans-les-entrailles-de-tyra-ii-la-reine-d-acier-du-gaz-danois-20261206",
+      "date_locale": "2026-12-06T14:13:20+01:00",
+      "resume": "EXCLUSIF - L’immense plate-forme gazière Tyra II, opérée par TotalEnergies, produit chaque jour 5,7 millions de mètres cubes de gaz. Grâce à elle, le Danemark couvre deux fois sa consommation annuelle et contribue à environ 6 % de la production gazière de l’Union européenne.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Totalement isolée en mer du Nord, ville flottante de 35.000 tonnes… Plongée dans les entrailles de Tyra II, la reine d’acier du gaz danois",
+        "resume_court": "Reportage exclusif sur la plateforme gazière géante Tyra II en mer du Nord, opérée par TotalEnergies.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 5,
+          "impact_temporel_actuel": 2,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A93",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Un coup de froid attendu sur la France en ce début de semaine, des températures sous les normales de saison",
+      "lien": "https://www.lefigaro.fr/meteo/un-coup-de-froid-attendu-sur-la-france-en-ce-debut-de-semaine-des-temperatures-sous-les-normales-de-saison-20261206",
+      "date_locale": "2026-12-06T12:28:34+01:00",
+      "resume": "Des brouillards givrants et une grisaille persistante pourraient bien ternir l’ambiance.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Un coup de froid attendu sur la France en ce début de semaine, des températures sous les normales de saison",
+        "resume_court": "Météo France annonce l'arrivée d'une vague de froid et de températures inférieures aux normales pour ce début de semaine.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 4,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A94",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Anne de Guigné : « Comment la crise immobilière précipite les jeunes dans les bras de LFI »",
+      "lien": "https://www.lefigaro.fr/conjoncture/anne-de-guigne-comment-la-crise-immobiliere-precipite-les-jeunes-dans-les-bras-de-lfi-20261206",
+      "date_locale": "2026-12-06T14:46:38+01:00",
+      "resume": "CHRONIQUE - Les quinquennats d’Emmanuel Macron ont marqué un recul de la propriété en France. Les jeunes en sont les premières victimes.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Anne de Guigné : « Comment la crise immobilière précipite les jeunes dans les bras de LFI »",
+        "resume_court": "Chronique analysant les répercussions politiques de la crise du logement chez les jeunes générations.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 5,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 5
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A95",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "«Ces gens-là vont nous rendre des comptes» : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne",
+      "lien": "https://www.lefigaro.fr/medias/ces-gens-la-vont-nous-rendre-des-comptes-bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-des-critiques-envers-la-chaine-20261205",
+      "date_locale": "2026-12-06T08:26:06+01:00",
+      "resume": "Le leader Insoumis multiplie les invectives à l’égard des médias depuis plusieurs semaines. Il avait déjà taxé la chaîne d’informations de «raciste».",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "«Ces gens-là vont nous rendre des comptes» : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne",
+        "resume_court": "BFMTV a coupé la retransmission du meeting de Jean-Luc Mélenchon suite à des attaques virulentes contre ses journalistes.",
+        "ids_articles_proches": [
+          "A96"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 4,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A96",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "«BFMTV n’a jamais insulté La France insoumise» : la chaîne d’information réagit aux accusations de Jean-Luc Mélenchon",
+      "lien": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/bfmtv-n-a-jamais-insulte-la-france-insoumise-la-chaine-d-information-reagit-aux-accusations-de-jean-luc-melenchon-20261206",
+      "date_locale": "2026-12-06T10:04:11+01:00",
+      "resume": "Samedi 5 décembre, BFMTV a interrompu la retransmission du meeting du leader de LFI après des critiques envers la chaîne.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "«BFMTV n’a jamais insulté La France insoumise» : la chaîne d’information réagit aux accusations de Jean-Luc Mélenchon",
+        "resume_court": "La direction de BFMTV publie un communiqué pour se défendre des accusations de partialité proférées par le leader de LFI.",
+        "ids_articles_proches": [
+          "A95"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 4,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A97",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Formule 1 : formidable remontée de Max Verstappen, qui finit la saison en beauté",
+      "lien": "https://www.lefigaro.fr/sports/formule-1/formule-1-formidable-remontee-de-max-verstappen-qui-finit-la-saison-en-beaute-20261206",
+      "date_locale": "2026-12-06T15:43:04+01:00",
+      "resume": "Alors qu’Isack Hadjar - après sa pole position - a fini au 8e rang, le Néerlandais est parvenu à s’imposer à Abou Dhabi, au nez et à la barbe des McLaren, débordées sur la fin.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Formule 1 : formidable remontée de Max Verstappen, qui finit la saison en beauté",
+        "resume_court": "Max Verstappen remporte le dernier Grand Prix de la saison à Abou Dhabi au terme d'une impressionnante course.",
+        "ids_articles_proches": [
+          "A61",
+          "A98"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 4,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A98",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Formule 1 : revivez la victoire au bout du suspense de Max Verstappen lors du dernier Grand Prix de la saison à Abu Dhabi",
+      "lien": "https://www.lefigaro.fr/sports/formule-1/en-direct-formule-1-apres-sa-premiere-pole-a-abou-dhabi-un-premier-succes-pour-isack-hadjar-20261206",
+      "date_locale": "2026-12-06T15:49:49+01:00",
+      "resume": "Devant les Mercedes de Kimi Antonelli et George Russell, le Français rêve de décrocher sa première victoire dans la discipline pour clôturer sa saison en beauté.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Formule 1 : revivez la victoire au bout du suspense de Max Verstappen lors du dernier Grand Prix de la saison à Abu Dhabi",
+        "resume_court": "Compte rendu en direct de la victoire de Max Verstappen à Abou Dhabi et de la performance du Français Isack Hadjar.",
+        "ids_articles_proches": [
+          "A61",
+          "A97"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 4,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A99",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Royaume-Uni : 823 migrants arrivés samedi en traversant clandestinement la Manche sur de petits bateaux",
+      "lien": "https://www.lefigaro.fr/international/royaume-uni-823-migrants-arrives-samedi-en-traversant-clandestinement-la-manche-sur-de-petits-bateaux-20261206",
+      "date_locale": "2026-12-06T15:32:41+01:00",
+      "resume": "Selon des chiffres du gouvernement britannique publiés ce dimanche, il s’agit du nombre le plus élevé enregistré en une seule journée depuis le début de l’année.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Royaume-Uni : 823 migrants arrivés samedi en traversant clandestinement la Manche sur de petits bateaux",
+        "resume_court": "Un nombre record de 823 migrants ont traversé la Manche à bord d'embarcations de fortune pour rejoindre les côtes anglaises.",
+        "ids_articles_proches": [
+          "A127"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A100",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "«Désordre» et «destruction» : François Bayrou attaque violemment le programme de David Lisnard",
+      "lien": "https://www.lefigaro.fr/elections/presidentielles/desordre-et-destruction-francois-bayrou-attaque-violemment-le-programme-de-david-lisnard-20261206",
+      "date_locale": "2026-12-06T15:15:30+01:00",
+      "resume": "L’ex-premier ministre a toutefois salué sur BFMTV «un phénomène qui a été bien orchestré, bien organisé, avec une démarche très professionnelle».",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "«Désordre» et «destruction» : François Bayrou attaque violemment le programme de David Lisnard",
+        "resume_court": "François Bayrou critique sévèrement les propositions formulées par David Lisnard pour l'élection présidentielle.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 5,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A101",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "«En position, visez, feu !» : le récit des journalistes américains qui ont assisté à la mort par peloton d’exécution de Nidal Hasan au Texas",
+      "lien": "https://www.lefigaro.fr/international/en-position-visez-feu-le-recit-des-journalistes-americains-qui-ont-assiste-a-la-mort-par-peloton-d-execution-de-nidal-hasan-au-texas-20261206",
+      "date_locale": "2026-12-06T12:52:24+01:00",
+      "resume": "Treize tireurs se sont alignés en face du condamné à mort, attaché à une chaise. Il avait reconnu être l’auteur d’une tuerie commise en 2009, dans un centre médical de l’armée.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Le récit des journalistes américains sur la mort de Nidal Hasan par peloton d’exécution au Texas",
+        "resume_court": "Treize tireurs se sont alignés face au condamné à mort Nidal Hasan, exécuté pour une tuerie commise en 2009 dans un centre militaire.",
+        "ids_articles_proches": [
+          "A102",
+          "A103",
+          "A110"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A102",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Au Texas, l’armée a fusillé Nidal Hasan, auteur d’un attentat mortel contre des soldats, par un peloton d’exécution",
+      "lien": "https://www.lefigaro.fr/international/la-cour-supreme-americaine-autorise-l-execution-par-l-armee-de-l-auteur-d-un-attentat-contre-des-soldats-20261204",
+      "date_locale": "2026-12-06T11:10:37+01:00",
+      "resume": "RÉCIT - Le médecin militaire, qui avait commis un attentat sur une base militaire en 2009, a été mis à mort par balle par l’armée américaine ce samedi sur la base de Fort Hood. Une première depuis 1945.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Au Texas, l’armée a fusillé Nidal Hasan, auteur d’un attentat mortel, par un peloton d’exécution",
+        "resume_court": "Le médecin militaire Nidal Hasan a été mis à mort par balle par l'armée américaine à Fort Hood, une première depuis 1945.",
+        "ids_articles_proches": [
+          "A101",
+          "A103",
+          "A110",
+          "A72",
+          "A110"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 8,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A103",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Donald Trump qualifie «d’acte de justice» l’exécution de Nidal Hasan, l’auteur d’une tuerie sur une base militaire",
+      "lien": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-acte-de-justice-l-execution-de-nidal-hasan-l-auteur-d-une-tuerie-sur-une-base-militaire-20261205",
+      "date_locale": "2026-12-05T22:33:40+01:00",
+      "resume": "Un médecin militaire, qui avait commis un attentat sur une base militaire en 2009, a été mis à mort par balle par l’armée américaine ce samedi sur la base de Fort Hood.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Donald Trump qualifie d’acte de justice l’exécution de Nidal Hasan",
+        "resume_court": "Donald Trump a réagi à l'exécution par balle de Nidal Hasan, auteur de la tuerie de 2009 sur la base de Fort Hood.",
+        "ids_articles_proches": [
+          "A101",
+          "A102",
+          "A110"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A104",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Mondiaux en petit bassin : Léon Marchand termine en beauté, le relais français en bronze",
+      "lien": "https://www.france24.com/fr/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-termine-beaut%C3%A9-relais-fran%C3%A7ais-bronze",
+      "date_locale": "2026-12-06T15:18:27+01:00",
+      "resume": "Les Bleus ont conclu les mondiaux de natation en petit bassin par une médaille de bronze, dimanche à Pékin, grâce au relais masculin du 4x100 m quatre nages. Emmenés par Léon Marchand, auteur de quatre records du monde durant la compétition, les Français ont bouclé la course en 3 min 18 sec 37, derrière les États-Unis et la Russie.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Mondiaux en petit bassin : Léon Marchand termine en beauté, le relais français en bronze",
+        "resume_court": "Les Bleus ont conclu les mondiaux de natation en petit bassin à Pékin par une médaille de bronze au relais 4x100 m quatre nages.",
+        "ids_articles_proches": [
+          "A52",
+          "A109",
+          "A117"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A105",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "L'Europe n'a pas l'intention de réaliser le blocus de Kaliningrad, assure Barrot en Lituanie",
+      "lien": "https://www.france24.com/fr/europe/20261206-europe-pas-intention-r%C3%A9aliser-blocus-kaliningrad-assure-barrot-lituanie-france",
+      "date_locale": "2026-12-06T15:03:04+01:00",
+      "resume": "Le ministre français des Affaires étrangères Jean-Noël Barrot a démenti dimanche les allégations relayées \"dans la presse russe\" selon lesquelles les Européens auraient \"l'objectif de faire un blocus sur Kaliningrad\". Les tensions vont croissant autour de ce territoire annexé par l'URSS en 1945 et qui n'a pas de frontière directe avec la Russie, bordé par la Pologne, la Lituanie et la mer Baltique.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "L'Europe n'a pas l'intention de réaliser le blocus de Kaliningrad, assure Barrot en Lituanie",
+        "resume_court": "Jean-Noël Barrot a démenti les allégations de la presse russe concernant un projet de blocus européen sur l'enclave de Kaliningrad.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A106",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme",
+      "date_locale": "2026-12-06T13:25:14+01:00",
+      "resume": "Le convoi de la dirigeante d'opposition Maria Corina Machado a été caillassé samedi 5 décembre durant un déplacement dans l'ouest du Venezuela pour réclamer des élections libres dès 2027, la présidente Delcy Rodriguez appelant à la fin de la \"violence politique\".",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
+        "resume_court": "Le convoi de Maria Corina Machado a été attaqué lors d'un déplacement politique, poussant la présidente Delcy Rodriguez à appeler au calme.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A107",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Après \"Papicha\" et \"Houria\", Mounia Meddour est de retour avec \"Malika\"",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-apr%C3%A8s-papicha-et-houria-mounia-meddour-est-de-retour-avec-malika",
+      "date_locale": "2026-12-06T12:51:16+01:00",
+      "resume": "Elle a décroché un César pour son premier film, \"Papicha\", en 2020. Depuis, elle n'a pas cessé de filmer des femmes libres qui, chacune à leur manière, ont trouvé dans l'art un espace de résistance. Dans \"Malika\", elle retrace le destin hors du commun de Malika Bellaribi, une chanteuse lyrique née de parents algériens dans un bidonville de Nanterre, que rien ne prédestinait au monde clos et élitiste de l'opéra. Mounia Meddour est l'invitée de Nina Masson sur France 24.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Mounia Meddour de retour avec Malika",
+        "resume_court": "La réalisatrice Mounia Meddour présente son nouveau film intitulé Malika, retraçant le destin de Malika Bellaribi.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 3,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A108",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie",
+      "date_locale": "2026-12-06T12:41:55+01:00",
+      "resume": "L'Estonie organise actuellement l'entraînement militaire \"PIKNE\". Un millier de soldats de l'Otan sont déployés en terrain civil et dans les zones habitées jusqu'au 11 décembre. Des Français, des Britanniques et des Estoniens de la Ligue de défense, une organisation de combattants civils qui compte près de 20 000 membres, participent à ces manœuvres. Le but : renforcer les défenses de l'Otan sur son flanc est, mais aussi se préparer à l'éventualité d'une guerre avec la Russie et montrer à Vladimir Poutine que l'Estonie n'est pas seule face aux menaces. Découvrez le reportage de notre envoyée spéciale, Elena Volochine.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
+        "resume_court": "L'Estonie accueille l'exercice militaire PIKNE mobilisant un millier de soldats de l'Otan en zone civile jusqu'au 11 décembre.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A109",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Mondiaux de natation : les Bleus en finale du relais 4x100 m quatre nages avec Marchand",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-mondiaux-de-natation-les-bleus-en-finale-du-relais-4x100-m-quatre-nages-avec-marchand",
+      "date_locale": "2026-12-06T12:36:47+01:00",
+      "resume": "Portés par Léon Marchand, les relayeurs français se sont qualifiés pour la finale du 4x100 m quatre nages des Mondiaux de natation en petit bassin, dimanche 6 décembre à Pékin. Le sportif a été acclamé par \"de nombreuses fans\", rapporte notre correspondant Baptiste Fallevoz.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Mondiaux de natation : les Bleus en finale du relais 4x100 m quatre nages avec Marchand",
+        "resume_court": "Portés par Léon Marchand, les relayeurs français se sont qualifiés pour la finale du 4x100 m quatre nages à Pékin.",
+        "ids_articles_proches": [
+          "A52",
+          "A104",
+          "A117"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 5,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A110",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Nidal Hasan fusillé au Texas pour le meurtre de soldats américains",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-nidal-hasan-fusill%C3%A9-au-texas-pour-le-meurtre-de-soldats-am%C3%A9ricains",
+      "date_locale": "2026-12-06T12:27:46+01:00",
+      "resume": "L'armée américaine a fusillé samedi 5 décembre l'auteur d'un attentat mortel contre des soldats sur une base militaire au Texas en 2009, recourant pour la première fois depuis 1945 à un peloton d'exécution.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Nidal Hasan fusillé au Texas pour le meurtre de soldats américains",
+        "resume_court": "L'armée américaine a exécuté par peloton d'exécution l'auteur de l'attentat de Fort Hood commis en 2009.",
+        "ids_articles_proches": [
+          "A101",
+          "A102",
+          "A103"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 8,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A111",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "En Israël, Gadi Eisenkot doit annoncer un gouvernement ou solliciter un délai supplémentaire",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
+      "date_locale": "2026-12-06T12:15:29+01:00",
+      "resume": "L'ancien chef d'état-major israélien Gadi Eisenkot doit annoncer dimanche s'il est parvenu à former une coalition pour succéder à l'actuel Premier ministre Benjamin Netanyahu ou s'il demande deux semaines supplémentaires pour poursuivre les négociations.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "En Israël, Gadi Eisenkot doit annoncer un gouvernement ou solliciter un délai",
+        "resume_court": "Gadi Eisenkot doit indiquer s'il a réussi à former une coalition gouvernementale ou s'il demande un délai supplémentaire.",
+        "ids_articles_proches": [
+          "A115"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A112",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Jensen Huang sur le grill, l'Espagne vire à droite, Léon Marchand insatiable : la semaine en images",
+      "lien": "https://www.france24.com/fr/europe/20261206-jensen-huang-grill-espagne-vire-droite-l%C3%A9on-marchand-insatiable-semaine-images",
+      "date_locale": "2026-12-06T12:13:57+01:00",
+      "resume": "Retour sur les temps forts de l'actualité de la semaine écoulée et sur ses images les plus marquantes : le patron de Nvidia Jensen Huang sommé de s'expliquer devant le Congrès américain, la droite et l'extrême droite main dans la main en Espagne pour gouverner après leur percée aux législatives anticipées, la moisson de titres et de records de Léon Marchand lors des mondiaux de natation en petit bassin.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Jensen Huang, Espagne, Léon Marchand : la semaine en images",
+        "resume_court": "Rétrospective visuelle des faits marquants de la semaine, incluant l'audition de Jensen Huang et les succès de Léon Marchand.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A113",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Marine Le Pen à Rome pour nouer de nouvelles alliances européennes",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-marine-le-pen-%C3%A0-rome-pour-nouer-de-nouvelles-alliances-europ%C3%A9ennes",
+      "date_locale": "2026-12-06T12:13:43+01:00",
+      "resume": "Favorite de l'élection présidentielle française, Marine Le Pen rencontre dimanche à Rome la Première ministre italienne, Giorgia Meloni, à la recherche d'alliances dans la droite européenne en cas de victoire.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Marine Le Pen à Rome pour nouer de nouvelles alliances européennes",
+        "resume_court": "Marine Le Pen rencontre la Première ministre italienne Giorgia Meloni à Rome afin de consolider des alliances au sein de la droite européenne.",
+        "ids_articles_proches": [
+          "A88",
+          "A122"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A114",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Liban : le Hezbollah assure qu'il continuera à manifester contre les autorités",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-liban-le-hezbollah-assure-qu-il-continuera-%C3%A0-manifester-contre-les-autorit%C3%A9s",
+      "date_locale": "2026-12-06T12:08:14+01:00",
+      "resume": "Le président libanais Joseph Aoun a mis en garde dimanche 6 décembre contre une escalade des tensions après plusieurs jours de manifestations de partisans du Hezbollah, qui, selon lui, sont sorties de leur \"cadre pacifique\".",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Liban : le Hezbollah assure qu'il continuera à manifester contre les autorités",
+        "resume_court": "Malgré les mises en garde du président Joseph Aoun contre une escalade, le Hezbollah annonce la poursuite de ses manifestations.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A115",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Gadi Eisenkot : un gouvernement attendu pour aujourd'hui",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-gadi-eisenkot-un-gouvernement-attendu-pour-aujourd-hui",
+      "date_locale": "2026-12-06T12:05:01+01:00",
+      "resume": "Heures cruciales pour Gadi Eisenkot : ce dimanche 6 décembre, il a jusqu'à 23 heures, heure de Paris, pour dire s'il est prêt à soumettre un gouvernement à un vote de confiance au Parlement israélien. Ces quatre semaines de tractations ont été délicates et pourraient le contraindre à former un gouvernement minoritaire, soutenu par des élus arabes. Notre correspondant Stéphane Amar nous en dit plus.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Gadi Eisenkot : un gouvernement attendu pour aujourd'hui",
+        "resume_court": "Le compte à rebours est lancé pour Gadi Eisenkot, qui doit soumettre son projet de gouvernement au Parlement israélien.",
+        "ids_articles_proches": [
+          "A111"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A116",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Quarante ans après sa mort, Malik Oussekine va donner son nom à une avenue parisienne",
+      "lien": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere",
+      "date_locale": "2026-12-06T11:55:31+01:00",
+      "resume": "La Ville de Paris a annoncé dimanche que l'avenue Lamoricière allait être débaptisée et qu'elle prendrait le nom de Malik Oussekine. L'étudiant français d'origine algérienne avait été tué par des policiers il y a 40 ans, jour pour jour, en marge de manifestations.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Quarante ans après sa mort, Malik Oussekine va donner son nom à une avenue parisienne",
+        "resume_court": "La Ville de Paris a décidé de renommer l'avenue Lamoricière en hommage à Malik Oussekine, tué par des policiers il y a 40 ans.",
+        "ids_articles_proches": [
+          "A65"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A117",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Mondiaux en petit bassin : Léon Marchand toujours aussi grand",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-toujours-aussi-grand",
+      "date_locale": "2026-12-06T11:27:58+01:00",
+      "resume": "Léon Marchand s'est offert un troisième titre lors des championnats du monde de natation en petit bassin à Pékin sur le 400 m quatre nages, avec un nouveau record du monde à la clé (3'52''23). Maxime Grousset s'est lui imposé sur le 100 m papillon.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Mondiaux en petit bassin : Léon Marchand toujours aussi grand",
+        "resume_court": "Loir et record du monde à l'appui (3'52''23), Léon Marchand a remporté son troisième titre sur 400 m quatre nages aux Mondiaux en petit bassin.",
+        "ids_articles_proches": [
+          "A52",
+          "A104",
+          "A109"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A118",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "\"Le chaos jusqu'au bout\" : les coulisses de Maroc – Sénégal, la finale la plus folle de la CAN",
+      "lien": "https://www.france24.com/fr/sports/20261206-maroc-senegal-finale-folle-can",
+      "date_locale": "2026-12-06T10:15:13+01:00",
+      "resume": "Un penalty contesté, des joueurs qui quittent le terrain, une Panenka manquée et un imbroglio juridique étalé sur dix mois. À l'occasion des 20 ans de France 24, nos envoyés spéciaux à Rabat et notre rédaction à Paris racontent les coulisses de Maroc – Sénégal, la finale la plus irrationnelle de l'histoire de la Coupe d'Afrique des nations.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Maroc – Sénégal : les coulisses de la finale la plus folle de la CAN",
+        "resume_court": "Retour sur les rebondissements et l'imbroglio juridique de la finale de la Coupe d'Afrique des nations entre le Maroc et le Sénégal.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 5,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A119",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Liban : pourquoi une mère ne peut toujours pas donner sa nationalité à ses enfants",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261206-liban-pourquoi-une-m%C3%A8re-ne-peut-toujours-pas-donner-sa-nationalit%C3%A9-%C3%A0-ses-enfants",
+      "date_locale": "2026-12-06T09:33:56+01:00",
+      "resume": "En vertu de la loi sur la nationalité rédigée il y a plus d’un siècle, les Libanaises ne peuvent pas transmettre leur nationalité à leurs enfants nés d’un père étranger. Malgré plusieurs tentatives de réforme, cette loi discriminatoire reste inchangée. La militante Hayat Arslan dénonce les résistances politiques et confessionnelles qui empêchent de mettre fin à cette injustice.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Liban : pourquoi une mère ne peut toujours pas donner sa nationalité à ses enfants",
+        "resume_court": "Analyse de la législation libanaise centenaire qui interdit aux mères de transmettre leur nationalité à leurs enfants nés d'un père étranger.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A120",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Taraneh, Sevda, Najmeh… de plus en plus d'Iraniennes condamnées à mort pour motifs politiques",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261206-taraneh-sevda-najmeh-plus-plus-iraniennes-condamn%C3%A9es-mort-pour-motifs-politiques",
+      "date_locale": "2026-12-06T08:41:35+01:00",
+      "resume": "Au moins neuf Iraniennes âgées de 21 à 68 ans risquent la pendaison en Iran pour motifs politiques. À l'approche du premier anniversaire des manifestations de janvier 2026, les condamnations à mort se multiplient et les femmes ne sont pas épargnées. Les conditions de détention se durcissent et des aveux sont extorqués sous la torture, documentent plusieurs ONG et l'ONU.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "De plus en plus d'Iraniennes condamnées à mort pour motifs politiques",
+        "resume_court": "Plusieurs Iraniennes risquent la pendaison pour motifs politiques à l'approche de l'anniversaire des manifestations de janvier 2026.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 8,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A121",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "En direct : Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261206-en-direct-israel-annonce-avoir-tue-chef-militaire-hamas-dans-frappe-gaza-guerre",
+      "date_locale": "2026-12-06T07:14:58+01:00",
+      "resume": "Le chef de la branche militaire du Hamas, Nafez Sabih, a été tué par une frappe israélienne menée dans la nuit, a annoncé dimanche le cabinet du Premier ministre israélien Benjamin Netanyahu. Suivez notre direct.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "En direct : Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
+        "resume_court": "Le chef de la branche militaire du Hamas a été tué lors d'une frappe israélienne menée dans la nuit, selon le cabinet du Premier ministre israélien.",
+        "ids_articles_proches": [
+          "A80"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 9,
+          "impact_temporel_actuel": 9,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A122",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "En quête de nouveaux alliés européens, Marine Le Pen à Rome pour rencontrer Giorgia Meloni",
+      "lien": "https://www.france24.com/fr/europe/20261206-en-qu%C3%AAte-de-nouveaux-alli%C3%A9s-europ%C3%A9ens-marine-le-pen-%C3%A0-rome-pour-rencontrer-giorgia-meloni",
+      "date_locale": "2026-12-06T05:35:39+01:00",
+      "resume": "Marine Le Pen doit rencontrer dimanche à Rome la Première ministre italienne, Giorgia Meloni, avec qui elle aimerait constituer une \"minorité de blocage\" capable de modifier l'orientation de l'Union européenne si elle était élue l'année prochaine. Les deux femmes, qui s'accordent globalement sur des questions comme l'immigration et la sécurité, ont cependant des positions divergentes en matière de politique étrangère.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "En quête de nouveaux alliés européens, Marine Le Pen à Rome pour rencontrer Giorgia Meloni",
+        "resume_court": "Marine Le Pen rencontre à Rome la Première ministre italienne Giorgia Meloni pour former potentiellement une minorité de blocage européenne.",
+        "ids_articles_proches": [
+          "A77",
+          "A88",
+          "A113"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A123",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Présidentielle 2027 : à Paris, Raphaël Glucksmann joue gros pour son premier meeting",
+      "lien": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
+      "date_locale": "2026-12-06T05:33:32+01:00",
+      "resume": "Raphaël Glucksmann tient, dimanche à Paris, son premier meeting, deux mois après avoir remporté la primaire de la gauche sociale-démocrate. Crédité de 10 à 12 % des intentions de vote, le patron de Place publique espère mobiliser les socialistes et relancer sa candidature.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Présidentielle 2027 : à Paris, Raphaël Glucksmann joue gros pour son premier meeting",
+        "resume_court": "Raphaël Glucksmann tient son premier grand meeting de campagne à Paris pour mobiliser les électeurs et relancer sa candidature à l'élection présidentielle.",
+        "ids_articles_proches": [
+          "A43",
+          "A83",
+          "A86"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A124",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Sénégal : Diomaye Faye au chevet des familles après le drame de Bargny",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-s%C3%A9n%C3%A9gal-diomaye-faye-au-chevet-des-familles-apr%C3%A8s-le-drame-de-bargny",
+      "date_locale": "2026-12-05T23:48:04+01:00",
+      "resume": "Le Sénégal est confronté à l'un des drames migratoires les plus meurtriers de son histoire récente. Après la mort d'environ 200 personnes qui tentaient de rejoindre l'Europe par la mer, le président Bassirou Diomaye Faye s'est rendu à Bargny pour présenter ses condoléances aux familles endeuillées par le naufrage d'une pirogue au large des côtes mauritaniennes.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Sénégal : Diomaye Faye au chevet des familles après le drame de Bargny",
+        "resume_court": "Le président sénégalais Bassirou Diomaye Faye s'est rendu à Bargny pour présenter ses condoléances suite à un naufrage migratoire meurtrier.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 8,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A125",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Afrique : du marché au supermarché, comment évoluent nos habitudes de consommation ?",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-afrique-du-march%C3%A9-au-supermarch%C3%A9-comment-%C3%A9voluent-nos-habitudes-de-consommation",
+      "date_locale": "2026-12-05T23:17:41+01:00",
+      "resume": "Du panier du marché au caddie du supermarché, les habitudes de consommation évoluent en Afrique. Urbanisation, émergence des classes moyennes, mondialisation des modes de vie : les grandes enseignes de distribution investissent les métropoles ouest-africaines, où les marchés traditionnels continuent de jouer un rôle économique, social et culturel essentiel. Concurrence ou complémentarité ? Quel impact sur le pouvoir d’achat des ménages et sur l’avenir des petits commerçants ? Décryptage avec Malick Mboup, docteur en géographie et fondateur de Sen Retail, invité du Journal de l’Afrique sur France 24.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Afrique : du marché au supermarché, comment évoluent nos habitudes de consommation ?",
+        "resume_court": "L'urbanisation et l'émergence des classes moyennes en Afrique transforment les habitudes de consommation des marchés traditionnels vers les supermarchés.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 5,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A126",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Paul Gogo : \"Poutine s'est beaucoup servi de la réécriture de l'Histoire pour asseoir son pouvoir\"",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261205-paul-gogo-poutine-s-est-beaucoup-servi-de-la-r%C3%A9%C3%A9criture-de-l-histoire-pour-asseoir-son-pouvoir",
+      "date_locale": "2026-12-05T21:54:34+01:00",
+      "resume": "Vladimir Poutine accroît la pression tant sur Kiev que sur ses soutiens européens, et menace désormais les pays baltes. La population russe, elle, baigne dans la propagande distillée par les chaînes d'info officielles, tandis que les dernières voix discordantes se sont tues en Russie, avec la fermeture de Novaïa Gazeta. Paul Gogo, ancien correspondant à Moscou désormais banni de Russie, co-auteur avec Anna Shapkova de \"La Russie du déni\" (éditions de la Table ronde), était notre invité.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Paul Gogo : \"Poutine s'est beaucoup servi de la réécriture de l'Histoire pour asseoir son pouvoir\"",
+        "resume_court": "Entretien sur la manière dont Vladimir Poutine utilise la propagande et la réécriture historique pour légitimer son pouvoir et menacer ses voisins.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 6,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A127",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Migrants : trois morts en deux jours lors de tentatives de traversée de la Manche",
+      "lien": "https://www.france24.com/fr/europe/20261205-migrants-trois-morts-en-deux-jours-lors-de-tentatives-de-travers%C3%A9e-de-la-manche",
+      "date_locale": "2026-12-05T21:17:25+01:00",
+      "resume": "Deux hommes sont morts en tentant de rallier le Royaume-Uni à l'aide d'une petite embarcation, a fait savoir samedi la police britannique, au lendemain du décès d'une fillette.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Migrants : trois morts en deux jours lors de tentatives de traversée de la Manche",
+        "resume_court": "Trois personnes, dont une fillette, sont mortes en l'espace de deux jours en tentant de traverser la Manche à bord de petites embarcations.",
+        "ids_articles_proches": [
+          "A99"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    }
+  ],
+  "paires": [
+    [
+      "A24",
+      "A34",
+      0.979
+    ],
+    [
+      "A102",
+      "A110",
+      0.975
+    ],
+    [
+      "A65",
+      "A116",
+      0.974
+    ],
+    [
+      "A72",
+      "A110",
+      0.958
+    ],
+    [
+      "A7",
+      "A34",
+      0.957
+    ],
+    [
+      "A52",
+      "A104",
+      0.957
+    ],
+    [
+      "A72",
+      "A102",
+      0.953
+    ],
+    [
+      "A113",
+      "A122",
+      0.952
+    ],
+    [
+      "A7",
+      "A28",
+      0.951
+    ],
+    [
+      "A7",
+      "A24",
+      0.945
+    ],
+    [
+      "A49",
+      "A71",
+      0.943
+    ],
+    [
+      "A24",
+      "A28",
+      0.942
+    ],
+    [
+      "A28",
+      "A34",
+      0.941
+    ],
+    [
+      "A71",
+      "A91",
+      0.934
+    ],
+    [
+      "A49",
+      "A91",
+      0.93
+    ],
+    [
+      "A104",
+      "A109",
+      0.93
+    ],
+    [
+      "A77",
+      "A122",
+      0.929
+    ],
+    [
+      "A95",
+      "A96",
+      0.923
+    ],
+    [
+      "A101",
+      "A102",
+      0.922
+    ],
+    [
+      "A104",
+      "A117",
+      0.922
+    ],
+    [
+      "A88",
+      "A113",
+      0.918
+    ],
+    [
+      "A50",
+      "A74",
+      0.916
+    ],
+    [
+      "A77",
+      "A113",
+      0.914
+    ],
+    [
+      "A80",
+      "A121",
+      0.911
+    ],
+    [
+      "A101",
+      "A110",
+      0.91
+    ],
+    [
+      "A17",
+      "A41",
+      0.909
+    ],
+    [
+      "A102",
+      "A103",
+      0.909
+    ],
+    [
+      "A86",
+      "A123",
+      0.908
+    ],
+    [
+      "A88",
+      "A122",
+      0.908
+    ],
+    [
+      "A52",
+      "A109",
+      0.906
+    ],
+    [
+      "A52",
+      "A117",
+      0.905
+    ],
+    [
+      "A77",
+      "A88",
+      0.902
+    ],
+    [
+      "A72",
+      "A101",
+      0.9
+    ],
+    [
+      "A61",
+      "A97",
+      0.897
+    ],
+    [
+      "A61",
+      "A98",
+      0.897
+    ],
+    [
+      "A109",
+      "A117",
+      0.894
+    ],
+    [
+      "A103",
+      "A110",
+      0.892
+    ],
+    [
+      "A111",
+      "A115",
+      0.892
+    ],
+    [
+      "A43",
+      "A86",
+      0.889
+    ],
+    [
+      "A60",
+      "A104",
+      0.889
+    ],
+    [
+      "A82",
+      "A84",
+      0.888
+    ],
+    [
+      "A52",
+      "A60",
+      0.885
+    ],
+    [
+      "A58",
+      "A86",
+      0.876
+    ],
+    [
+      "A83",
+      "A123",
+      0.875
+    ],
+    [
+      "A99",
+      "A127",
+      0.875
+    ],
+    [
+      "A82",
+      "A87",
+      0.873
+    ],
+    [
+      "A72",
+      "A103",
+      0.871
+    ],
+    [
+      "A101",
+      "A103",
+      0.867
+    ],
+    [
+      "A53",
+      "A69",
+      0.863
+    ],
+    [
+      "A97",
+      "A98",
+      0.861
+    ],
+    [
+      "A43",
+      "A123",
+      0.858
+    ],
+    [
+      "A43",
+      "A58",
+      0.857
+    ],
+    [
+      "A84",
+      "A87",
+      0.856
+    ],
+    [
+      "A60",
+      "A109",
+      0.852
+    ],
+    [
+      "A60",
+      "A117",
+      0.851
+    ]
+  ],
+  "quota": {
+    "bloque_jusqua": null,
+    "derniere_erreur": null
+  },
+  "actions": [
+    {
+      "ts": "2026-12-06T15:00:47.149164+00:00",
+      "type": "recuperation_rss",
+      "detail": "127 nouvel/aux article(s)"
+    },
+    {
+      "ts": "2026-12-06T15:02:22.578452+00:00",
+      "type": "embedding",
+      "detail": "127 embedding(s) généré(s)"
+    },
+    {
+      "ts": "2026-12-06T15:02:33.334404+00:00",
+      "type": "analyse_lot",
+      "detail": "20/20 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-06T15:02:47.538220+00:00",
+      "type": "analyse_lot",
+      "detail": "20/20 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-06T15:03:03.681398+00:00",
+      "type": "analyse_lot",
+      "detail": "20/20 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-06T15:03:20.709251+00:00",
+      "type": "analyse_lot",
+      "detail": "20/20 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-06T15:03:37.034559+00:00",
+      "type": "analyse_lot",
+      "detail": "20/20 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-06T15:03:54.374946+00:00",
+      "type": "analyse_lot",
+      "detail": "20/20 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-06T15:04:03.363786+00:00",
+      "type": "analyse_lot",
+      "detail": "7/7 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-06T15:04:03.367696+00:00",
+      "type": "export",
+      "detail": "127 analyse(s), 0 restante(s), 0 en échec"
+    }
+  ]
+}
