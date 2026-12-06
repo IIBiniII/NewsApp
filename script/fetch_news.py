@@ -268,12 +268,15 @@ def trouver_proches_par_embedding(
     if len(textes) < 2:
         return []
 
+    print(f"→ Calcul des embeddings pour {len(textes)} article(s)...")
+
     embeddings_model = GoogleGenerativeAIEmbeddings(
         model=model,
         api_key=api_key,
         output_dimensionality=768,  # 768, 1536 ou 3072 : plus léger à stocker/comparer
     )
     vecteurs = appeler_avec_reessai(embeddings_model.embed_documents, textes)
+    print(f"  {len(vecteurs)} embedding(s) généré(s).")
 
     resultats: list[tuple[int, int, float]] = []
     for i in range(len(vecteurs)):
@@ -283,6 +286,7 @@ def trouver_proches_par_embedding(
                 resultats.append((i, j, round(score, 3)))
 
     resultats.sort(key=lambda x: x[2], reverse=True)
+    print(f"  {len(resultats)} paire(s) d'articles proches détectée(s) (seuil {seuil}).")
     return resultats
 
 
@@ -315,8 +319,15 @@ def recuperer_articles_du_jour(
     articles_du_jour: list[Article] = []
     liens_vus: set[str] = set()
 
+    print(
+        f"→ Récupération des articles publiés dans les dernières "
+        f"{fenetre_heures:.0f} h ({fuseau_str})..."
+    )
+
     for categorie, urls in FLUX_PAR_CATEGORIE.items():
+        print(f"\n  [{categorie}] {len(urls)} flux")
         for url in urls:
+            print(f"    → {url}")
             flux = feedparser.parse(
                 url,
                 agent="NewsApp/1.0 (+https://localhost)",
@@ -345,6 +356,7 @@ def recuperer_articles_du_jour(
                     )
                 )
 
+    print(f"\n  {len(articles_du_jour)} article(s) retenu(s) après filtrage.")
     return articles_du_jour
 
 
@@ -405,11 +417,18 @@ def traiter_par_lots(
         else llm.with_structured_output(LotArticlesAnalyse, method="json_schema")
     )
     resultats: list[ArticleAnalyse] = []
+    nombre_lots = (len(articles) + taille_lot - 1) // taille_lot if articles else 0
 
     for debut in range(0, len(articles), taille_lot):
         fin = min(debut + taille_lot, len(articles))
         lot = articles[debut:fin]
         indices_lot = set(range(debut, fin))
+        numero_lot = debut // taille_lot + 1
+
+        print(
+            f"\n→ Analyse LLM du lot {numero_lot}/{nombre_lots} "
+            f"({len(lot)} article(s))..."
+        )
 
         texte_lot = "\n".join(
             f"- ID=A{idx + 1} | [{art.categorie}] ({art.source}) {art.titre} "
@@ -437,13 +456,13 @@ def traiter_par_lots(
         )
 
         if dry_run or structured_llm is None:
-            print(f"=== Lot {debut // taille_lot + 1} ===")
             print(prompt)
         else:
             reponse: LotArticlesAnalyse = appeler_avec_reessai(
                 structured_llm.invoke, prompt
             )
             resultats.extend(reponse.articles)
+            print(f"  {len(reponse.articles)} article(s) analysé(s).")
 
         if fin < len(articles) and pause_secondes > 0:
             time.sleep(pause_secondes)
@@ -524,6 +543,11 @@ def exporter_articles_analyses(
         "articles": articles_enrichis,
     }
 
+    print(
+        f"→ Export de {len(articles_enrichis)} article(s) "
+        f"({payload['nombre_analyses']} analyse(s)) vers {chemin_sortie}..."
+    )
+
     chemin_sortie.parent.mkdir(parents=True, exist_ok=True)
     chemin_sortie.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2),
@@ -537,11 +561,13 @@ def exporter_articles_analyses(
 # ---------------------------------------------------------------------------
 
 if __name__ == "__main__":
+    print("=== DÉMARRAGE ===")
     articles: list[Article] = []
 
     if RSS:
+        print("\n=== ÉTAPE : RÉCUPÉRATION RSS ===")
         articles = recuperer_articles_du_jour(fuseau_str="Europe/Paris")
-        print("=== NOMBRE ARTICLES RÉCUPÉRÉS ===", len(articles))
+        print(f"=== {len(articles)} ARTICLE(S) RÉCUPÉRÉ(S) ===")
 
         DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
         DATA_PATH.write_text(
@@ -554,6 +580,7 @@ if __name__ == "__main__":
         )
 
     if IA:
+        print("\n=== ÉTAPE : ANALYSE IA ===")
         if not articles and DATA_PATH.exists():
             raw = json.loads(DATA_PATH.read_text(encoding="utf-8"))
             articles = [
@@ -567,13 +594,18 @@ if __name__ == "__main__":
                 )
                 for item in raw
             ]
+            print(f"  {len(articles)} article(s) chargé(s) depuis {DATA_PATH}.")
 
         if len(articles) >= 1:
             paires: list[tuple[int, int, float]] = []
             if len(articles) >= 2:
+                print("\n=== ÉTAPE : RECHERCHE DES DOUBLONS (EMBEDDINGS) ===")
                 textes = [construire_texte_embedding(a) for a in articles]
                 paires = trouver_proches_par_embedding(textes, seuil=0.85)
+            else:
+                print("  Un seul article : recherche de doublons ignorée.")
 
+            print("\n=== ÉTAPE : ANALYSE LLM ===")
             llm = ChatGoogleGenerativeAI(
                 model="gemini-3.5-flash-lite",
                 api_key=api_key,
@@ -588,5 +620,8 @@ if __name__ == "__main__":
                 pause_secondes=1.5,
             )
 
+            print("\n=== ÉTAPE : EXPORT ===")
             fichier_final = exporter_articles_analyses(articles, analyses)
             print(f"Fichier généré avec succès : {fichier_final}")
+        else:
+            print("Aucun article à analyser.")
