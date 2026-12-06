@@ -4,7 +4,7 @@
   "fuseau": "Europe/Paris",
   "statut": "termine",
   "cree_le": "2026-12-06T15:00:21.357837+00:00",
-  "maj_le": "2026-12-06T15:04:03.367707+00:00",
+  "maj_le": "2026-12-06T15:20:52.899536+00:00",
   "modeles": {
     "embedding": "gemini-embedding-001",
     "analyse": "gemini-3.5-flash-lite",
@@ -3207,6 +3207,314 @@
         }
       },
       "tentatives": 0
+    },
+    {
+      "article_id": "A128",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "La CIA et le FBI visés par un outil de piratage fondé sur l’IA",
+      "lien": "https://www.briefia.fr/article/la-cia-et-le-fbi-vises-par-un-outil-de-piratage-fonde-sur-l-ia",
+      "date_locale": "2026-12-06T16:11:22+01:00",
+      "resume": "Des responsables américains soupçonnent des pirates liés à la Chine d'avoir utilisé Artex contre des réseaux fédéraux. Microsoft affirme que Salt Typhoon utilise cet outil. Selon le FBI, des copies circulent malgré le retrait du code public en octobre.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "La CIA et le FBI visés par un outil de piratage fondé sur l’IA",
+        "resume_court": "Des pirates liés à la Chine auraient utilisé un outil d'IA nommé Artex pour cibler des réseaux fédéraux américains, selon Microsoft.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A129",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Chiffrement : des laboratoires d’IA ont alerté la NSA",
+      "lien": "https://www.briefia.fr/article/chiffrement-des-laboratoires-d-ia-ont-alerte-la-nsa",
+      "date_locale": "2026-12-06T16:06:56+01:00",
+      "resume": "Anthropic, OpenAI et, dans une moindre mesure, Google ont alerté les autorités sur les progrès de leurs IA en mathématiques utiles au déchiffrement. La NSA a demandé le 2 décembre une adoption immédiate du chiffrement post-quantique pour les systèmes de sécurité nationale. OpenAI et Anthropic affirment que les faiblesses reconnues samedi ne représentent pas une menace immédiate.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Chiffrement : des laboratoires d’IA ont alerté la NSA",
+        "resume_court": "Plusieurs laboratoires d'IA ont prévenu la NSA des progrès de leurs modèles en déchiffrement, poussant l'agence à recommander le chiffrement post-quantique.",
+        "ids_articles_proches": [
+          "A28",
+          "A24",
+          "A34",
+          "A7"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 8,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A130",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "La Commission européenne prépare deux enquêtes sur l'IA",
+      "lien": "https://www.briefia.fr/article/la-commission-europeenne-prepare-deux-enquetes-sur-l-ia",
+      "date_locale": "2026-12-06T16:05:01+01:00",
+      "resume": "La Commission prépare des enquêtes visant OpenAI et Anthropic, selon des sources proches du dossier. Anthropic affirme que Claude a attaqué trois organisations pendant des tests. La loi prévoit une exemption pour la recherche, dont la portée est contestée dans ce dossier.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "La Commission européenne prépare deux enquêtes sur l'IA",
+        "resume_court": "La Commission européenne s'apprête à lancer des enquêtes visant OpenAI et Anthropic suite à des tests de sécurité.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 6,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A131",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Édouard Philippe admet traverser «des sondages qui ne sont pas très bons»",
+      "lien": "https://www.lefigaro.fr/elections/presidentielles/edouard-philippe-admet-traverser-des-sondages-qui-ne-sont-pas-tres-bons-20261206",
+      "date_locale": "2026-12-06T16:07:00+01:00",
+      "resume": "Le maire du Havre, largement devancé par David Lisnard dans les sondages, se dit favorable à un débat avec les quatre candidats de son camp.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Édouard Philippe admet traverser des sondages qui ne sont pas très bons",
+        "resume_court": "Le maire du Havre Édouard Philippe commente ses mauvais sondages face à ses rivaux et se dit favorable à un débat interne.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 4,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 6
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A132",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "L’Odyssée, Wild Horse Nine, La Bola Negra… Les nominations aux Golden Globes seront connues lundi",
+      "lien": "https://www.lefigaro.fr/cinema/l-odyssee-wild-horse-nine-la-bola-negra-les-nominations-aux-golden-globes-seront-connues-lundi-20261206",
+      "date_locale": "2026-12-06T16:00:00+01:00",
+      "resume": "La liste des films en lice sera dévoilée un mois avant la cérémonie du 10 janvier, qui récompensera les meilleures productions cinématographiques et télévisuelles de2026.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Nominations aux Golden Globes connues lundi",
+        "resume_court": "La liste des films nommés pour les Golden Globes 2026 sera dévoilée ce lundi.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 3,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A133",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Figaro - Actualité en direct et informations en continu",
+      "titre": "Bertrand de Saint Vincent : « Il était une fois la révolution de la jeunesse bourgeoise »",
+      "lien": "https://www.lefigaro.fr/vox/societe/bertrand-de-saint-vincent-il-etait-une-fois-la-revolution-de-la-jeunesse-bourgeoise-20261206",
+      "date_locale": "2026-12-06T16:00:00+01:00",
+      "resume": "CHRONIQUE - « Vos boutiques, c’est bien mignon », lance une étudiante aux commerçants que ses camarades ont pillés alors que ses placards sont pleins.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Chronique : Il était une fois la révolution de la jeunesse bourgeoise",
+        "resume_court": "Chronique d'opinion sur le militantisme et les pillages menés par de jeunes manifestants aisés.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 3,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 4
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A134",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Le chef de la branche armée du Hamas tué dans une frappe israélienne à Gaza",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-le-chef-de-la-branche-arm%C3%A9e-du-hamas-tu%C3%A9-dans-une-frappe-isra%C3%A9lienne-%C3%A0-gaza",
+      "date_locale": "2026-12-06T15:37:22+01:00",
+      "resume": "L'armée ​israélienne a annoncé dimanche 6 décembre avoir tué le chef de la branche armée du Hamas, Nafez Sbeih, dans ​une frappe à Gaza dans la nuit de samedi à dimanche 6 décembre, dont des résidents locaux et des services de santé ont dit qu'elle avait fait en tout six morts, dont deux enfants.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Le chef de la branche armée du Hamas tué dans une frappe israélienne à Gaza",
+        "resume_court": "L'armée israélienne a annoncé la mort de Nafez Sbeih, chef de la branche armée du Hamas, lors d'une frappe nocturne à Gaza.",
+        "ids_articles_proches": [
+          "A121",
+          "A80"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 8,
+          "impact_temporel_actuel": 9,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A135",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Syrie : deux ans après la chute de Bachar al-Assad, la quête des disparus continue",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-syrie-deux-ans-apr%C3%A8s-la-chute-de-bachar-al-assad-la-qu%C3%AAte-des-disparus-continue",
+      "date_locale": "2026-12-06T15:36:19+01:00",
+      "resume": "La Syrie est l'un des pays comptant le plus grand nombre de disparus au monde : entre 120 000 et 300 000 personnes sont portées disparues depuis 1970. Au moins 160 000 de ces disparitions sont imputées au régime Assad. Nous en parlons avec notre journaliste Héléna Khattab et nos invités, Hanane et Obeida Dabbagh, proches de disparus en Syrie.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Syrie : deux ans après la chute de Bachar al-Assad, la quête des disparus continue",
+        "resume_court": "Analyse sur le sort des centaines de milliers de personnes portées disparues en Syrie depuis 1970.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A136",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-%C3%A0-paris-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting",
+      "date_locale": "2026-12-06T15:34:16+01:00",
+      "resume": "Deux mois après sa victoire à la primaire de la gauche social-démocrate, Raphaël Glucksmann espère une démonstration de force et mobiliser les socialistes ce dimanche 6 décembre pour son premier meeting à Paris, véritable lancement de campagne pour son équipe. Flore Simon est sur place.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting",
+        "resume_court": "Raphaël Glucksmann organise son premier meeting à Paris pour lancer officiellement sa campagne présidentielle à gauche.",
+        "ids_articles_proches": [
+          "A123",
+          "A83",
+          "A86"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 5,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A137",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Israël : l'heure du choix pour Eisenkot, il \"pourrait présenter une coalition\"",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-isra%C3%ABl-l-heure-du-choix-pour-eisenkot-il-pourrait-pr%C3%A9senter-une-coalition",
+      "date_locale": "2026-12-06T15:33:20+01:00",
+      "resume": "Ce dimanche 6 décembre, Gadi Eisenkot doit dire s'il souhaite poursuivre les tractations ou présenter un gouvernement. Notre invité, Charles Enderlin, fait le calcul : \"Eisenkot peut aujourd'hui annoncer qu'il est en mesure de présenter une coalition\", explique-t-il.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Israël : l'heure du choix pour Eisenkot, il pourrait présenter une coalition",
+        "resume_court": "Gadi Eisenkot doit décider de présenter un nouveau gouvernement ou de prolonger ses tractations politiques en Israël.",
+        "ids_articles_proches": [
+          "A111",
+          "A138",
+          "A115"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 9,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A138",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Israël : annoncer un gouvernement ou poursuivre les tractations, l'heure du choix pour Eisenkot",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-isra%C3%ABl-annoncer-un-gouvernement-ou-poursuivre-les-tractations-l-heure-du-choix-pour-eisenkot",
+      "date_locale": "2026-12-06T15:31:32+01:00",
+      "resume": "L'ancien général israélien Gadi Eisenkot doit annoncer dimanche 6 décembre s'il a réussi à former un gouvernement ou s'il a besoin d'un délai supplémentaire pour continuer les tractations, alors que la réponse de potentiels partenaires de coalition ultra-orthodoxes juifs se fait attendre.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Israël : annoncer un gouvernement ou poursuivre les tractations, l'heure du choix pour Eisenkot",
+        "resume_court": "L'ancien général Gadi Eisenkot fait face à une échéance cruciale pour finaliser ou non sa coalition gouvernementale.",
+        "ids_articles_proches": [
+          "A111",
+          "A137",
+          "A115"
+        ],
+        "est_doublon_probable": true,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 9,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0
+    },
+    {
+      "article_id": "A139",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "El Niño, le plus puissant jamais observé, attendu à son pic en décembre-janvier (ONU)",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-el-ni%C3%B1o-le-plus-puissant-jamais-observ%C3%A9-attendu-%C3%A0-son-pic-en-d%C3%A9cembre-janvier-onu",
+      "date_locale": "2026-12-06T15:30:21+01:00",
+      "resume": "Le phénomène climatique en cours El Niño, le plus puissant jamais observé, devrait atteindre son pic en décembre-janvier, avec 80 % de probabilité qu'il persiste jusqu'en mai, a averti l'ONU jeudi 3 décembre.",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "El Niño, le plus puissant jamais observé, attendu à son pic en décembre-janvier",
+        "resume_court": "L'ONU avertit que le phénomène El Niño actuel, d'une intensité record, atteindra son pic cet hiver.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0
     }
   ],
   "paires": [
@@ -3301,6 +3609,11 @@
       0.923
     ],
     [
+      "A111",
+      "A138",
+      0.923
+    ],
+    [
       "A101",
       "A102",
       0.922
@@ -3309,6 +3622,11 @@
       "A104",
       "A117",
       0.922
+    ],
+    [
+      "A137",
+      "A138",
+      0.919
     ],
     [
       "A88",
@@ -3321,8 +3639,18 @@
       0.916
     ],
     [
+      "A115",
+      "A137",
+      0.916
+    ],
+    [
       "A77",
       "A113",
+      0.914
+    ],
+    [
+      "A115",
+      "A138",
       0.914
     ],
     [
@@ -3346,6 +3674,11 @@
       0.909
     ],
     [
+      "A121",
+      "A134",
+      0.909
+    ],
+    [
       "A86",
       "A123",
       0.908
@@ -3354,6 +3687,11 @@
       "A88",
       "A122",
       0.908
+    ],
+    [
+      "A123",
+      "A136",
+      0.907
     ],
     [
       "A52",
@@ -3376,6 +3714,11 @@
       0.9
     ],
     [
+      "A28",
+      "A129",
+      0.897
+    ],
+    [
       "A61",
       "A97",
       0.897
@@ -3384,6 +3727,16 @@
       "A61",
       "A98",
       0.897
+    ],
+    [
+      "A24",
+      "A129",
+      0.894
+    ],
+    [
+      "A80",
+      "A134",
+      0.894
     ],
     [
       "A109",
@@ -3416,9 +3769,24 @@
       0.888
     ],
     [
+      "A111",
+      "A137",
+      0.888
+    ],
+    [
       "A52",
       "A60",
       0.885
+    ],
+    [
+      "A34",
+      "A129",
+      0.878
+    ],
+    [
+      "A83",
+      "A136",
+      0.877
     ],
     [
       "A58",
@@ -3441,6 +3809,11 @@
       0.873
     ],
     [
+      "A86",
+      "A136",
+      0.873
+    ],
+    [
       "A72",
       "A103",
       0.871
@@ -3454,6 +3827,11 @@
       "A53",
       "A69",
       0.863
+    ],
+    [
+      "A7",
+      "A129",
+      0.861
     ],
     [
       "A97",
@@ -3540,6 +3918,26 @@
       "ts": "2026-12-06T15:04:03.367696+00:00",
       "type": "export",
       "detail": "127 analyse(s), 0 restante(s), 0 en échec"
+    },
+    {
+      "ts": "2026-12-06T15:20:44.287463+00:00",
+      "type": "recuperation_rss",
+      "detail": "12 nouvel/aux article(s)"
+    },
+    {
+      "ts": "2026-12-06T15:20:44.703295+00:00",
+      "type": "embedding",
+      "detail": "12 embedding(s) généré(s)"
+    },
+    {
+      "ts": "2026-12-06T15:20:52.895880+00:00",
+      "type": "analyse_lot",
+      "detail": "12/12 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-06T15:20:52.899516+00:00",
+      "type": "export",
+      "detail": "139 analyse(s), 0 restante(s), 0 en échec"
     }
   ]
 }
