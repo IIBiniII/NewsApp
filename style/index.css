@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(255, 252, 252);
+}
+
+#categories{
+    display: flex;
+    
+}
+
+#cards{
+    display: flex;
+}
+
+h1 {
+    text-align: center;
+    color: #e60000ff;
+    text-decoration: underline;
+}
+.hide{
+    display: none;
+    visibility: hidden;
+}
