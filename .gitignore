@@ -1,1 +1,5 @@
 .env
+data/.fetch_news.lock
+data/*.tmp
+data/journal/*.tmp
+data/embeddings/*.tmp.npz
