@@ -1,0 +1,272 @@
+./start.sh --pipeline
+⚠️  Le port 8035 semble déjà occupé.
+   Arrête l'ancien processus : ss -ltnp | grep 8035
+ℹ️  Génération des données (ingest + digests)...
+🔄 Pipeline NewsApp (ingestion -> scoring -> digests)...
+
+
+> newsapp-backend@0.1.0 pipeline
+> tsx src/cli/run.ts
+
+◇ injected env (22) from ../.env
+[2026-12-05 11:17:18.355 +0100] INFO: Database schema up to date
+    app: "newsapp"
+    env: "development"
+    version: 2
+[2026-12-05 11:17:18.356 +0100] INFO: Source registry seeded
+    app: "newsapp"
+    env: "development"
+    sources: 17
+[2026-12-05 11:17:21.820 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "next.ink"
+    fetched: 12
+    inserted: 0
+    duplicates: 12
+    ignored: 0
+[2026-12-05 11:17:22.702 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "Hacker News (front page)"
+    fetched: 15
+    inserted: 0
+    duplicates: 15
+    ignored: 0
+[2026-12-05 11:17:24.243 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "Lobsters"
+    fetched: 12
+    inserted: 0
+    duplicates: 12
+    ignored: 0
+[2026-12-05 11:17:25.781 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "Angular releases"
+    fetched: 5
+    inserted: 0
+    duplicates: 5
+    ignored: 0
+[2026-12-05 11:17:29.922 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "Node.js releases"
+    fetched: 5
+    inserted: 0
+    duplicates: 5
+    ignored: 0
+[2026-12-05 11:17:30.900 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "Hugging Face blog"
+    fetched: 10
+    inserted: 0
+    duplicates: 10
+    ignored: 0
+[2026-12-05 11:17:31.971 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "arXiv cs.AI"
+    fetched: 10
+    inserted: 0
+    duplicates: 10
+    ignored: 0
+[2026-12-05 11:17:33.479 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "CERT-FR"
+    fetched: 15
+    inserted: 0
+    duplicates: 15
+    ignored: 0
+[2026-12-05 11:17:35.469 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "CISA KEV"
+    fetched: 15
+    inserted: 0
+    duplicates: 15
+    ignored: 0
+[2026-12-05 11:17:36.474 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "BleepingComputer"
+    fetched: 10
+    inserted: 0
+    duplicates: 10
+    ignored: 0
+[2026-12-05 11:17:38.520 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "France Info"
+    fetched: 12
+    inserted: 1
+    duplicates: 11
+    ignored: 0
+[2026-12-05 11:17:39.106 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "Le Monde"
+    fetched: 12
+    inserted: 2
+    duplicates: 10
+    ignored: 0
+[2026-12-05 11:17:40.057 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "BBC News"
+    fetched: 12
+    inserted: 1
+    duplicates: 11
+    ignored: 0
+[2026-12-05 11:17:42.083 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "Al Jazeera"
+    fetched: 12
+    inserted: 0
+    duplicates: 12
+    ignored: 0
+[2026-12-05 11:17:44.628 +0100] WARN: Échec ingestion source
+    app: "newsapp"
+    env: "development"
+    source: "Les Échos"
+    err: {
+      "type": "Error",
+      "message": "HTTP 404 Not Found",
+      "stack":
+          Error: HTTP 404 Not Found
+              at defaultTextFetcher (/home/bini/Documents/Projet/NewsApp/Backend/src/sources/fetch.ts:69:11)
+              at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+              at async fetchSource (/home/bini/Documents/Projet/NewsApp/Backend/src/sources/fetch.ts:105:23)
+              at async ingestSources (/home/bini/Documents/Projet/NewsApp/Backend/src/pipeline/ingest.ts:117:23)
+              at async runPipeline (/home/bini/Documents/Projet/NewsApp/Backend/src/pipeline/run.ts:20:18)
+              at async main (/home/bini/Documents/Projet/NewsApp/Backend/src/cli/run.ts:24:18)
+    }
+[2026-12-05 11:17:46.266 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "Nature"
+    fetched: 8
+    inserted: 0
+    duplicates: 8
+    ignored: 0
+
+Pipeline terminée
+- sources: 17 (erreurs: 1)
+- nouveaux articles: 4 (doublons: 166)
+- stories créées: 4, scorées: 4
+- digest short: 8 items (0 résumés générés)
+- digest long: 15 items (0 résumés générés)
+- durée: 29s
+[2026-12-05 11:17:47.189 +0100] INFO: Source ingérée
+    app: "newsapp"
+    env: "development"
+    source: "Quanta Magazine"
+    fetched: 5
+    inserted: 0
+    duplicates: 5
+    ignored: 0
+[2026-12-05 11:17:47.218 +0100] INFO: Pipeline terminée
+    app: "newsapp"
+    env: "development"
+    durationMs: 28862
+    ingest: {
+      "sources": 17,
+      "fetched": 170,
+      "inserted": 4,
+      "duplicates": 166,
+      "ignored": 0,
+      "errors": 1
+    }
+    dedupe: {
+      "storiesCreated": 4,
+      "storiesUpdated": 0,
+      "linksCreated": 4
+    }
+    scored: {
+      "scored": 4,
+      "skipped": 0
+    }
+    digests: [
+      {
+        "budget": "short",
+        "items": 8,
+        "summarized": 0
+      },
+      {
+        "budget": "long",
+        "items": 15,
+        "summarized": 0
+      }
+    ]
+[2026-12-05 11:17:47.218 +0100] INFO: SQLite closed
+    app: "newsapp"
+    env: "development"
+
+🚀 NewsApp — mode développement
+   API    : http://127.0.0.1:8035
+   Health : http://127.0.0.1:8035/health
+   Front  : http://localhost:4200
+   (Ctrl+C pour arrêter)
+
+
+> newsapp-local@0.1.0 dev
+> concurrently -n api,web -c blue,green "npm run dev:api" "npm run dev:web"
+
+[api] 
+[api] > newsapp-local@0.1.0 dev:api
+[api] > npm --prefix Backend run dev
+[api] 
+[web] 
+[web] > newsapp-local@0.1.0 dev:web
+[web] > npm --prefix NewsApp start
+[web] 
+[api] 
+[api] > newsapp-backend@0.1.0 dev
+[api] > tsx watch src/index.ts
+[api] 
+[web] 
+[web] > news-app@0.0.0 start
+[web] > ng serve
+[web] 
+[api] ◇ injected env (22) from ../.env
+[web] An unhandled exception occurred: Port 4200 is already in use. Use '--port' to specify a different port.
+[web] See "/tmp/ng-dZOb7R/angular-errors.log" for further details.
+[web] npm run dev:web exited with code 127
+[api] [2026-12-05 11:17:48.262 +0100] INFO: Database schema up to date
+[api]     app: "newsapp"
+[api]     env: "development"
+[api]     version: 2
+[api] [2026-12-05 11:17:48.264 +0100] INFO: Source registry seeded
+[api]     app: "newsapp"
+[api]     env: "development"
+[api]     sources: 17
+[api] [2026-12-05 11:17:48.294 +0100] INFO: NewsApp backend prêt
+[api]     app: "newsapp"
+[api]     env: "development"
+[api]     url: "http://127.0.0.1:8035"
+[api]     db: "/home/bini/Documents/Projet/NewsApp/Backend/data/news.db"
+[api]     timezone: "Europe/Paris"
+[api]     llmProvider: "lmstudio"
+[api]     llmBaseUrl: "http://127.0.0.1:1234/v1"
+[api] [2026-12-05 11:17:48.294 +0100] ERROR: Impossible de démarrer le serveur HTTP
+[api]     app: "newsapp"
+[api]     env: "development"
+[api]     err: {
+[api]       "type": "Error",
+[api]       "message": "listen EADDRINUSE: address already in use 127.0.0.1:8035",
+[api]       "stack":
+[api]           Error: listen EADDRINUSE: address already in use 127.0.0.1:8035
+[api]               at Server.setupListenHandle [as _listen2] (node:net:2390:16)
+[api]               at listenInCluster (node:net:2499:12)
+[api]               at node:net:2728:7
+[api]               at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[api]       "code": "EADDRINUSE",
+[api]       "errno": -98,
+[api]       "syscall": "listen",
+[api]       "address": "127.0.0.1",
+[api]       "port": 8035
+[api]     }

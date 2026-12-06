@@ -1,0 +1,62 @@
+<div class="page">
+  <header class="hero">
+    <p class="eyebrow">Local uniquement</p>
+    <h1>Profil</h1>
+    <p class="subtitle">Ajuste tes catégories et ton niveau pour orienter les futurs résumés.</p>
+  </header>
+
+  @if (loading()) {
+    <p class="muted">Chargement…</p>
+  } @else if (profile(); as p) {
+    <section class="panel">
+      <label class="field">
+        <span>Nom</span>
+        <input type="text" [ngModel]="p.name" (ngModelChange)="profile.set({ ...p, name: $event })" />
+      </label>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Catégories & niveau</h2>
+        <p class="muted">1 = vulgarisé, 5 = expert.</p>
+      </div>
+
+      <div class="categories">
+        @for (c of p.categories; track c.category) {
+          <div class="category-row" [class.disabled]="!c.enabled">
+            <label class="cat-toggle">
+              <input type="checkbox" [checked]="c.enabled" (change)="toggleCategory(c.category)" />
+              <span class="cat-name">{{ label(c.category) }}</span>
+            </label>
+            <div class="level">
+              <input type="range" min="1" max="5" [value]="c.level" (input)="updateLevel(c.category, +$any($event.target).value)" [disabled]="!c.enabled" />
+              <span class="level-val">{{ c.level }}</span>
+            </div>
+          </div>
+        }
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>LLM (configuration)</h2>
+        <p class="muted">Le choix du serveur se fait dans <code>.env</code> (LM Studio par défaut). Ces champs sont stockés pour l’UI future.</p>
+      </div>
+      <div class="llm-grid">
+        <div><span class="k">Provider</span><span class="v">{{ p.llm.provider || 'défaut (.env)' }}</span></div>
+        <div><span class="k">Base URL</span><span class="v">{{ p.llm.baseUrl || 'défaut (.env)' }}</span></div>
+        <div><span class="k">Modèle résumé</span><span class="v">{{ p.llm.modelSummary || 'défaut (.env)' }}</span></div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="btn-primary" (click)="save()" [disabled]="saving()">
+        {{ saving() ? 'Sauvegarde…' : 'Enregistrer' }}
+      </button>
+      @if (saved()) { <span class="saved">Enregistré.</span> }
+      @if (error()) { <span class="error">{{ error() }}</span> }
+    </div>
+  } @else if (error()) {
+    <p class="error">{{ error() }}</p>
+  }
+</div>

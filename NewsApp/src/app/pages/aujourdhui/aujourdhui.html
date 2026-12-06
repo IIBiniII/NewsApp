@@ -1,0 +1,136 @@
+<div class="page">
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Veille locale · {{ state.digest()?.date || today }}</p>
+      <h1>Aujourd’hui</h1>
+      <p class="subtitle">
+        @if (state.budget() === 'short') { Le digest essentiel, en ~3 minutes. }
+        @else { Le tour complet, en ~15 minutes. }
+      </p>
+    </div>
+    <div class="budget-toggle" role="group" aria-label="Budget de lecture">
+      <button type="button" [class.active]="state.budget() === 'short'" (click)="setBudget('short')">3 min</button>
+      <button type="button" [class.active]="state.budget() === 'long'" (click)="setBudget('long')">15 min</button>
+    </div>
+  </header>
+
+  @if (state.offline()) {
+    <div class="banner banner-warn">Hors ligne. Les données affichées viennent du cache local si disponible.</div>
+  }
+  @if (state.error()) {
+    <div class="banner banner-error">
+      <span>{{ state.error() }}</span>
+      <button type="button" class="link-btn" (click)="state.loadToday()">Réessayer</button>
+    </div>
+  }
+
+  @if (state.loading()) {
+    <div class="skeleton-list" aria-hidden="true">
+      @for (i of [1,2,3,4]; track i) {
+        <div class="skeleton-card">
+          <div class="sk sk-line short"></div>
+          <div class="sk sk-line"></div>
+          <div class="sk sk-line"></div>
+          <div class="sk sk-line long"></div>
+        </div>
+      }
+    </div>
+  } @else if (state.digest(); as digest) {
+    <div class="meta-row">
+      <span>{{ digest.itemCount }} sujets</span>
+      <span class="dot">•</span>
+      <span>Généré {{ digest.generatedAt | date:'HH:mm' }}</span>
+      @if (digest.stale) { <span class="badge stale">cache</span> }
+    </div>
+
+    @if (digest.sections.length === 0) {
+      <div class="empty">
+        <h2>Rien à afficher</h2>
+        <p>Le digest est vide pour le moment. Lance l’ingestion puis la génération.</p>
+        <code>npm run ingest && npm run digest</code>
+      </div>
+    } @else {
+      @for (section of digest.sections; track trackSection($index, section)) {
+        <section class="section">
+          <div class="section-head">
+            <h2>{{ section.label }}</h2>
+            <span class="count">{{ section.items.length }}</span>
+          </div>
+
+          <div class="cards">
+            @for (item of section.items; track trackItem($index, item)) {
+              <article class="card">
+                <div class="card-top">
+                  <span class="category cat-{{ item.category || 'default' }}">{{ formatCategory(item.category) }}</span>
+                  <span class="impact" [attr.aria-label]="'Impact ' + item.impact + ' sur 5'">
+                    @for (d of impactDots(item.impact); track $index) {
+                      <span class="dot-i" [class.full]="d === 'full'"></span>
+                    }
+                  </span>
+                  <span class="source">{{ item.source.name }}</span>
+                  @if (item.source.publishedAt) {
+                    <span class="time">{{ item.source.publishedAt | date:'dd/MM HH:mm' }}</span>
+                  }
+                  <span class="readtime">~{{ readingMinutes(item) }} min</span>
+                </div>
+
+                <h3 class="title">{{ item.title }}</h3>
+
+                @if (item.summary; as s) {
+                  <p class="tldr">{{ s.tldr }}</p>
+
+                  @if (s.whyItMatters) {
+                    <p class="why"><span class="label">Pourquoi c’est important :</span> {{ s.whyItMatters }}</p>
+                  }
+
+                  @if (s.keyPoints.length > 0) {
+                    <ul class="points">
+                      @for (point of s.keyPoints; track point) {
+                        <li>{{ point }}</li>
+                      }
+                    </ul>
+                  }
+
+                  @if (s.context) {
+                    <details class="detail-block">
+                      <summary>Contexte</summary>
+                      <p>{{ s.context }}</p>
+                    </details>
+                  }
+                  @if (s.technical) {
+                    <details class="detail-block">
+                      <summary>Détails techniques</summary>
+                      <p>{{ s.technical }}</p>
+                    </details>
+                  }
+                } @else {
+                  <p class="tldr muted">Résumé en attente. Le digest a été construit sans résumé pour cet article.</p>
+                }
+
+                <div class="card-actions">
+                  <a class="btn-primary" [href]="item.source.url" target="_blank" rel="noopener noreferrer">Ouvrir la source</a>
+                  @if (item.isMustRead) { <span class="badge must">À lire</span> }
+                  @if (item.clickbait >= 3) { <span class="badge warn">clickbait</span> }
+                </div>
+              </article>
+            }
+          </div>
+        </section>
+      }
+
+      <div class="end-state">
+        <div class="end-mark">✓</div>
+        <h2>Tu es à jour</h2>
+        <p>Fin du digest {{ digest.budget === 'short' ? '3 minutes' : '15 minutes' }}. Reviens demain matin.</p>
+      </div>
+    }
+  } @else {
+    <div class="empty">
+      <h2>Aucun digest prêt</h2>
+      <p>Génère ton premier digest local :</p>
+      <code>npm run ingest && npm run digest</code>
+      <p class="hint">Puis recharge cette page.</p>
+      <button type="button" class="btn-primary" (click)="state.loadToday()">Recharger</button>
+    </div>
+  }
+</div>

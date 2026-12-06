@@ -1,0 +1,30 @@
+{
+  "name": "newsapp-local",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NewsApp — veille quotidienne 100 % locale",
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green --kill-others-on-fail \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "npm --prefix Backend run dev",
+    "dev:web": "npm --prefix NewsApp start",
+    "build": "npm --prefix Backend run build && npm --prefix NewsApp run build",
+    "start": "npm --prefix Backend start",
+    "migrate": "npm --prefix Backend run migrate",
+    "seed": "npm --prefix Backend run seed",
+    "test": "npm --prefix Backend run test",
+    "typecheck": "npm --prefix Backend run typecheck",
+    "format": "npm --prefix Backend run format && npm --prefix NewsApp exec prettier -- --write \"src/**/*.{ts,html,css}\"",
+    "setup": "npm install && npm --prefix Backend install && npm --prefix NewsApp install",
+    "ingest": "npm --prefix Backend run ingest --",
+    "digest": "npm --prefix Backend run digest --",
+    "backup": "npm --prefix Backend run backup",
+    "pipeline": "npm --prefix Backend run pipeline --",
+    "app": "./start.sh",
+    "app:prod": "./start-prod.sh",
+    "pipeline:sh": "./pipeline.sh",
+    "check": "./test.sh"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

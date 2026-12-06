@@ -1,0 +1,1 @@
+- Ajouter un système de like qui me permet de notifier quel sont les articles m'intéressant le plus, afin de me les mettres en avant
