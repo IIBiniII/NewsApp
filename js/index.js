@@ -1,5 +1,23 @@
 let lastCategorie = null;
 
+function scoreArticle(article) {
+    const s = article?.analyse?.scores;
+    if (!s) return 0;
+
+    const positif =
+        (s.impact_temporel_actuel ?? 0) * 0.35 +
+        (s.importance_info ?? 0) * 0.25 +
+        (s.fiabilite_et_factuel ?? 0) * 0.20 +
+        (s.profondeur_technique_ou_scientifique ?? 0) * 0.20;
+
+    const malus =
+        (s.incitation_au_clic ?? 0) * 0.10 +
+        (article?.analyse?.est_doublon_probable ? 1 : 0);
+
+    const brut = positif - malus;
+    return Math.max(0, Math.min(100, Math.round((brut / 10) * 100)));
+}
+
 document.addEventListener("DOMContentLoaded", async () => {
     const news = await lireJson();
     const categorieUniques = [...new Set(news?.articles.map(u => u.categorie))];
@@ -29,6 +47,8 @@ document.addEventListener("DOMContentLoaded", async () => {
 
             news.articles
                 .filter(val => val.categorie === cat)
+                .map(element => ({ ...element, scoreGlobal: scoreArticle(element) }))
+                .sort((a, b) => b.scoreGlobal - a.scoreGlobal)
                 .forEach(element => createCard(element, cardsDiv));
 
             lastCategorie = cat;
