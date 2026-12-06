@@ -1,8 +1,0 @@
-<div class="content">
-    <p>OUI</p>
-    <ul>
-        @for (item of news(); track item.id) {
-            <li><app-card [titre]="item.titre" [description]="item.fait" class="card"></app-card></li>
-        }
-    </ul>
-</div>
