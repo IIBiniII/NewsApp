@@ -1,6 +1,6 @@
 async function lireJson() {
   try {
-    const reponse = await fetch('../data/article_jour_analyse.json');
+    const reponse = await fetch('/NewsApp/data/article_jour_analyse.json');
     if (!reponse.ok) {
       throw new Error(`Erreur HTTP : ${reponse.status}`);
     }
