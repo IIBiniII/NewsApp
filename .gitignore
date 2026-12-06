@@ -1,18 +1,29 @@
-# Angular specific
+# ==========================================
+# Angular & Frontend
+# ==========================================
 */dist/
 */out-tsc/
 */tmp/
 */coverage/
 */e2e/test-output/
 */.angular/
-*/.vscode/
-.angular/
+*/.angular-cli.json
+*/.ng/
 
-# Node modules and dependency files
+# ==========================================
+# Node modules & Dépendances
+# ==========================================
 node_modules/
 */node_modules/
 
-# Environment files
+# ==========================================
+# TypeScript cache
+# ==========================================
+*.tsbuildinfo
+
+# ==========================================
+# Fichiers d'environnement (.env)
+# ==========================================
 .env
 .env.*
 !.env.example
@@ -20,14 +31,9 @@ node_modules/
 */.env.*
 !*/.env.example
 
-# Angular CLI and build artefacts
-*/.angular-cli.json
-*/.ng/
-
-# TypeScript cache
-*.tsbuildinfo
-
+# ==========================================
 # Logs
+# ==========================================
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
@@ -35,7 +41,9 @@ yarn-error.log*
 */logs/*
 !*/logs/.gitkeep
 
-# Local SQLite data
+# ==========================================
+# Base de données locale (SQLite) & Backups
+# ==========================================
 *.db
 *.db-shm
 *.db-wal
@@ -44,5 +52,13 @@ Backend/data/*
 Backend/backups/*
 !Backend/backups/.gitkeep
 
-# OS / editor
+# ==========================================
+# Système d'exploitation & Éditeurs (IDE)
+# ==========================================
 .DS_Store
+Thumbs.db
+*/.vscode/*
+!*/.vscode/settings.json
+!*/.vscode/tasks.json
+!*/.vscode/launch.json
+!*/.vscode/extensions.json
