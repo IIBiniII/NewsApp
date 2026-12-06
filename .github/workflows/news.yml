@@ -1,0 +1,15 @@
+jobs:
+  fetch-news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Exécuter fetch_news.py
+        env:
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          RUN_RSS: ${{ vars.RUN_RSS || 'true' }}
+          RUN_IA: ${{ vars.RUN_IA || 'true' }}
+        run: python script/fetch_news.py

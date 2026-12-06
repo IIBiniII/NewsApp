@@ -1,0 +1,5 @@
+feedparser
+numpy
+python-dotenv
+langchain-google-genai
+pydantic
