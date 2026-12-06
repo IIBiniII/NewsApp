@@ -11,7 +11,6 @@ from zoneinfo import ZoneInfo
 
 import feedparser
 import numpy as np
-from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
 from pydantic import BaseModel, Field
 
@@ -21,15 +20,10 @@ from pydantic import BaseModel, Field
 # ---------------------------------------------------------------------------
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-ENV_PATH = BASE_DIR / ".env"
-
-loaded = load_dotenv(dotenv_path=ENV_PATH, override=True)
-if not loaded:
-    raise FileNotFoundError(f"Fichier .env introuvable : {ENV_PATH}")
 
 api_key = os.environ.get("GEMINI_KEY")
 if not api_key:
-    raise ValueError("La variable GEMINI_KEY est absente ou vide dans le .env")
+    raise ValueError("La variable GEMINI_KEY est absente ou vide dans l'environnement")
 
 DATA_PATH = BASE_DIR / "data" / "articles_jour.json"
 ANALYSE_PATH = BASE_DIR / "data" / "article_jour_analyse.json"
