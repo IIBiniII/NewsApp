@@ -1,9 +1,11 @@
+import fcntl
 import json
 import os
 import re
+import sys
 import time
 import unicodedata
-from dataclasses import asdict, dataclass
+from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -28,6 +30,23 @@ if not api_key:
 
 DATA_PATH = BASE_DIR / "data" / "articles_jour.json"
 ANALYSE_PATH = BASE_DIR / "data" / "article_jour_analyse.json"
+JOURNAL_DIR = BASE_DIR / "data" / "journal"
+EMBEDDINGS_DIR = BASE_DIR / "data" / "embeddings"
+LOCK_PATH = BASE_DIR / "data" / ".fetch_news.lock"
+
+# Version du format du journal et du prompt : à incrémenter pour invalider le cache.
+JOURNAL_VERSION = 1
+PROMPT_VERSION = 1
+
+# V1 : journal du jour uniquement, purgé au-delà de 7 jours.
+RETENTION_JOURS = 7
+
+MODELE_EMBEDDING = "gemini-embedding-001"
+MODELE_ANALYSE = "gemini-3.5-flash-lite"
+SEUIL_DOUBLON = 0.85
+TAILLE_LOT_ANALYSE = 20
+TAILLE_LOT_EMBEDDING = 100
+PAUSE_ENTRE_LOTS = 4.0
 
 RSS = os.getenv("RUN_RSS", "true").strip().lower() in {"1", "true", "yes", "on"}
 IA = os.getenv("RUN_IA", "true").strip().lower() in {"1", "true", "yes", "on"}
@@ -68,6 +87,7 @@ class Article:
     lien: str
     date_locale: datetime | None
     resume: str
+    article_id: str = ""
 
 
 class ArticleResume(BaseModel):
@@ -216,6 +236,72 @@ def trouver_articles_proches(
 T = TypeVar("T")
 
 
+# Le step GitHub Actions est limité à 5 min : on garde une marge pour sauvegarder
+# le journal avant que le runner ne tue le processus.
+DUREE_MAX_RUN = 5 * 60
+MARGE_AVANT_FIN = 20
+_DEBUT_RUN = time.monotonic()
+
+
+class QuotaEpuiseError(RuntimeError):
+    """Quota journalier épuisé : inutile de réessayer avant le reset."""
+
+
+class QuotaMinuteError(RuntimeError):
+    """Quota par minute atteint : l'attente nécessaire dépasse le run."""
+
+    def __init__(self, message: str, delai: float | None = None) -> None:
+        super().__init__(message)
+        self.delai = delai
+
+
+def _erreur_quota_journalier(message: str) -> bool:
+    return "PerDay" in message or "per_day" in message
+
+
+def _erreur_quota_minute(message: str) -> bool:
+    return (
+        "PerMinute" in message
+        or "per_minute" in message
+        or "RESOURCE_EXHAUSTED" in message
+        or re.search(r"\b429\b", message) is not None
+    )
+
+
+def _delai_reessai(message: str) -> float | None:
+    """Lit le délai conseillé par l'API (retry in 27s, retryDelay, Retry-After)."""
+    motifs = (
+        r"retry in\s+([0-9]+(?:\.[0-9]+)?)\s*s",
+        r"retryDelay[^0-9]*([0-9]+(?:\.[0-9]+)?)\s*s",
+        r"retry_delay\s*\{\s*seconds:\s*([0-9]+)",
+        r"Retry-After[:\s]+([0-9]+(?:\.[0-9]+)?)",
+    )
+    for motif in motifs:
+        trouve = re.search(motif, message, re.IGNORECASE)
+        if trouve:
+            return float(trouve.group(1))
+    return None
+
+
+def _temps_restant() -> float:
+    return DUREE_MAX_RUN - (time.monotonic() - _DEBUT_RUN)
+
+
+def _erreur_definitive(message: str) -> bool:
+    marqueurs = (
+        "INVALID_ARGUMENT",
+        "PERMISSION_DENIED",
+        "UNAUTHENTICATED",
+        "NOT_FOUND",
+        "API_KEY_INVALID",
+        "API key not valid",
+        "invalid model",
+    )
+    if any(marqueur in message for marqueur in marqueurs):
+        return True
+    return re.search(r"\b(400|401|403|404)\b", message) is not None
+
+
 def appeler_avec_reessai(
     fonction: Callable[..., T],
     *args,
@@ -224,17 +310,44 @@ def appeler_avec_reessai(
     facteur: float = 2.0,
     **kwargs,
 ) -> T:
-    """Appelle `fonction` et réessaie avec un backoff exponentiel en cas d'échec."""
+    """Appelle `fonction` et réessaie avec un backoff exponentiel en cas d'échec.
+
+    Les erreurs définitives (clé refusée, modèle inexistant...) sont relancées
+    immédiatement. Un quota journalier épuisé lève `QuotaEpuiseError` sans
+    consommer les tentatives. Un quota par minute est attendu si le délai
+    annoncé tient dans le temps restant du run, sinon `QuotaMinuteError`.
+    """
     delai = delai_initial
-    for tentative in range(1, tentatives_max + 1):
+    tentative = 0
+    while tentative < tentatives_max:
         try:
             return fonction(*args, **kwargs)
         except Exception as erreur:
-            if tentative == tentatives_max:
+            message = str(erreur)
+            if _erreur_quota_journalier(message):
+                raise QuotaEpuiseError(message) from erreur
+            if _erreur_quota_minute(message):
+                delai_quota = _delai_reessai(message)
+                if (
+                    delai_quota is not None
+                    and delai_quota + MARGE_AVANT_FIN <= _temps_restant()
+                ):
+                    attente = delai_quota + MARGE_AVANT_FIN
+                    print(
+                        f"Quota par minute atteint : attente de {attente:.0f}s "
+                        "avant de réessayer."
+                    )
+                    time.sleep(attente)
+                    continue
+                raise QuotaMinuteError(message, delai_quota) from erreur
+            if _erreur_definitive(message):
+                raise
+            tentative += 1
+            if tentative >= tentatives_max:
                 raise
             print(
                 f"Échec de l'appel LLM (tentative {tentative}/{tentatives_max}) : "
-                f"{erreur}. Nouvelle tentative dans {delai:.0f}s..."
+                f"{message}. Nouvelle tentative dans {delai:.0f}s..."
             )
             time.sleep(delai)
             delai *= facteur
@@ -260,31 +373,84 @@ def construire_texte_embedding(article: Article) -> str:
     return article.titre
 
 
-def trouver_proches_par_embedding(
-    textes: list[str],
-    seuil: float = 0.85,
-    model: str = "gemini-embedding-001",
-) -> list[tuple[int, int, float]]:
-    if len(textes) < 2:
+def charger_embeddings(chemin: Path) -> dict[str, np.ndarray]:
+    """Charge un fichier .npz d'embeddings, ou renvoie un dictionnaire vide."""
+    if not chemin.exists():
+        return {}
+    try:
+        with np.load(chemin) as donnees:
+            return {cle: donnees[cle].astype(np.float32) for cle in donnees.files}
+    except Exception as erreur:
+        print(f"  ⚠ Fichier d'embeddings illisible ({chemin}) : {erreur}. Recalcul complet.")
+        return {}
+
+
+def sauvegarder_embeddings(chemin: Path, embeddings: dict[str, np.ndarray]) -> None:
+    """Écrit le fichier .npz de façon atomique."""
+    chemin.parent.mkdir(parents=True, exist_ok=True)
+    temporaire = chemin.parent / f"{chemin.name}.tmp.npz"
+    np.savez_compressed(temporaire, **embeddings)
+    os.replace(temporaire, chemin)
+
+
+def completer_embeddings(
+    articles: list[Article],
+    embeddings: dict[str, np.ndarray],
+    chemin: Path,
+    taille_lot: int = TAILLE_LOT_EMBEDDING,
+) -> int:
+    """Calcule uniquement les embeddings manquants, lot par lot, avec sauvegarde."""
+    manquants = [a for a in articles if a.article_id and a.article_id not in embeddings]
+    if not manquants:
+        print(f"  Embeddings déjà en cache : {len(embeddings)} vecteur(s) disponible(s).")
+        return 0
+
+    print(
+        f"→ Calcul de {len(manquants)} embedding(s) manquant(s) "
+        f"(taille de lot : {taille_lot})..."
+    )
+    embeddings_model = GoogleGenerativeAIEmbeddings(
+        model=MODELE_EMBEDDING,
+        api_key=api_key,
+        output_dimensionality=768,
+    )
+
+    total = 0
+    for debut in range(0, len(manquants), taille_lot):
+        lot = manquants[debut:debut + taille_lot]
+        textes = [construire_texte_embedding(a) for a in lot]
+        vecteurs = appeler_avec_reessai(embeddings_model.embed_documents, textes)
+        for article, vecteur in zip(lot, vecteurs):
+            embeddings[article.article_id] = np.asarray(vecteur, dtype=np.float32)
+        total += len(vecteurs)
+        sauvegarder_embeddings(chemin, embeddings)
+        print(f"  {total}/{len(manquants)} embedding(s) généré(s) et sauvegardé(s).")
+
+    return total
+
+
+def calculer_paires_depuis_embeddings(
+    articles: list[Article],
+    embeddings: dict[str, np.ndarray],
+    seuil: float = SEUIL_DOUBLON,
+) -> list[tuple[str, str, float]]:
+    """Calcule les paires proches à partir des embeddings en cache (aucun appel API)."""
+    disponibles = [
+        (a.article_id, embeddings[a.article_id])
+        for a in articles
+        if a.article_id in embeddings
+    ]
+    if len(disponibles) < 2:
         return []
 
-    print(f"→ Calcul des embeddings pour {len(textes)} article(s)...")
-
-    embeddings_model = GoogleGenerativeAIEmbeddings(
-        model=model,
-        api_key=api_key,
-        output_dimensionality=768,  # 768, 1536 ou 3072 : plus léger à stocker/comparer
-    )
-    vecteurs = appeler_avec_reessai(embeddings_model.embed_documents, textes)
-    print(f"  {len(vecteurs)} embedding(s) généré(s).")
-
-    resultats: list[tuple[int, int, float]] = []
-    for i in range(len(vecteurs)):
-        for j in range(i + 1, len(vecteurs)):
-            score = similarite_cosinus(vecteurs[i], vecteurs[j])
+    resultats: list[tuple[str, str, float]] = []
+    for i in range(len(disponibles)):
+        id1, vec1 = disponibles[i]
+        for j in range(i + 1, len(disponibles)):
+            id2, vec2 = disponibles[j]
+            score = similarite_cosinus(vec1, vec2)
             if score >= seuil:
-                resultats.append((i, j, round(score, 3)))
-
+                resultats.append((id1, id2, round(score, 3)))
     resultats.sort(key=lambda x: x[2], reverse=True)
     print(f"  {len(resultats)} paire(s) d'articles proches détectée(s) (seuil {seuil}).")
     return resultats
@@ -387,17 +553,15 @@ def afficher_articles_du_jour(articles: list[Article], fuseau_str: str = "Europe
 # ---------------------------------------------------------------------------
 
 def _formater_contexte_paires(
-    indices_lot: set[int],
-    paires: list[tuple[int, int, float]] | None,
+    ids_lot: set[str],
+    paires: list[tuple[str, str, float]] | None,
 ) -> str:
     if not paires:
         return "Aucune paire similaire fournie."
 
     lignes: list[str] = []
-    for idx1, idx2, score in paires:
-        if idx1 in indices_lot or idx2 in indices_lot:
-            id1 = f"A{idx1 + 1}"
-            id2 = f"A{idx2 + 1}"
+    for id1, id2, score in paires:
+        if id1 in ids_lot or id2 in ids_lot:
             lignes.append(f"- {id1} et {id2} sont proches (similarité : {score:.3f})")
 
     return "\n".join(lignes) if lignes else "Aucune paire similaire dans ce lot."
@@ -406,24 +570,36 @@ def _formater_contexte_paires(
 def traiter_par_lots(
     articles: list[Article],
     llm: ChatGoogleGenerativeAI | None,
-    paires: list[tuple[int, int, float]] | None = None,
-    taille_lot: int = 12,
-    pause_secondes: float = 1.5,
+    paires: list[tuple[str, str, float]] | None = None,
+    taille_lot: int = TAILLE_LOT_ANALYSE,
+    pause_secondes: float = PAUSE_ENTRE_LOTS,
     dry_run: bool = False,
+    indices_a_traiter: list[int] | None = None,
+    on_lot_termine: Callable[[list[ArticleAnalyse], list[str]], None] | None = None,
 ) -> list[ArticleAnalyse]:
+    """Analyse les articles indiqués, lot par lot.
+
+    `indices_a_traiter` permet de ne traiter qu'une partie des articles (reprise).
+    `on_lot_termine(analyses, ids_lot)` est appelé après chaque lot réussi pour
+    persister l'avancement.
+    """
     structured_llm = (
         None
         if dry_run or llm is None
         else llm.with_structured_output(LotArticlesAnalyse, method="json_schema")
     )
     resultats: list[ArticleAnalyse] = []
-    nombre_lots = (len(articles) + taille_lot - 1) // taille_lot if articles else 0
+    indices = (
+        list(range(len(articles)))
+        if indices_a_traiter is None
+        else list(indices_a_traiter)
+    )
+    nombre_lots = (len(indices) + taille_lot - 1) // taille_lot if indices else 0
 
-    for debut in range(0, len(articles), taille_lot):
-        fin = min(debut + taille_lot, len(articles))
-        lot = articles[debut:fin]
-        indices_lot = set(range(debut, fin))
-        numero_lot = debut // taille_lot + 1
+    for numero_lot, debut in enumerate(range(0, len(indices), taille_lot), start=1):
+        indices_lot = indices[debut:debut + taille_lot]
+        lot = [articles[idx] for idx in indices_lot]
+        ids_lot = [art.article_id for art in lot]
 
         print(
             f"\n→ Analyse LLM du lot {numero_lot}/{nombre_lots} "
@@ -431,12 +607,12 @@ def traiter_par_lots(
         )
 
         texte_lot = "\n".join(
-            f"- ID=A{idx + 1} | [{art.categorie}] ({art.source}) {art.titre} "
+            f"- ID={art.article_id} | [{art.categorie}] ({art.source}) {art.titre} "
             f"| Lien: {art.lien} | Résumé: {art.resume[:280]}"
-            for idx, art in enumerate(lot, start=debut)
+            for art in lot
         )
 
-        contexte_paires = _formater_contexte_paires(indices_lot, paires)
+        contexte_paires = _formater_contexte_paires(set(ids_lot), paires)
 
         prompt = (
             "Tu es un éditeur de veille.\n"
@@ -463,8 +639,10 @@ def traiter_par_lots(
             )
             resultats.extend(reponse.articles)
             print(f"  {len(reponse.articles)} article(s) analysé(s).")
+            if on_lot_termine is not None:
+                on_lot_termine(reponse.articles, ids_lot)
 
-        if fin < len(articles) and pause_secondes > 0:
+        if numero_lot < nombre_lots and pause_secondes > 0:
             time.sleep(pause_secondes)
 
     return resultats
@@ -492,48 +670,232 @@ def _parser_date_locale(valeur: datetime | str | None) -> datetime | None:
         return None
 
 
-def exporter_articles_analyses(
-    articles: list[Article],
-    analyses: list[ArticleAnalyse],
-    chemin_sortie: Path = ANALYSE_PATH,
-    fuseau_str: str = "Europe/Paris",
-) -> Path:
-    """
-    Associe chaque article d'origine à son analyse LLM (`ArticleAnalyse`)
-    via son identifiant A1, A2... et sauvegarde le tout dans `article_jour_analyse.json`.
-    """
-    analyses_par_id: dict[str, ArticleAnalyse] = {
-        item.article_id: item for item in analyses
+# ---------------------------------------------------------------------------
+# Journal de reprise
+# ---------------------------------------------------------------------------
+
+def chemin_journal(date_jour: str) -> Path:
+    return JOURNAL_DIR / f"{date_jour}.json"
+
+
+def chemin_embeddings(date_jour: str) -> Path:
+    return EMBEDDINGS_DIR / f"{date_jour}.npz"
+
+
+def journal_vide(date_jour: str, fuseau_str: str) -> dict:
+    maintenant = datetime.now(timezone.utc).isoformat()
+    return {
+        "version": JOURNAL_VERSION,
+        "date": date_jour,
+        "fuseau": fuseau_str,
+        "statut": "en_cours",
+        "cree_le": maintenant,
+        "maj_le": maintenant,
+        "modeles": {
+            "embedding": MODELE_EMBEDDING,
+            "analyse": MODELE_ANALYSE,
+            "version_prompt": PROMPT_VERSION,
+        },
+        "articles": [],
+        "paires": [],
+        "quota": {"bloque_jusqua": None, "derniere_erreur": None},
+        "actions": [],
     }
 
-    articles_enrichis: list[dict] = []
 
-    for idx, art in enumerate(articles):
-        article_id = f"A{idx + 1}"
-        analyse = analyses_par_id.get(article_id)
+def journaliser(journal: dict, type_action: str, detail: str) -> None:
+    journal.setdefault("actions", []).append(
+        {
+            "ts": datetime.now(timezone.utc).isoformat(),
+            "type": type_action,
+            "detail": detail,
+        }
+    )
 
-        donnees_base = {
-            "article_id": article_id,
+
+def sauvegarder_journal(journal: dict, chemin: Path) -> None:
+    """Écrit le journal de façon atomique pour résister à une interruption."""
+    journal["maj_le"] = datetime.now(timezone.utc).isoformat()
+    chemin.parent.mkdir(parents=True, exist_ok=True)
+    temporaire = chemin.with_name(chemin.name + ".tmp")
+    temporaire.write_text(
+        json.dumps(journal, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    os.replace(temporaire, chemin)
+
+
+def charger_journal(chemin: Path) -> dict | None:
+    if not chemin.exists():
+        return None
+    try:
+        journal = json.loads(chemin.read_text(encoding="utf-8"))
+    except Exception as erreur:
+        print(f"  ⚠ Journal illisible ({chemin}) : {erreur}. Il sera recréé.")
+        return None
+
+    if journal.get("version") != JOURNAL_VERSION:
+        print(
+            f"  ⚠ Version de journal inconnue ({journal.get('version')}). "
+            "Il sera recréé."
+        )
+        return None
+
+    journal.setdefault("articles", [])
+    journal.setdefault("paires", [])
+    journal.setdefault("actions", [])
+    journal.setdefault("quota", {"bloque_jusqua": None, "derniere_erreur": None})
+
+    modeles = journal.get("modeles") or {}
+    journal["modeles"] = modeles
+    if (
+        modeles.get("version_prompt") != PROMPT_VERSION
+        or modeles.get("analyse") != MODELE_ANALYSE
+    ):
+        if any(article.get("analyse") is not None for article in journal["articles"]):
+            print("  Prompt ou modèle d'analyse modifié : analyses invalidées.")
+        for article in journal["articles"]:
+            if article.get("analyse") is not None:
+                article["analyse"] = None
+            if article.get("statut") == "analyse_ok":
+                article["statut"] = "embedding_ok"
+            article["tentatives"] = 0
+        modeles["version_prompt"] = PROMPT_VERSION
+        modeles["analyse"] = MODELE_ANALYSE
+    modeles.setdefault("embedding", MODELE_EMBEDDING)
+
+    return journal
+
+
+def _prochain_numero_article(journal: dict) -> int:
+    numeros = [
+        int(article["article_id"][1:])
+        for article in journal["articles"]
+        if str(article.get("article_id", "")).startswith("A")
+        and str(article.get("article_id", ""))[1:].isdigit()
+    ]
+    return max(numeros, default=0) + 1
+
+
+def fusionner_articles_journal(journal: dict, nouveaux: list[Article]) -> int:
+    """Ajoute les articles inédits en conservant les IDs et analyses existants."""
+    liens = {
+        article["lien"]: article
+        for article in journal["articles"]
+        if article.get("lien")
+    }
+    prochain = _prochain_numero_article(journal)
+    ajoutes = 0
+
+    for art in nouveaux:
+        if art.lien and art.lien in liens:
+            continue
+
+        entree = {
+            "article_id": f"A{prochain}",
             "categorie": art.categorie,
             "source": art.source,
             "titre": art.titre,
             "lien": art.lien,
             "date_locale": _serialiser_valeur(art.date_locale),
             "resume": art.resume,
+            "statut": "recu",
+            "analyse": None,
+            "tentatives": 0,
         }
+        journal["articles"].append(entree)
+        if art.lien:
+            liens[art.lien] = entree
+        prochain += 1
+        ajoutes += 1
 
-        if analyse is not None:
-            donnees_base["analyse"] = {
-                "titre_reformule": analyse.titre,
-                "resume_court": analyse.resume_court,
-                "ids_articles_proches": analyse.ids_articles_proches,
-                "est_doublon_probable": analyse.est_doublon_probable,
-                "scores": analyse.scores.model_dump(),
+    return ajoutes
+
+
+def articles_depuis_journal(journal: dict) -> list[Article]:
+    return [
+        Article(
+            categorie=article["categorie"],
+            source=article["source"],
+            titre=article["titre"],
+            lien=article.get("lien", ""),
+            date_locale=_parser_date_locale(article.get("date_locale")),
+            resume=article.get("resume", ""),
+            article_id=article["article_id"],
+        )
+        for article in journal["articles"]
+    ]
+
+
+def ecrire_snapshot_articles(journal: dict) -> None:
+    """Écrit `articles_jour.json` à partir du journal (sans les champs de reprise)."""
+    champs_exclus = {"analyse", "statut", "tentatives"}
+    donnees = [
+        {cle: valeur for cle, valeur in article.items() if cle not in champs_exclus}
+        for article in journal["articles"]
+    ]
+    DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
+    DATA_PATH.write_text(
+        json.dumps(donnees, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+
+def purger_anciens_fichiers(jours: int = RETENTION_JOURS) -> None:
+    """Supprime les journaux et embeddings plus vieux que `jours` jours."""
+    limite = datetime.now(timezone.utc) - timedelta(days=jours)
+    supprimes = 0
+
+    for dossier, motif in ((JOURNAL_DIR, "*.json"), (EMBEDDINGS_DIR, "*.npz")):
+        if not dossier.exists():
+            continue
+        for fichier in dossier.glob(motif):
+            try:
+                date_fichier = datetime.fromisoformat(fichier.stem)
+            except ValueError:
+                continue
+            date_fichier = date_fichier.replace(tzinfo=timezone.utc)
+            if date_fichier < limite:
+                fichier.unlink(missing_ok=True)
+                supprimes += 1
+
+    if supprimes:
+        print(f"  {supprimes} fichier(s) de plus de {jours} jour(s) purgé(s).")
+
+
+def acquerir_verrou():
+    """Verrou exclusif non bloquant pour éviter deux runs simultanés."""
+    LOCK_PATH.parent.mkdir(parents=True, exist_ok=True)
+    handle = LOCK_PATH.open("w")
+    try:
+        fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        handle.close()
+        return None
+    return handle
+
+
+def exporter_articles_analyses(
+    journal: dict,
+    chemin_sortie: Path = ANALYSE_PATH,
+    fuseau_str: str = "Europe/Paris",
+) -> Path:
+    """Reconstruit `article_jour_analyse.json` à partir du journal du jour."""
+    articles_enrichis: list[dict] = []
+
+    for article in journal["articles"]:
+        articles_enrichis.append(
+            {
+                "article_id": article["article_id"],
+                "categorie": article["categorie"],
+                "source": article["source"],
+                "titre": article["titre"],
+                "lien": article.get("lien", ""),
+                "date_locale": article.get("date_locale"),
+                "resume": article.get("resume", ""),
+                "analyse": article.get("analyse"),
             }
-        else:
-            donnees_base["analyse"] = None
-
-        articles_enrichis.append(donnees_base)
+        )
 
     payload = {
         "mis_a_jour_le": datetime.now(timezone.utc).isoformat(),
@@ -549,10 +911,12 @@ def exporter_articles_analyses(
     )
 
     chemin_sortie.parent.mkdir(parents=True, exist_ok=True)
-    chemin_sortie.write_text(
+    temporaire = chemin_sortie.with_name(chemin_sortie.name + ".tmp")
+    temporaire.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
+    os.replace(temporaire, chemin_sortie)
     return chemin_sortie
 
 
@@ -561,67 +925,253 @@ def exporter_articles_analyses(
 # ---------------------------------------------------------------------------
 
 if __name__ == "__main__":
+    FUSEAU = "Europe/Paris"
     print("=== DÉMARRAGE ===")
-    articles: list[Article] = []
 
+    verrou = acquerir_verrou()
+    if verrou is None:
+        print("Un autre run est déjà en cours (verrou actif). Arrêt.")
+        sys.exit(0)
+
+    purger_anciens_fichiers(RETENTION_JOURS)
+
+    date_jour = datetime.now(ZoneInfo(FUSEAU)).strftime("%Y-%m-%d")
+    chemin = chemin_journal(date_jour)
+    journal = charger_journal(chemin)
+    if journal is None:
+        journal = journal_vide(date_jour, FUSEAU)
+        print(f"  Nouveau journal : {chemin}")
+    else:
+        print(f"  Journal repris : {chemin} ({len(journal['articles'])} article(s))")
+
+    bloque_jusqua = (journal.get("quota") or {}).get("bloque_jusqua")
+    if bloque_jusqua:
+        try:
+            fin_blocage = datetime.fromisoformat(bloque_jusqua)
+        except ValueError:
+            fin_blocage = None
+        if fin_blocage is not None and fin_blocage > datetime.now(ZoneInfo(FUSEAU)):
+            print(f"  Quota en attente jusqu'à {bloque_jusqua} : rien à faire.")
+            sys.exit(0)
+
+    # --- Récupération RSS ---
     if RSS:
         print("\n=== ÉTAPE : RÉCUPÉRATION RSS ===")
-        articles = recuperer_articles_du_jour(fuseau_str="Europe/Paris")
-        print(f"=== {len(articles)} ARTICLE(S) RÉCUPÉRÉ(S) ===")
+        nouveaux = recuperer_articles_du_jour(fuseau_str=FUSEAU)
+        ajoutes = fusionner_articles_journal(journal, nouveaux)
+        print(
+            f"=== {len(nouveaux)} article(s) récupéré(s), {ajoutes} nouveau(x), "
+            f"{len(journal['articles'])} au total ==="
+        )
+        journaliser(journal, "recuperation_rss", f"{ajoutes} nouvel/aux article(s)")
+        ecrire_snapshot_articles(journal)
+        sauvegarder_journal(journal, chemin)
 
-        DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
-        DATA_PATH.write_text(
-            json.dumps(
-                [{k: _serialiser_valeur(v) for k, v in asdict(a).items()} for a in articles],
-                ensure_ascii=False,
-                indent=2,
-            ),
-            encoding="utf-8",
+    if not journal["articles"]:
+        print("\nAucun article à analyser.")
+        if RSS:
+            sauvegarder_journal(journal, chemin)
+        sys.exit(0)
+
+    if journal.get("statut") == "termine" and not RSS and ANALYSE_PATH.exists():
+        print("  Journée déjà terminée : rien à faire.")
+        sys.exit(0)
+
+    articles = articles_depuis_journal(journal)
+
+    if not IA:
+        print("\nAnalyse IA désactivée (RUN_IA=false).")
+        sauvegarder_journal(journal, chemin)
+        sys.exit(0)
+
+    print("\n=== ÉTAPE : ANALYSE IA ===")
+
+    try:
+        # --- Embeddings incrémentaux ---
+        if len(articles) >= 2:
+            print("\n=== ÉTAPE : RECHERCHE DES DOUBLONS (EMBEDDINGS) ===")
+            embeddings_chemin = chemin_embeddings(date_jour)
+            modele_embedding_change = (
+                (journal.get("modeles") or {}).get("embedding") != MODELE_EMBEDDING
+            )
+            if modele_embedding_change:
+                print(
+                    "  Modèle d'embedding modifié : embeddings et analyses invalidés."
+                )
+                embeddings = {}
+                for article in journal["articles"]:
+                    if article.get("analyse") is not None:
+                        article["analyse"] = None
+                    if article.get("statut") == "analyse_ok":
+                        article["statut"] = "embedding_ok"
+                journal.setdefault("modeles", {})["embedding"] = MODELE_EMBEDDING
+            else:
+                embeddings = charger_embeddings(embeddings_chemin)
+
+            generes = completer_embeddings(articles, embeddings, embeddings_chemin)
+            for article in journal["articles"]:
+                if (
+                    article.get("statut") == "recu"
+                    and article["article_id"] in embeddings
+                ):
+                    article["statut"] = "embedding_ok"
+            if generes:
+                journaliser(
+                    journal,
+                    "embedding",
+                    f"{generes} embedding(s) généré(s)",
+                )
+            paires = calculer_paires_depuis_embeddings(
+                articles, embeddings, SEUIL_DOUBLON
+            )
+            journal["paires"] = [
+                [id1, id2, score] for id1, id2, score in paires
+            ]
+            sauvegarder_journal(journal, chemin)
+        else:
+            print("  Un seul article : recherche de doublons ignorée.")
+
+        paires_tuple = [
+            (paire[0], paire[1], float(paire[2]))
+            for paire in journal.get("paires", [])
+        ]
+
+        # --- Analyse LLM incrémentale ---
+        indices_a_traiter = [
+            index
+            for index, article in enumerate(journal["articles"])
+            if article.get("analyse") is None and article.get("statut") != "echec"
+        ]
+        deja_faits = len(journal["articles"]) - len(indices_a_traiter)
+        print(
+            f"  {len(indices_a_traiter)} article(s) à analyser, "
+            f"{deja_faits} déjà traité(s) ou en échec."
         )
 
-    if IA:
-        print("\n=== ÉTAPE : ANALYSE IA ===")
-        if not articles and DATA_PATH.exists():
-            raw = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-            articles = [
-                Article(
-                    categorie=item["categorie"],
-                    source=item["source"],
-                    titre=item["titre"],
-                    lien=item["lien"],
-                    date_locale=_parser_date_locale(item.get("date_locale")),
-                    resume=item.get("resume", ""),
-                )
-                for item in raw
-            ]
-            print(f"  {len(articles)} article(s) chargé(s) depuis {DATA_PATH}.")
-
-        if len(articles) >= 1:
-            paires: list[tuple[int, int, float]] = []
-            if len(articles) >= 2:
-                print("\n=== ÉTAPE : RECHERCHE DES DOUBLONS (EMBEDDINGS) ===")
-                textes = [construire_texte_embedding(a) for a in articles]
-                paires = trouver_proches_par_embedding(textes, seuil=0.85)
-            else:
-                print("  Un seul article : recherche de doublons ignorée.")
-
-            print("\n=== ÉTAPE : ANALYSE LLM ===")
+        if indices_a_traiter:
             llm = ChatGoogleGenerativeAI(
-                model="gemini-3.5-flash-lite",
+                model=MODELE_ANALYSE,
                 api_key=api_key,
                 temperature=0.2,
             )
 
-            analyses = traiter_par_lots(
+            def _persister_lot(analyses_lot, ids_lot):
+                analyses_par_id = {item.article_id: item for item in analyses_lot}
+                ids_lot_set = set(ids_lot)
+                for article in journal["articles"]:
+                    article_id = article["article_id"]
+                    if article_id not in ids_lot_set:
+                        continue
+                    analyse = analyses_par_id.get(article_id)
+                    if analyse is not None:
+                        article["analyse"] = {
+                            "titre_reformule": analyse.titre,
+                            "resume_court": analyse.resume_court,
+                            "ids_articles_proches": analyse.ids_articles_proches,
+                            "est_doublon_probable": analyse.est_doublon_probable,
+                            "scores": analyse.scores.model_dump(),
+                        }
+                        article["statut"] = "analyse_ok"
+                    else:
+                        article["tentatives"] = article.get("tentatives", 0) + 1
+                        if article["tentatives"] >= 3:
+                            article["statut"] = "echec"
+                journaliser(
+                    journal,
+                    "analyse_lot",
+                    f"{len(analyses_lot)}/{len(ids_lot)} article(s) analysé(s)",
+                )
+                sauvegarder_journal(journal, chemin)
+
+            print("\n=== ÉTAPE : ANALYSE LLM ===")
+            traiter_par_lots(
                 articles=articles,
                 llm=llm,
-                paires=paires,
-                taille_lot=20,
-                pause_secondes=1.5,
+                paires=paires_tuple,
+                taille_lot=TAILLE_LOT_ANALYSE,
+                pause_secondes=PAUSE_ENTRE_LOTS,
+                indices_a_traiter=indices_a_traiter,
+                on_lot_termine=_persister_lot,
             )
-
-            print("\n=== ÉTAPE : EXPORT ===")
-            fichier_final = exporter_articles_analyses(articles, analyses)
-            print(f"Fichier généré avec succès : {fichier_final}")
         else:
-            print("Aucun article à analyser.")
+            print("  Aucun article restant à analyser.")
+
+    except QuotaMinuteError as erreur:
+        bloque_jusqua = None
+        if erreur.delai is not None:
+            bloque_jusqua = (
+                datetime.now(ZoneInfo(FUSEAU)) + timedelta(seconds=erreur.delai)
+            ).isoformat(timespec="seconds")
+        journal["statut"] = "quota"
+        journal["quota"] = {
+            "bloque_jusqua": bloque_jusqua,
+            "derniere_erreur": str(erreur)[:500],
+        }
+        journaliser(
+            journal,
+            "quota",
+            "Quota par minute atteint, reprise au prochain run.",
+        )
+        sauvegarder_journal(journal, chemin)
+        print(
+            "\n⚠ Quota par minute atteint et délai trop long pour ce run : "
+            "le run s'arrête ; la reprise se fera au prochain cron."
+        )
+        sys.exit(0)
+    except QuotaEpuiseError as erreur:
+        journal["statut"] = "quota"
+        journal["quota"] = {
+            "bloque_jusqua": None,
+            "derniere_erreur": str(erreur)[:500],
+        }
+        journaliser(
+            journal,
+            "quota",
+            "Quota journalier épuisé, reprise au prochain run.",
+        )
+        sauvegarder_journal(journal, chemin)
+        print(
+            "\n⚠ Quota journalier épuisé. Le run s'arrête ; "
+            "la reprise se fera au prochain cron."
+        )
+        sys.exit(0)
+    except Exception as erreur:
+        journal["statut"] = "erreur"
+        journaliser(journal, "erreur", str(erreur)[:500])
+        sauvegarder_journal(journal, chemin)
+        raise
+
+    # --- Export ---
+    print("\n=== ÉTAPE : EXPORT ===")
+    analysees = sum(
+        1 for article in journal["articles"] if article.get("analyse") is not None
+    )
+    en_echec = sum(
+        1
+        for article in journal["articles"]
+        if article.get("analyse") is None and article.get("statut") == "echec"
+    )
+    restants = len(journal["articles"]) - analysees - en_echec
+    journal["statut"] = "termine" if restants == 0 else "en_cours"
+    journaliser(
+        journal,
+        "export",
+        f"{analysees} analyse(s), {restants} restante(s), {en_echec} en échec",
+    )
+    sauvegarder_journal(journal, chemin)
+
+    fichier_final = exporter_articles_analyses(journal, fuseau_str=FUSEAU)
+    print(f"Fichier généré avec succès : {fichier_final}")
+
+    if restants:
+        print(
+            f"  {restants} article(s) restant(s) : "
+            "ils seront traités au prochain run."
+        )
+    elif en_echec:
+        print(
+            f"  {en_echec} article(s) en échec définitif : "
+            "aucune analyse ne sera générée pour eux."
+        )
+    else:
+        print("  Tous les articles sont analysés.")

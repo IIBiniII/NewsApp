@@ -2,15 +2,27 @@ name: NewsApp Pipeline
 
 on:
   schedule:
-    - cron: "0 8 * * *"
+    # Run principal : 07:00 Paris (hiver) = 06:00 UTC : fetch RSS puis analyse.
+    - cron: "0 6 * * *"
+    # Reprises toutes les 10 min de 07:10 à 08:00 Paris : terminent les lots
+    # restants après un quota, sans refaire le fetch.
+    - cron: "10-59/10 6 * * *"
+    - cron: "0 7 * * *"
+    # Toutes les 2 h : nouveaux articles + reprise.
+    - cron: "10 8-22/2 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: newsapp-pipeline
+  cancel-in-progress: false
+
 jobs:
   fetch-news:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
@@ -25,16 +37,19 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Exécuter fetch_news.py
+        timeout-minutes: 5
         env:
           GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
-          RUN_RSS: ${{ vars.RUN_RSS || 'true' }}
-          RUN_IA: ${{ vars.RUN_IA || 'true' }}
+          RUN_IA: "${{ vars.RUN_IA || 'true' }}"
+          RUN_RSS: "${{ (github.event_name == 'workflow_dispatch' || (github.event.schedule != '10-59/10 6 * * *' && github.event.schedule != '0 7 * * *')) && 'true' || 'false' }}"
         run: python script/fetch_news.py
 
       - name: Sauvegarder les données générées
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
           git diff --staged --quiet || git commit -m "chore: mise à jour des articles du jour"
+          git pull --rebase --autostash
           git push
