@@ -14119,5 +14119,527 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-derri%C3%A8re-l-image-les-traces-laiss%C3%A9es-par-l-impact-d-une-sonde-de-la-nasa-sur-un-ast%C3%A9ro%C3%AFde",
     "date_locale": "2026-12-07T15:51:17+01:00",
     "resume": "Quatre ans après qu'une sonde de la Nasa a percuté volontairement un astéroïde, de nouvelles images de l'Agence spatiale européenne permettent d'en observer les conséquences. Cette photographie révèle les dégâts provoqués par le choc et offre aux scientifiques de nouveaux éléments pour comprendre l'effet d'un tel impact sur un petit corps céleste. Explications de notre journaliste Sylvain Rousseau."
+  },
+  {
+    "article_id": "A1570",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "AirForestry réalise une récolte entièrement autonome",
+    "lien": "https://www.briefia.fr/article/airforestry-realise-une-recolte-entierement-autonome",
+    "date_locale": "2026-12-07T22:17:09+01:00",
+    "resume": "AirForestry a abattu des arbres en forêt exploitée et réalisé une récolte autonome sur un site d'essai distinct. L'entreprise prépare six drones et affirme que cette flotte pourrait égaler les coûts des machines terrestres. Holmen, SCA, Stora Enso et Sveaskog investissent ensemble 20 millions de SEK dans le programme pilote."
+  },
+  {
+    "article_id": "A1571",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "AWS, Microsoft et Google renforcent la cybersécurité par l’IA",
+    "lien": "https://www.briefia.fr/article/aws-microsoft-et-google-renforcent-la-cybersecurite-par-l-ia",
+    "date_locale": "2026-12-07T22:15:07+01:00",
+    "resume": "AWS a présenté trois capacités en avant-première pour Continuum. Microsoft a annoncé la disponibilité générale de Perception le 17 novembre. Selon une étude de 451 Research, les entreprises moyennes et grandes utilisent en moyenne 2,1 fournisseurs de cloud."
+  },
+  {
+    "article_id": "A1572",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Le FBI préconise une riposte automatisée aux attaques par IA",
+    "lien": "https://www.briefia.fr/article/le-fbi-preconise-une-riposte-automatisee-aux-attaques-par-ia",
+    "date_locale": "2026-12-07T22:13:00+01:00",
+    "resume": "Le FBI recommande un confinement automatisé des attaques par IA, suivi d'un examen humain. CrowdStrike a rapporté en février un délai moyen de 29 minutes pour atteindre un second système après l'accès initial. Le FBI demande de corroborer les adresses IP suspectes avec des observations actuelles ou d'autres renseignements."
+  },
+  {
+    "article_id": "A1573",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI et ses partenaires préparent des normes entre agents IA",
+    "lien": "https://www.briefia.fr/article/openai-et-ses-partenaires-preparent-des-normes-entre-agents-ia",
+    "date_locale": "2026-12-07T22:11:11+01:00",
+    "resume": "OpenAI, Microsoft, Nvidia et Notion prévoient des normes pour transférer des ressources entre agents d'IA. Le projet s'appuie notamment sur MCP, créé par Anthropic, qui ne participe pas au groupe. Les mémoires des assistants sont exclues du partage prévu."
+  },
+  {
+    "article_id": "A1574",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Avec PHOTON, Fujitsu revendique une vitesse multipliée par 10",
+    "lien": "https://www.briefia.fr/article/avec-photon-fujitsu-revendique-une-vitesse-multipliee-par-10",
+    "date_locale": "2026-12-07T22:09:12+01:00",
+    "resume": "Fujitsu attribue à PHOTON un gain de vitesse pouvant atteindre un facteur 10 à matériel identique. Les bénéfices annoncés concernent principalement les traitements à grand contexte. Kozuchi PHOTON 35B A3B et son architecture restent au stade de la preuve de concept."
+  },
+  {
+    "article_id": "A1575",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "RMIT crée Sans AI pour freiner l'extraction par les robots",
+    "lien": "https://www.briefia.fr/article/rmit-cree-sans-ai-pour-freiner-l-extraction-par-les-robots",
+    "date_locale": "2026-12-07T22:06:55+01:00",
+    "resume": "RMIT a conçu Sans AI pour compliquer l'extraction automatisée tout en conservant un texte lisible par les humains. La police comprend 395 caractères, avec des largeurs correspondant à Courier. La reconnaissance de caractères reste capable de récupérer les mots d'une capture d'écran."
+  },
+  {
+    "article_id": "A1576",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI et Anthropic signalent des défauts cryptographiques",
+    "lien": "https://www.briefia.fr/article/openai-et-anthropic-signalent-des-defauts-cryptographiques",
+    "date_locale": "2026-12-07T22:04:48+01:00",
+    "resume": "OpenAI et Anthropic disent avoir effectué leurs découvertes indépendamment. Les tests concernaient des modèles d’IA non publiés. Selon les entreprises, les défauts mathématiques ont toujours existé."
+  },
+  {
+    "article_id": "A1577",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Le PDG de G42 craint un accident avant des règles sur l'IA",
+    "lien": "https://www.briefia.fr/article/le-pdg-de-g42-craint-un-accident-avant-des-regles-sur-l-ia",
+    "date_locale": "2026-12-07T21:13:08+01:00",
+    "resume": "Peng Xiao estime qu'un incident grave précédera des règles mondiales contraignantes sur l'IA. G42 et les Émirats développent leurs infrastructures de calcul et leurs réseaux. Selon Xiao, MBZUAI affecte la moitié de ses ressources de développement des modèles à l'alignement."
+  },
+  {
+    "article_id": "A1578",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Amodei dénonce des pressions contre SB 1047 en 2024",
+    "lien": "https://www.briefia.fr/article/amodei-denonce-des-pressions-contre-sb-1047-en-2024",
+    "date_locale": "2026-12-07T21:11:16+01:00",
+    "resume": "Amodei affirme qu'un investisseur a menacé Anthropic en 2024 pour obtenir son rejet de SB 1047. Anthropic a refusé de transmettre au Parlement britannique la version intégrale du rapport de METR. Amodei soutiendrait une pause mondiale vérifiable comprenant la Chine, mais juge cet accord peu probable."
+  },
+  {
+    "article_id": "A1579",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "La Floride réaffecte 3,4 milliards à revenu fixe",
+    "lien": "https://www.briefia.fr/article/la-floride-reaffecte-3-4-milliards-a-revenu-fixe",
+    "date_locale": "2026-12-07T21:08:55+01:00",
+    "resume": "Le fonds floridien a cédé pour 3,4 milliards de dollars d'actions fin octobre. Les sommes ont été réinvesties dans des placements à revenu fixe. Equable Institute estime entre 578 milliards et 707 milliards de dollars l'exposition des fonds de pension des États et collectivités américains aux entreprises liées à l'IA."
+  },
+  {
+    "article_id": "A1580",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Google et Kaggle préparent 5 jours de cours sur l'évaluation IA",
+    "lien": "https://www.briefia.fr/article/google-et-kaggle-preparent-5-jours-de-cours-sur-l-evaluation-ia",
+    "date_locale": "2026-12-07T21:06:55+01:00",
+    "resume": "Google et Kaggle proposeront un cours gratuit du 25 au 29 janvier 2027. Le programme vise les développeurs et ingénieurs ayant déjà déployé un agent d'IA. Chaque journée associera ressources scientifiques, exercices, étude de cas et session interactive en direct."
+  },
+  {
+    "article_id": "A1581",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Claude identifie la défaillance d'un roulement de roue",
+    "lien": "https://www.briefia.fr/article/claude-identifie-la-defaillance-d-un-roulement-de-roue",
+    "date_locale": "2026-12-07T21:04:48+01:00",
+    "resume": "Claude a diagnostiqué un roulement de roue défectueux à partir du son. Le propriétaire avait enregistré environ deux minutes à 32 km/h constants. Le modèle a examiné intégralement le spectrogramme."
+  },
+  {
+    "article_id": "A1582",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Qwen : un protocole pour tester l'oubli après spécialisation",
+    "lien": "https://www.briefia.fr/article/qwen-un-protocole-pour-tester-l-oubli-apres-specialisation",
+    "date_locale": "2026-12-07T20:27:03+01:00",
+    "resume": "Qwen/Qwen3-0.6B doit être spécialisé sur 600 exemples médicaux. L'évaluation prévue utilise 100 questions scientifiques d'ARC-Easy. Un rang LoRA réduit, la répétition d'exemples généraux et la régularisation doivent être comparés à un témoin."
+  },
+  {
+    "article_id": "A1583",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI, Anthropic et Cloudflare avancent leur migration",
+    "lien": "https://www.briefia.fr/article/openai-anthropic-et-cloudflare-avancent-leur-migration",
+    "date_locale": "2026-12-07T20:24:58+01:00",
+    "resume": "OpenAI et Anthropic déclarent avoir découvert des faiblesses dans certaines protections cryptographiques d'Internet. OpenAI affirme qu'elles ne constituent pas un danger immédiat pour le public. Avec Cloudflare, les deux entreprises annoncent des objectifs de migration avancés, dès le début de 2027."
+  },
+  {
+    "article_id": "A1584",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "L'institut de David Baker crée deux IA pour concevoir l'ARN",
+    "lien": "https://www.briefia.fr/article/l-institut-de-david-baker-cree-deux-ia-pour-concevoir-l-arn",
+    "date_locale": "2026-12-07T20:23:02+01:00",
+    "resume": "L'Institut de conception des protéines de l'Université de Washington a développé deux outils d'IA complémentaires. RFDpoly définit des formes moléculaires ; Nucleic Acid-MPNN sélectionne les séquences chimiques correspondantes. L'équipe de Rhiju Das à Stanford a testé des conceptions d'ARN."
+  },
+  {
+    "article_id": "A1585",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Aux États-Unis, 20 992 licenciements prévus imputés à l’IA",
+    "lien": "https://www.briefia.fr/article/aux-etats-unis-20-992-licenciements-prevus-imputes-a-l-ia",
+    "date_locale": "2026-12-07T20:21:15+01:00",
+    "resume": "Les employeurs américains ont attribué à l’IA 20 992 licenciements prévus en novembre 2026, selon Challenger. La conjoncture représente 33 % des licenciements prévus en novembre, contre 28 % pour l’IA. Parmi les responsables RH interrogés par Resume.org fin 2025, 59 % disent avoir exagéré le rôle de l’IA."
+  },
+  {
+    "article_id": "A1586",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "CoreWeave compte sur un prêt et un versement attendu",
+    "lien": "https://www.briefia.fr/article/coreweave-compte-sur-un-pret-et-un-versement-attendu",
+    "date_locale": "2026-12-07T20:18:59+01:00",
+    "resume": "CoreWeave affirme pouvoir financer ses contrats existants jusqu'en 2027. Jane Street souscrit pour 3 milliards de dollars d'actions et de bons préfinancés. CoreWeave attend plus de 1,5 milliard de dollars de prépaiement d'un nouveau client."
+  },
+  {
+    "article_id": "A1587",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "HomeView : ChatGPT et Claude attendus avec iOS 27.3",
+    "lien": "https://www.briefia.fr/article/homeview-chatgpt-et-claude-attendus-avec-ios-27-3",
+    "date_locale": "2026-12-07T20:16:52+01:00",
+    "resume": "Selon pdfu, la version candidate d’iOS 27.3 active la prise en charge de ChatGPT et Claude sur HomeView. Sans préversion de HomeView 27.3, les utilisateurs ne peuvent pas encore tester cette intégration. HomeView 27.3 est attendu la semaine prochaine, en même temps qu’iOS 27.3."
+  },
+  {
+    "article_id": "A1588",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI, Nvidia et Microsoft s'engagent à relier les agents IA",
+    "lien": "https://www.briefia.fr/article/openai-nvidia-et-microsoft-s-engagent-a-relier-les-agents-ia",
+    "date_locale": "2026-12-07T20:14:55+01:00",
+    "resume": "OpenAI, Nvidia, Microsoft et Notion soutiennent une initiative pour relier les agents d'IA entre plateformes. Les entreprises prévoient d'adopter et d'étendre les normes existantes, et d'en créer si nécessaire. Elles reconnaissent notamment les travaux autour du MCP et d'AGENTS.md."
+  },
+  {
+    "article_id": "A1589",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI et Anthropic signalent des faiblesses cryptographiques",
+    "lien": "https://www.briefia.fr/article/openai-et-anthropic-signalent-des-faiblesses-cryptographiques",
+    "date_locale": "2026-12-07T20:11:36+01:00",
+    "resume": "OpenAI et Anthropic annoncent des découvertes réalisées séparément pendant des essais de modèles non publiés. Selon les deux entreprises, les normes post-quantiques du NIST ne sont pas affectées. Elles affirment que ces découvertes ne présentent aucun danger immédiat pour le public."
+  },
+  {
+    "article_id": "A1590",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Attaques avec IA : un seul changement peut éviter la détection",
+    "lien": "https://www.briefia.fr/article/attaques-avec-ia-un-seul-changement-peut-eviter-la-detection",
+    "date_locale": "2026-12-07T20:06:53+01:00",
+    "resume": "Changer un seul élément peut permettre aux attaquants utilisant l’IA de contourner une détection à une étape unique. Leurs activités peuvent être dispersées entre plusieurs alertes. Un SOC utilisant l’IA dépend de la pertinence des détections reçues."
+  },
+  {
+    "article_id": "A1591",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "RESISTANCE AND TOLERANCE TO RAS INHIBITION CONVERGE ON A SHARED TARGETABLE VULNERABILITY IN NRAS-MUTANT MELANOMA",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.01.770541v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "NRAS-mutant (NRASMut) melanoma remains one of the most treatment-refractory cancers, lacking approved targeted therapies that deliver durable responses. Although RAS inhibitors (RASi) represent a therapeutic breakthrough, resistance limits efficacy. Furthermore, mechanisms underlying RASi tolerance in NRASMut melanoma have not yet been investigated. We show that S6K2-PPAR is a critical survival dependency in this setting and targeting this subnetwork sensitizes NRASMut melanoma to RASi. We demonstrate that a subset of NRASMut melanoma cells exists in a primed state prior to drug exposure, enabling survival through RASi treatment and fueling the emergence of acquired resistance. Intrinsic resistance, and drug-tolerant persistence converge on a shared S6K2-PPAR subnetwork dependency, identifying this pathway as a unified and therapeutically exploitable vulnerability of RASi failure in NRASMut melanoma. Combining two clinically approved agents that phenocopy S6K2 inhibition with the multi-RAS(ON) inhibitor daraxonrasib, depletes persister cells and prolongs tumor control. Our findings provide an immediately translatable strategy for targeting RASi resistance in NRASMut melanoma and reframe drug tolerance not as an unavoidable consequence of treatment but as an actionable, pre-existing cellular state."
+  },
+  {
+    "article_id": "A1592",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "WNK1 Stabilizes B Cell Signaling Thresholds by Coupling Ion Homeostasis to Antigen Receptor and Chemokine Networks",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771171v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Abstract B cell development and humoral immunity require tight control of antigen receptor signaling thresholds, yet how these thresholds are stabilized remains unclear. Here we identify the serine/threonine kinase WNK1 as a central regulator of signaling fidelity in B cells. Conditional deletion of Wnk1 in the B cell lineage caused a developmental collapse at the early pro-B to late pro-B/pre-B transition resulting in near-complete loss of peripheral B cells. Despite this, low levels of IgM and IgA persisted, whereas IgG subclasses were profoundly reduced, consistent with a disproportionate impairment of class-switched humoral responses. Transcriptomic analysis revealed that WNK inhibition induces a coordinated rewiring of signaling and metabolic programs, modifies the transcriptional response to CXCL13, and partially overlaps with hyperosmotic stress. These findings show that WNK1 links ion homeostasis to antigen and chemokine receptor signaling to maintain signaling stability and identify ionic homeostasis as a key determinant of B cell development."
+  },
+  {
+    "article_id": "A1593",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Postmortem human brain transcriptomics links alterations in synaptic and neurodevelopmental pathways to hoarding disorder",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771157v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Hoarding disorder (HD) is a common and debilitating psychiatric condition for which effective treatments remain limited. Neuroimaging studies implicate the fronto-cingulate network in HD, particularly during the discard-related decision-making that is central to the disorder, yet the molecular mechanisms underlying these circuit-level alterations are unknown. Here we performed bulk RNA-sequencing of postmortem anterior cingulate cortex (ACC) and dorsolateral prefrontal cortex (DLPFC) from individuals with HD (n = 5) and matched unaffected comparison subjects (n = 5). In the DLPFC, 222 genes were differentially expressed at a false discovery rate < 0.05 (155 upregulated, 67 downregulated). No genes in the ACC met this threshold; an exploratory analysis using a nominal significance threshold identified 627 genes. Rank-based analysis demonstrated concordant patterns of upregulation and downregulation across the two regions, with 7 genes upregulated and 3 genes downregulated in both. Pathway analysis implicated genes involved in synaptic organization, neurodevelopment, and neuroimmune signaling. To our knowledge, this is the first transcriptomic study of any brain region in HD. These findings provide an initial molecular framework for hoarding pathology and a resource for generating mechanistic hypotheses."
+  },
+  {
+    "article_id": "A1594",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Shared circuit modules drive feeding avoidance",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.05.771458v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Animals use taste to identify nutrients while avoiding potentially harmful compounds. Though the sensory cells that detect aversive tastants are well characterized, how their signals are processed by central neural circuits to suppress feeding remains poorly understood. Combining connectome-based modeling, calcium imaging, precise genetic tools, and behavior studies in Drosophila melanogaster, we identify two gustatory interneurons, Glider and Mime, as key components of feeding avoidance circuits. The taste response profile of each neuron predicts its behavioral requirement: both Glider and Mime respond to and are required for avoidance of bitter and glutamate, while Glider alone responds to and is required for avoidance of high salt. Further, optogenetic activation of either cell type is sufficient to suppress feeding initiation to sugar. However, distinct circuit architectures underlie the contributions of Glider versus Mime to aversive behavior. Glider is a GABAergic interneuron that is reciprocally connected with aversive gustatory receptor neurons, and its activation suppresses their activity, supporting a recurrent inhibitory feedback mechanism. In contrast, Mime is a cholinergic interneuron that relays aversive taste signals to downstream interneurons. Although bitter detection suppresses appetitive taste processing at several levels, we detected no reciprocal suppression of aversive circuit responses by sugar taste detection at the level of Glider and Mime. Together, our findings reveal a modular organization of aversive taste circuits in which overlapping circuit modules are flexibly reused to tune feeding avoidance of multiple aversive tastants."
+  },
+  {
+    "article_id": "A1595",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Microbiome Profiling and Plant Growth-Promoting Potential of Jojoba-‎Associated Bacteria: Implications for Sustainable Agriculture",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771010v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Plant associated bacteria from drought-adapted hosts may provide candidates for biological control and plant growth promotion. This study characterised bacterial communities associated with jojoba (Simmondsia chinensis) tissues and rhizosphere soil using V3 V4 16S rRNA amplicon sequencing and evaluated cultivable isolates in vitro. PICRUSt2 was used to infer community functional potential, while culture-dependent screening assessed chitinase production, antagonism toward three phytopathogenic fungi, siderophore production, indole-3-acetic acid (IAA) production, and phosphate solubilisation. Rhizosphere soil showed the highest taxonomic diversity and was dominated by Proteobacteria, whereas reads assigned to Cyanobacteria, particularly Calothrix, predominated in the analysed plant-tissue libraries. PICRUSt2 inferred 6,945 KEGG orthologues and broad metabolic categories; these predictions represent potential functions and not direct evidence of gene expression or pathway activity. Fifty-two bacterial and actinobacterial isolates were recovered. EJJLA2 had the highest chitinase enzyme index (9.0). Enterobacter sp. EJJFB12 showed the greatest inhibition of Fusarium oxysporum (26%) and strong in vitro plant growth-promoting traits, including siderophore production (69.1%), IAA production (161.5 ug mL-1 with tryptophan and 133.5 ug mL-1 without tryptophan), and phosphate solubilisation (22.5 ug mL-1). Bacillus subtilis EJJRA4 produced the greatest inhibition of Alternaria alternata (50.0%) and, together with Bacillus amyloliquefaciens EJJBA2, of Rhizoctonia solani (58.9%). Seven isolates were provisionally assigned to Bacillus, Enterobacter, Psychrobacter, or Streptomyces on the basis of partial 16S rRNA sequences and phylogenetic placement. The findings identify jojoba-associated isolates with promising in vitro traits, but species assignments, predicted functions, and agricultural efficacy require confirmation by higher-resolution genomic analyses and greenhouse or field experiments."
+  },
+  {
+    "article_id": "A1596",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Deuterium Labeling Reveals Physiological Regulation of Compartmentalized Bile Acid Metabolism",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771164v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Bile acid (BA) synthesis is a major mechanism of cholesterol disposal, yet which cholesterol pools supply this pathway remains unclear. Using deuterated water (2H2O) labeling, high-resolution mass spectrometry and metabolic flux analysis (MFA), we resolved three cholesterol sources for BA synthesis in mice: newly synthesized hepatic cholesterol, preexisting hepatic cholesterol and a distinct unlabeled cholesterol source channeled to BA synthesis without equilibrating with the measured hepatic pool. Nonstationary MFA confirmed channeling after accounting for cholesterol and BA turnover and revealed greater channeling to the cholic acid-derived than the chenodeoxycholic acid-derived pathway. Cholesterol sources varied with nutritional state and SREBP-2 activation. Exercise and BA sequestration both increased BA synthesis, but exercise increased the channeled contribution, whereas sequestration markedly increased hepatic cholesterol synthesis and its conversion to BAs. These findings reveal physiologically responsive compartmentalization of BA synthesis and suggest a strategy for investigating cholesterol dynamics in humans."
+  },
+  {
+    "article_id": "A1597",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "MolModa 2026: Client-side structure-based drug design in a web browser, from compound discovery to pose analysis",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771145v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Molecular docking is a central technique in structure-based computer-aided drug design, but its software often forces a tradeoff between data privacy and usability. Locally installed programs keep data private but are often proprietary, costly, or limited to the command line. Server-based tools remove the installation burden but require users to upload proprietary data, wait in queues, and rely on the host to keep the service running. MolModa, our previously published client-side application, avoids this tradeoff by running its calculations in the web browser, on the user's own hardware, so structures and results never leave the local machine. Here we present MolModa 2026, which extends this approach beyond docking to a more complete early-stage drug-discovery workflow. New cheminformatics tools let users assemble compound libraries via similarity, substructure, and superstructure searches, then annotate and triage the results by physicochemical descriptors and recorded bioassay activity. Further additions support protein-receptor comparison, improved visualization, and pose interpretation. A case study targeting the SARS-CoV-2 main protease illustrates the workflow. The same approach could serve other molecular-modelling tasks, demonstrating that substantive scientific computation can be performed locally in a web browser. MolModa 2026 is freely available, without login or installation, at https://molmoda.org."
+  },
+  {
+    "article_id": "A1598",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "EN DIRECT : Sébastien Lecornu fait des annonces pour la jeunesse ; le RN ne censurera probablement pas le budget",
+    "lien": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-discours-de-sebastien-lecornu-posez-vos-questions-a-anne-muxel-directrice-de-recherches-au-centre-de-recherches-politiques-de-sciences-po_6819113_823448.html",
+    "date_locale": "2026-12-07T17:45:38+01:00",
+    "resume": "Les députés du RN voteront « évidemment contre ce budget », mais sans doute pas la censure, a laissé entendre Jordan Bardella, au journal télévisé de France 2."
+  },
+  {
+    "article_id": "A1599",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Jean-François Delfraissy, président du Comité consultatif national d’éthique : « Soigner ne suffit plus, il faut prendre le virage de la prévention »",
+    "lien": "https://www.lemonde.fr/societe/article/2026/12/07/jean-francois-delfraissy-president-du-comite-consultatif-national-d-ethique-soigner-ne-suffit-plus-il-faut-prendre-le-virage-de-la-prevention_6819172_3224.html",
+    "date_locale": "2026-12-07T21:00:08+01:00",
+    "resume": "Le professeur d’immunologie revient, dans un entretien au « Monde », sur l’avis publié lundi 7 décembre par l’organisation qu’il préside et qui insiste notamment sur la nécessité de mettre en place une « grande stratégie de prévention » à l’échelle nationale pour prendre en compte le vieillissement de la population et son exposition aux risques climatiques ou environnementaux."
+  },
+  {
+    "article_id": "A1600",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Adaptation au changement climatique : le tour de passe-passe du gouvernement pour afficher un plan à 50 milliards d’euros",
+    "lien": "https://www.lemonde.fr/planete/article/2026/12/07/adaptation-au-changement-climatique-le-tour-de-passe-passe-du-gouvernement-pour-afficher-un-plan-a-50-milliards-d-euros_6819170_3244.html",
+    "date_locale": "2026-12-07T20:53:00+01:00",
+    "resume": "La ministre de la transition écologique a annoncé, lundi, un plan sur cinq ans, sans crédits budgétaires supplémentaires pour 2027 et tributaire des résultats des échéances électorales de l’année à venir."
+  },
+  {
+    "article_id": "A1601",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "EN DIRECT, guerre en Ukraine : Donald Trump menace de suspendre l’aide américaine en cas de shutdown",
+    "lien": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
+    "date_locale": "2026-12-07T21:38:16+01:00",
+    "resume": "Le président des Etats-Unis a menacé, lundi, de retirer des soldats américains déployés dans le monde si les démocrates provoquaient une nouvelle paralysie budgétaire de l’administration fédérale (shutdown), mais aussi estimé que le pays ne serait « pas en mesure d’apporter une aide étrangère supplémentaire, y compris à l’Ukraine »."
+  },
+  {
+    "article_id": "A1602",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Le couple Maduro accusé par une ONG d’avoir détourné 36 milliards de dollars",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/07/l-antenne-venezuelienne-de-transparency-international-accuse-le-couple-maduro-d-avoir-detourne-36-milliards-de-dollars_6819169_3210.html",
+    "date_locale": "2026-12-07T20:46:54+01:00",
+    "resume": "L’ancien président vénézuélien et sa femme, tous deux enlevés par l’armée américaine au début de janvier, auraient, pendant plus d’une dizaine d’années, monté et entretenu un vaste réseau de corruption dans leur pays, et à l’étranger."
+  },
+  {
+    "article_id": "A1603",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "« Les diverses tentatives d’entente des partis d’extrême droite au niveau européen se sont toujours soldées par des échecs »",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/07/les-diverses-tentatives-d-entente-des-partis-d-extreme-droite-au-niveau-europeen-se-sont-toujours-soldees-par-des-echecs_6819162_823448.html",
+    "date_locale": "2026-12-07T19:30:00+01:00",
+    "resume": "Si la présence de Marine Le Pen et d’autres leaders d’extrême droite à la fête politique d’Atreju, à Rome, suggère une convergence entre ces formations aux doctrines profondément nationalistes, de grandes différences existent sur l’Europe, l’économie ou les questions sociétales, analyse dans sa chronique Abel Mestre, éditorialiste au « Monde »."
+  },
+  {
+    "article_id": "A1604",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "« La Femme que tout le monde adore détester », un essai raconte comment Sandrine Rousseau est devenue une « pasionaria woke »",
+    "lien": "https://www.lemonde.fr/idees/article/2026/12/07/la-femme-que-tout-le-monde-adore-detester-un-essai-raconte-comment-sandrine-rousseau-est-devenue-une-pasionaria-woke_6819158_3232.html",
+    "date_locale": "2026-12-07T19:00:30+01:00",
+    "resume": "Dans un récit riche de scènes inédites, les journalistes Rémy Dodet et Pauline Graulle retracent le parcours de la députée écologiste, « première woke de France », une économiste devenue une militante maniant la provocation."
+  },
+  {
+    "article_id": "A1605",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "« Blue Lock », un manga populaire dans le milieu du football où règne le chacun pour soi",
+    "lien": "https://www.lemonde.fr/culture/article/2026/12/07/blue-lock-un-manga-populaire-dans-le-milieu-du-football-ou-regne-le-chacun-pour-soi_6819168_3246.html",
+    "date_locale": "2026-12-07T20:30:07+01:00",
+    "resume": "Alors que sort en France le 36e tome d’une série parmi les plus lues du moment, le scénariste Muneyuki Kaneshiro et le dessinateur Yusuke Nomura reviennent sur le mélange des genres qui fait le succès de leur œuvre."
+  },
+  {
+    "article_id": "A1606",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Le parquet de Grenoble rouvre l'enquête préliminaire sur la mort de Morgane, une jeune femme de 28 ans qui avait appelé le Samu, affirme l'avocat de ses parents",
+    "lien": "https://www.franceinfo.fr/sante/hopital/le-parquet-de-grenoble-rouvre-l-enquete-preliminaire-sur-la-mort-d-une-jeune-femme-de-28-ans-qui-avait-appele-le-samu-affirme-l-avocat-de-ses-parents_8318880.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T21:21:50+01:00",
+    "resume": "Malgré ses appels au 15, Morgane a succombé à une embolie pulmonaire chez elle après avoir été mise en attente, en avril. Ses parents avaient révélé l'affaire lundi matin et annoncé une plainte contre X pour homicide involontaire."
+  },
+  {
+    "article_id": "A1607",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
+    "lien": "https://www.franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T21:34:15+01:00",
+    "resume": "Le président du Rassemblement national a affirmé que le parti trancherait \"dans les toutes prochaines heures\" sa position si Sébastien Lecornu utilisait le 49.3 pour faire adopter un texte budgétaire, mais a laissé entendre qu'il ne censurerait pas le gouvernement."
+  },
+  {
+    "article_id": "A1608",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Volodymyr Zelensky se dit \"inquiet\" d'une possible victoire de Marine Le Pen à la présidentielle française",
+    "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T21:55:15+01:00",
+    "resume": "La candidate du Rassemblement nationale pour l'élection présidentielle a promis qu'elle \"maintiendrait durant six mois\" l'aide financière à l'Ukraine si elle était élue présidente, mais qu'au-delà elle \"cesserait\" ce soutien."
+  },
+  {
+    "article_id": "A1609",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Le professeur de philosophie accusé d'agressions sexuelles sur trois étudiantes en Dordogne condamné à neuf mois de prison avec sursis",
+    "lien": "https://www.franceinfo.fr/societe/harcelement-sexuel/le-professeur-de-philosophie-accuse-d-agressions-sexuelles-sur-trois-etudiantes-en-dordogne-condamne-a-neuf-mois-de-prison-avec-sursis_8318844.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T20:04:27+01:00",
+    "resume": "Il était accusé d'avoir agressé sexuellement deux étudiantes en classe préparatoire, en les touchant dans des salles de classe et en dehors des cours."
+  },
+  {
+    "article_id": "A1610",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Une dizaine de personnes portées disparues en Equateur après des inondations dévastatrices liées à El Niño",
+    "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/une-dizaine-de-personnes-portees-disparues-en-equateur-apres-des-inondations-devastatrices-liees-a-el-nino_8318856.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T22:21:38+01:00",
+    "resume": "Les fortes pluies qui ont commencé vendredi ont fait jusqu'à présent quatre morts, détruit des routes et provoqué l'effondrement de bâtiments à San Vicente, dans l'ouest de ce petit pays d'Amérique du Sud."
+  },
+  {
+    "article_id": "A1611",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Je vais mourir\" : une femme de 28 ans décède d'une embolie pulmonaire après plus d'une heure d'attente au téléphone avec le Samu de l'Isère",
+    "lien": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/isere/je-vais-mourir-une-femme-de-28-ans-decede-d-une-embolie-pulmonaire-apres-plus-d-une-heure-d-attente-au-telephone-avec-le-samu-de-l-isere_8318898.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T21:00:04+01:00",
+    "resume": "Morgane, 28 ans, est décédée d'une embolie pulmonaire dans son appartement, le 2 avril dernier, alors qu'elle était en ligne avec le Samu de l'Isère. Convaincus que leur fille aurait pu être sauvée, ses parents ont déposé plainte pour homicide involontaire."
+  },
+  {
+    "article_id": "A1612",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"La réponse a été inadaptée\", reconnaît la porte-parole du syndicat Samu-Urgences de France à propos de la mort de Morgane à Grenoble",
+    "lien": "https://www.franceinfo.fr/faits-divers/la-reponse-a-ete-inadaptee-reconnait-la-porte-parole-du-syndicat-samu-urgences-de-france-a-propos-de-la-mort-de-morgane-a-grenoble_8318970.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T22:20:17+01:00",
+    "resume": "\"Il faut qu'on soit dans une démarche d'amélioration de la qualité pour que ça ne se reproduise pas. Mais 100% parfait en médecine, ça n'existe pas\", ajoute Agnès Ricard-Hibon. Morgane est morte chez elle en avril après la mise en attente de son appel par le Samu."
+  },
+  {
+    "article_id": "A1613",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "SAMU : qui est responsable lors d'erreurs de prise en charge ?",
+    "lien": "https://www.franceinfo.fr/sante/samu-qui-est-responsable-lors-d-erreurs-de-prise-en-charge_8318919.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T21:28:41+01:00",
+    "resume": "Derrière chaque appel au SAMU, un assistant de régulation médicale doit décider en quelques minutes du sort d'un patient. Ce premier maillon du système de soins assure un aiguillage crucial vers les urgentistes ou généralistes, malgré une crise de recrutement persistante"
+  },
+  {
+    "article_id": "A1614",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Présidentielle 2027 : au sein du bloc central, qui veut la peau de David Lisnard ?",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-au-sein-du-bloc-central-qui-veut-la-peau-de-david-lisnard-20261207",
+    "date_locale": "2026-12-07T20:26:01+01:00",
+    "resume": "DÉCRYPTAGE - Le candidat de Nouvelle Énergie est cerné par une floraison d’initiatives le pressant de recentrer sa ligne politique. Lui veut s’adresser directement aux Français et considère que le « pôle central » n’existe pas."
+  },
+  {
+    "article_id": "A1615",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Guillaume Tabard : «David Lisnard, du vote utile aux choix difficiles»",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-david-lisnard-du-vote-utile-aux-choix-difficiles-20261207",
+    "date_locale": "2026-12-07T20:00:00+01:00",
+    "resume": "CONTRE-POINT - Devenue l’expression d’un « vote utile », la candidature du maire de Cannes a des allures d’« auberge espagnole ». Et c’est un danger pour lui."
+  },
+  {
+    "article_id": "A1616",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Pour tourner la page de la crise lycéenne, le gouvernement paie le prix fort",
+    "lien": "https://www.lefigaro.fr/actualite-france/pour-tourner-la-page-de-la-crise-lyceenne-le-gouvernement-paie-le-prix-fort-20261207",
+    "date_locale": "2026-12-07T20:15:00+01:00",
+    "resume": "DÉCRYPTAGE - Budgets revus à la hausse, 60 000 places en plus à l’université, contrôle continu au lycée… L’exécutif a dévoilé ce lundi plusieurs mesures pour répondre aux revendications des élèves. Les syndicats de gauche restent mobilisés."
+  },
+  {
+    "article_id": "A1617",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Ce que l’on sait de la mort de Valentin, 22 ans, tué à coups de couteau dans le centre-ville de Nîmes",
+    "lien": "https://www.lefigaro.fr/faits-divers/nimes-un-jeune-de-22-ans-tue-a-l-arme-blanche-en-pleine-rue-un-couple-en-garde-a-vue-20261207",
+    "date_locale": "2026-12-07T21:47:05+01:00",
+    "resume": "L’homme se serait moqué d’une femme, et en retour, le compagnon de cette dernière l’aurait attaqué à l’arme blanche."
+  },
+  {
+    "article_id": "A1618",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Face aux risques de cyberattaques IA, les banques lancées dans une course contre la montre",
+    "lien": "https://www.lefigaro.fr/societes/face-aux-risques-de-cyberattaques-ia-les-banques-lancees-dans-une-course-contre-la-montre-20261207",
+    "date_locale": "2026-12-07T20:30:00+01:00",
+    "resume": "ENQUÊTE - Les récentes avancées de l’intelligence artificielle vont contraindre les principaux acteurs financiers à accélérer leur transition post-quantique."
+  },
+  {
+    "article_id": "A1619",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "«Il est victime de ses qualités» : l’or retrouve son statut de valeur refuge et remonte avec la chute des cryptos",
+    "lien": "https://www.lefigaro.fr/economie/il-est-victime-de-ses-qualites-l-or-retrouve-son-statut-de-valeur-refuge-et-remonte-avec-la-chute-des-cryptos-20261207",
+    "date_locale": "2026-12-07T18:50:00+01:00",
+    "resume": "DÉCRYPTAGE - La perte de confiance dans les monnaies électroniques a redonné des couleurs au métal précieux."
+  },
+  {
+    "article_id": "A1620",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "«L’empreinte d’un meneur d’hommes hors pair»: Didier Deschamps reçoit un prix d’Albert II à Monaco",
+    "lien": "https://www.lefigaro.fr/sports/football/equipe-de-france/didier-deschamps-recoit-un-prix-a-monaco-20261207",
+    "date_locale": "2026-12-07T22:14:14+01:00",
+    "resume": "L’ancien sélectionneur de l’équipe de France a été honoré lundi soir en recevant le prix de la paix des mains d’Albert II de Monaco."
+  },
+  {
+    "article_id": "A1621",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "En difficulté, l’enseigne d’habillement IKKS envisage de fermer des magasins et supprimer une soixantaine d’emplois",
+    "lien": "https://www.lefigaro.fr/conjoncture/en-difficulte-l-enseigne-d-habillement-ikks-envisage-de-fermer-des-magasins-et-supprimer-une-soixantaine-d-emplois-20261207",
+    "date_locale": "2026-12-07T22:03:04+01:00",
+    "resume": "Le projet de réorganisation «est actuellement soumis à la consultation des représentants du personnel», a indiqué la marque."
+  },
+  {
+    "article_id": "A1622",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Trump menace de réduire l’aide à l’Ukraine et de retirer des troupes d'Europe si le Congrès n’adopte pas de budget",
+    "lien": "https://www.lefigaro.fr/conjoncture/trump-menace-de-reduire-l-aide-a-l-ukraine-et-de-retirer-des-troupes-d-europe-si-le-congres-n-adopte-pas-de-budget-20261207",
+    "date_locale": "2026-12-07T21:56:44+01:00",
+    "resume": "Donald Trump a jugé «ironique que le Congrès soit prêt à accorder des sommes illimitées (…) à l’Ukraine», mais refuse de financer le budget considérable qu’il réclame pour le Pentagone."
+  },
+  {
+    "article_id": "A1623",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Chantal Delsol : « Entre La France insoumise et le Rassemblement national, quel parti est vraiment antirépublicain ? »",
+    "lien": "https://www.lefigaro.fr/vox/politique/chantal-delsol-entre-la-france-insoumise-et-le-rassemblement-national-quel-parti-est-vraiment-antirepublicain-20261207",
+    "date_locale": "2026-12-07T21:57:23+01:00",
+    "resume": "TRIBUNE - Contrairement au RN, les Insoumis peuvent appeler à la division des familles, à l’interdiction de médias, au rejet du résultat des urnes, sans que leurs proclamations n’alertent sur le danger que représentent leur sectarisme et leur antirépublicanisme, estime la philosophe."
+  },
+  {
+    "article_id": "A1624",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "François Kraus : « Chez les musulmans qui respectent les interdits alimentaires, le vote Insoumis est quasi hégémonique »",
+    "lien": "https://www.lefigaro.fr/vox/societe/francois-kraus-chez-les-musulmans-qui-respectent-les-interdits-alimentaires-le-vote-insoumis-est-quasi-hegemonique-20261207",
+    "date_locale": "2026-12-07T15:00:00+01:00",
+    "resume": "ENTRETIEN - Pour le sondeur, les attaques contre le Canon français se heurtent à un attachement massif au terroir chez une grande majorité de Français. Dans une étude Ifop sur les comportements alimentaires, il montre par ailleurs que l’électorat Insoumis réunit deux jeunesses que presque tout sépare, jusque dans l’assiette."
+  },
+  {
+    "article_id": "A1625",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Convaincre les parents à Noël : les Insoumis préparent un kit d’argumentaires pour politiser les repas de famille",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/convainquez-vos-parents-a-l-approche-de-noel-les-insoumis-veulent-politiser-les-repas-de-famille-20261207",
+    "date_locale": "2026-12-07T14:36:58+01:00",
+    "resume": "DÉCRYPTAGE - Le mouvement de Jean-Luc Mélenchon, qui mise sur la « socialisation inversée » des jeunes vers les aînés, s’apprête à publier un petit livret des répliques prêtes à l’emploi avant les fêtes de fin d’année."
+  },
+  {
+    "article_id": "A1626",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "\"Chinese Lives Matter\" : vif émoi après le tabassage à mort d’un immigré chinois à New York",
+    "lien": "https://www.france24.com/fr/am%C3%A9riques/20261207-chinese-lives-matter-vif-%C3%A9moi-apr%C3%A8s-le-tabassage-%C3%A0-mort-d-un-immigr%C3%A9-chinois-%C3%A0-new-york",
+    "date_locale": "2026-12-07T22:33:03+01:00",
+    "resume": "Roué de coups le 25 novembre, Liang Jiecai, un chef cuisinier d'origine chinoise, a succombé à ses blessures vendredi 4 décembre. Deux garçons, de 17 et 13 ans, ont été inculpés de tentative de meurtre et une fille de 15 ans est poursuivie pour agression en bande."
+  },
+  {
+    "article_id": "A1627",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Israël : Gadi Eisenkot, proche du but ?",
+    "lien": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261207-isra%C3%ABl-gadi-eisenkot-proche-du-but",
+    "date_locale": "2026-12-07T20:26:37+01:00",
+    "resume": "En Israël, la fin de l’ère Netanyahu est-elle en vue ? L’ancien général Gadi Eisenkot annonce la formation d’un gouvernement d’urgence minoritaire. Il poursuit les négociations pour élargir sa coalition, qu’il affirme vouloir bâtir sur des bases \"stables et solides\". S’il obtient la confiance de la Knesset, il deviendra le 15e Premier ministre d’Israël, succédant ainsi à Benyamin Netanyahu."
   }
 ]
