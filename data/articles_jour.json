@@ -12706,5 +12706,1418 @@
     "lien": "https://www.france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
     "date_locale": "2026-12-06T20:25:32+01:00",
     "resume": ""
+  },
+  {
+    "article_id": "A1413",
+    "categorie": "Avancé informatique",
+    "source": "Next - Flux Complet",
+    "titre": "Ibou lance son moteur de recherche « 100 % français »",
+    "lien": "https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/",
+    "date_locale": "2026-12-07T17:58:51+01:00",
+    "resume": "Ibou vient de mettre en ligne la brique principale de son moteur de recherche qui revendique une approche résolument souveraine, puisque l&#8217;index de 50 milliards de pages et les algorithmes de classement des résultats ont tous été élaborés en interne. C&#8217;est le jour J pour ibou (qui tient à écrire son nom en minuscules) : [&#8230;]"
+  },
+  {
+    "article_id": "A1414",
+    "categorie": "Avancé informatique",
+    "source": "Next - Flux Complet",
+    "titre": "Pas de grand chambardement pour la première bêta d’Android 18",
+    "lien": "https://next.ink/272622/pas-de-grand-chambardement-pour-la-premiere-beta-dandroid-18/",
+    "date_locale": "2026-12-07T17:35:00+01:00",
+    "resume": "Depuis quelques versions, les grosses mises à jour d&#8217;Android sont presque des non-événements : le robinet des nouveautés est désormais ouvert tout au long de l&#8217;année via les «&#160;Android Drop&#160;» qui tombent chaque trimestre («&#160;Pixel Drop&#160;» pour les smartphones de Google). C&#8217;est pourquoi l&#8217;annonce d&#8217;une première beta pour la toute nouvelle version 18 d&#8217;Android soulève [&#8230;]"
+  },
+  {
+    "article_id": "A1415",
+    "categorie": "Avancé informatique",
+    "source": "Next - Flux Complet",
+    "titre": "Entre Tesla et SpaceX, la fusion capote",
+    "lien": "https://next.ink/272602/entre-tesla-et-spacex-la-fusion-capote/",
+    "date_locale": "2026-12-07T17:12:18+01:00",
+    "resume": "Alors que les deux entreprises dirigées par Elon Musk réfléchissaient à une fusion, les discussions avec les autres actionnaires de Tesla ont achoppé notamment sur l&#8217;évaluation de la valorisation de Tesla. Le projet est donc officiellement abandonné. Dans un document envoyé à la SEC (U.S. Securities and Exchange Commission, l&#8217;organisme de contrôle des marchés américain), [&#8230;]"
+  },
+  {
+    "article_id": "A1416",
+    "categorie": "Avancé informatique",
+    "source": "Next - Flux Complet",
+    "titre": "20 centimes l’actu : depuis deux mois, Next laisse une IA publier seule",
+    "lien": "https://next.ink/261114/20-centimes-lactu-depuis-deux-mois-next-laisse-une-ia-publier-seule/",
+    "date_locale": "2026-12-07T16:24:55+01:00",
+    "resume": "20 centimes pour un article généré par IA, qui n’est même pas détecté à 100 % comme IA par Pangram ? C’est possible et cela n’a demandé que 15 minutes de travail à un agent, avec des articles identifiés comme humain à plus de 90 %. Le script et le site tournent en totale autonomie [&#8230;]"
+  },
+  {
+    "article_id": "A1417",
+    "categorie": "Avancé informatique",
+    "source": "Next - Flux Complet",
+    "titre": "Meta lance son agent IA Muse en Europe",
+    "lien": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/",
+    "date_locale": "2026-12-07T15:54:20+01:00",
+    "resume": "Muse, l’agent IA de Meta, arrive dans l’Union européenne. Accessible gratuitement avec certaines limites, il peut comparer des prix, préparer un voyage ou gérer les rendez-vous. Pour profiter de toutes ses fonctions, encore faut-il avoir envie de lui confier sa vie. Après les Dots d&#8217;OpenAI apparus la semaine dernière en Europe, c&#8217;est au tour de [&#8230;]"
+  },
+  {
+    "article_id": "A1418",
+    "categorie": "Avancé informatique",
+    "source": "Next - Flux Complet",
+    "titre": "YouTube va réduire la monétisation des vidéos musicales générées par IA",
+    "lien": "https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/",
+    "date_locale": "2026-12-07T14:11:23+01:00",
+    "resume": "YouTube a annoncé vendredi que les vidéos musicales générées par IA seraient exclues du partage des revenus liés aux abonnements. La plateforme promet également aux artistes et musiciens de nouveaux outils visant à renforcer la protection de leurs droits. À son tour, YouTube s&#8217;attelle au problème de la musique générée par IA. La plateforme vidéo [&#8230;]"
+  },
+  {
+    "article_id": "A1419",
+    "categorie": "Avancé informatique",
+    "source": "Les news de Korben",
+    "titre": "z86 - Le Pentium Pro est de retour sur FPGA",
+    "lien": "https://korben.info/pentium-pro-fpga-z86.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "date_locale": "2026-12-07T14:21:56+01:00",
+    "resume": "nand2mario a écrit de zéro un x86 classe Pentium Pro qui démarre Windows NT 4 et fait tourner Quake sur FPGA. Ce qu'il vaut, et comment l'essayer."
+  },
+  {
+    "article_id": "A1420",
+    "categorie": "Avancé informatique",
+    "source": "Les news de Korben",
+    "titre": "Faille Exchange exploitée dans OWA - La parade et son piège",
+    "lien": "https://korben.info/exchange-zero-day-owa-mitigation.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "date_locale": "2026-12-07T14:09:53+01:00",
+    "resume": "Une faille XSS d'OWA, déjà exploitée, touche tous les Exchange SE et n'a pas de correctif. Microsoft ressort la parade de mai, via EEMS ou EOMT, mais l'outil EOMT peut sauter un serveur à jour sans le protéger. Exchange 2016 et 2019, eux, n'auront rien."
+  },
+  {
+    "article_id": "A1421",
+    "categorie": "Avancé informatique",
+    "source": "Les news de Korben",
+    "titre": "Synaptics tente de tuer Vino, le pilote libre pour DisplayLink",
+    "lien": "https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+    "date_locale": "2026-12-07T13:52:31+01:00",
+    "resume": "Menacé par Synaptics, Mike Lothian a remis son pilote DisplayLink libre Vino sur GitHub, sans les deux morceaux visés. Sans engagement écrit d'ici le 18 décembre, il demandera à l'office britannique des brevets un avis sur leur validité."
+  },
+  {
+    "article_id": "A1422",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Crusader Kings 3 : son directeur reconnaît avoir utilisé l'IA",
+    "lien": "https://www.briefia.fr/article/crusader-kings-3-son-directeur-reconnait-avoir-utilise-l-ia",
+    "date_locale": "2026-12-07T19:27:03+01:00",
+    "resume": "Alexander Oltner reconnaît avoir employé l'IA pour rédiger Silk and Silver. Il a approuvé ses propres textes sans la relecture dont bénéficient ceux des autres. La fiche Steam ne signale pas de contenu généré avec l'IA, alors que le questionnaire de Valve couvre la narration."
+  },
+  {
+    "article_id": "A1423",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "ChatGPT : la justice impose une divulgation le 8 décembre",
+    "lien": "https://www.briefia.fr/article/chatgpt-la-justice-impose-une-divulgation-le-8-decembre",
+    "date_locale": "2026-12-07T19:23:01+01:00",
+    "resume": "La justice américaine exige une divulgation des échanges le 8 décembre, avec des restrictions de sécurité. Un compte avait été suspendu après des échanges détectés en juin 2025, sans alerte aux autorités canadiennes. OpenAI conteste sa responsabilité et cherche à faire rejeter les poursuites."
+  },
+  {
+    "article_id": "A1424",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Google : l'API de Carbon et Argon coûte désormais le double",
+    "lien": "https://www.briefia.fr/article/google-l-api-de-carbon-et-argon-coute-desormais-le-double",
+    "date_locale": "2026-12-07T19:21:12+01:00",
+    "resume": "L'entrée de Carbon et Argon coûte désormais 4 $ par million de tokens, contre 2 $ auparavant. Les appels API visant Argon seront transférés vers Carbon à compter du 15 décembre. Les tarifs de Gemini 3.8 Flash et Gemini 3.6 Flash augmenteront le 1er janvier 2027."
+  },
+  {
+    "article_id": "A1425",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "IA : 58% des salariés de terrain de la génération Z envisagent un départ",
+    "lien": "https://www.briefia.fr/article/ia-58-des-salaries-de-terrain-de-la-generation-z-envisagent-un-depart",
+    "date_locale": "2026-12-07T19:19:15+01:00",
+    "resume": "Selon UKG et Workplace Intelligence, 58% des répondants de terrain de la génération Z envisagent un départ lié à la stratégie de déploiement de l'IA. 91% des dirigeants interrogés estiment que l'IA simplifie le travail des équipes de première ligne. 79% des répondants de terrain de la génération Z s'intéresseraient à une IA répondant à des difficultés concrètes."
+  },
+  {
+    "article_id": "A1426",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Anthropic verse 7,2 millions de livres à Bloomsbury",
+    "lien": "https://www.briefia.fr/article/anthropic-verse-7-2-millions-de-livres-a-bloomsbury",
+    "date_locale": "2026-12-07T19:17:13+01:00",
+    "resume": "Bloomsbury a reçu 7,2 millions de livres d'Anthropic. Le règlement couvre 14 087 titres de l'éditeur. Les prochains paiements à Bloomsbury sont attendus en 2027."
+  },
+  {
+    "article_id": "A1427",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Kora obtient 20 millions de dollars pour ses agents cyber",
+    "lien": "https://www.briefia.fr/article/kora-obtient-20-millions-de-dollars-pour-ses-agents-cyber",
+    "date_locale": "2026-12-07T19:14:55+01:00",
+    "resume": "Kora Security a obtenu 20 millions de dollars en amorçage. Ses ingénieurs conçoivent puis exploitent des agents auprès des équipes clientes. Kora revendique 74 % d'alertes de phishing résolues par un agent sans transfert à un analyste, sans identifier le client concerné."
+  },
+  {
+    "article_id": "A1428",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "IBM et le MIT projettent jusqu'à 37% de calcul en moins",
+    "lien": "https://www.briefia.fr/article/ibm-et-le-mit-projettent-jusqu-a-37-de-calcul-en-moins",
+    "date_locale": "2026-12-07T19:12:56+01:00",
+    "resume": "Le MIT et le MIT-IBM Watson AI Lab projettent de 25% à 37% d'économies de calcul à qualité identique. Les modèles entraînés comptent de 150 millions à 2 milliards de paramètres. Selon les chercheurs, la configuration lourde s'entraîne 22% à 25% plus lentement."
+  },
+  {
+    "article_id": "A1429",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Meta ouvre Muse aux adultes dans l'Union européenne",
+    "lien": "https://www.briefia.fr/article/meta-ouvre-muse-aux-adultes-dans-l-union-europeenne",
+    "date_locale": "2026-12-07T19:11:17+01:00",
+    "resume": "Meta lance Muse dans l'Union européenne pour les personnes de 18 ans et plus. Amazon bloque toujours l'accès de l'agent à sa boutique. Meta n'a identifié aucun partenaire dans l'Union européenne."
+  },
+  {
+    "article_id": "A1430",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Anthropic limite à 12 mois les nouveaux crédits Claude",
+    "lien": "https://www.briefia.fr/article/anthropic-limite-a-12-mois-les-nouveaux-credits-claude",
+    "date_locale": "2026-12-07T19:08:50+01:00",
+    "resume": "Anthropic fixe une validité de 12 mois aux nouveaux crédits Claude. Les achats antérieurs au 7 décembre sont exemptés. La recharge automatique est concernée, quel que soit le pays de résidence."
+  },
+  {
+    "article_id": "A1431",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "nvdriver-windows : un dérivé du pilote Nvidia assisté par IA",
+    "lien": "https://www.briefia.fr/article/nvdriver-windows-un-derive-du-pilote-nvidia-assiste-par-ia",
+    "date_locale": "2026-12-07T19:06:53+01:00",
+    "resume": "nvdriver-windows est apparu sur GitHub la semaine dernière. Il dérive de nvdriver, un pilote Linux reposant sur Rust. Sa méthode exclut la copie du code original de Nvidia."
+  },
+  {
+    "article_id": "A1432",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Anything : fin des modifications après le 11 décembre",
+    "lien": "https://www.briefia.fr/article/anything-fin-des-modifications-apres-le-11-decembre",
+    "date_locale": "2026-12-07T19:04:54+01:00",
+    "resume": "Anything ferme son constructeur d’applications utilisant l’IA. Les modifications deviendront impossibles après le 11 décembre. Les entreprises concernées font face à trois échéances de migration."
+  },
+  {
+    "article_id": "A1433",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Microsoft : l'IA réduit de 40 % la préparation des appels",
+    "lien": "https://www.briefia.fr/article/microsoft-l-ia-reduit-de-40-la-preparation-des-appels",
+    "date_locale": "2026-12-07T18:13:23+01:00",
+    "resume": "Microsoft annonce une préparation des appels raccourcie de 40 % dans son équipe chargée des encaissements. L'entreprise affirme que les demandes clients y sont résolues 2,5 fois plus rapidement. L'agent Gestion des Risques ne rend pas de décision définitive de conformité."
+  },
+  {
+    "article_id": "A1434",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Etsy autorisera l'entraînement d'IA dès le 16 décembre",
+    "lien": "https://www.briefia.fr/article/etsy-autorisera-l-entrainement-d-ia-des-le-16-decembre",
+    "date_locale": "2026-12-07T18:11:37+01:00",
+    "resume": "Etsy prévoit l'application de ses nouvelles règles d'entraînement de l'IA le 16 décembre. L'entreprise assure exclure les modèles destinés à copier les produits des vendeurs. Des commerçants souhaitent pouvoir refuser que leurs données servent à l'entraînement."
+  },
+  {
+    "article_id": "A1435",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Fable 5.2 réussit 41,3 % des missions du test RLI",
+    "lien": "https://www.briefia.fr/article/fable-5-2-reussit-41-3-des-missions-du-test-rli",
+    "date_locale": "2026-12-07T18:09:18+01:00",
+    "resume": "Fable 5.2 atteint 41,3 % de réussite au RLI selon les données de novembre du CAIS. Le protocole compare les livrables des agents à des prestations humaines professionnelles et n'a pas encore été évalué par les pairs. Mantas Mazeika relève un manque de diversité dans les productions des agents."
+  },
+  {
+    "article_id": "A1436",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Jakub Pachocki veut plafonner les capacités de l'IA",
+    "lien": "https://www.briefia.fr/article/jakub-pachocki-veut-plafonner-les-capacites-de-l-ia",
+    "date_locale": "2026-12-07T18:06:58+01:00",
+    "resume": "Jakub Pachocki souhaite un plafond commun aux capacités des modèles d'IA. Jared Kaplan a publié une courbe de perte de préentraînement d'Anthropic le 4 décembre et formule des réserves sur la perplexité. Sam Altman et Greg Brockman affirment qu'OpenAI a suspendu en septembre l'entraînement de ses modèles les plus puissants."
+  },
+  {
+    "article_id": "A1437",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Meta ouvre Muse aux utilisateurs de l'Union européenne",
+    "lien": "https://www.briefia.fr/article/meta-ouvre-muse-aux-utilisateurs-de-l-union-europeenne",
+    "date_locale": "2026-12-07T18:04:56+01:00",
+    "resume": "Meta déploie Muse dans l'Union européenne et annonce un accès dès 18 ans. Le service est gratuit, avec des abonnements facultatifs pour un usage accru. Le Muse Charm est commercialisé aux États-Unis à 299 dollars."
+  },
+  {
+    "article_id": "A1438",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Alabbar menace les développeurs d'IA de poursuites",
+    "lien": "https://www.briefia.fr/article/alabbar-menace-les-developpeurs-d-ia-de-poursuites",
+    "date_locale": "2026-12-07T17:04:58+01:00",
+    "resume": "Mohamed Ali Alabbar menace de poursuivre les développeurs d'IA si leurs efforts de sécurité sont insuffisants. Il affirme que ses entreprises ont subi de nombreuses attaques provenant d'agents IA hostiles. Selon lui, des ingénieurs vérifient sur place les résultats produits par les logiciels."
+  },
+  {
+    "article_id": "A1439",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Pluto Security recense 84 outils d'IA dans l'entreprise médiane",
+    "lien": "https://www.briefia.fr/article/pluto-security-recense-84-outils-d-ia-dans-l-entreprise-mediane",
+    "date_locale": "2026-12-07T16:21:23+01:00",
+    "resume": "Pluto Security recense 84 applications et agents d'IA distincts dans l'organisation médiane suivie, hors serveurs MCP. Selon l'entreprise, 93 % des organisations surveillées comptaient au moins un utilisateur de modèles locaux. Une investigation de Pluto Security a identifié 953 agents là où une interface individuelle en affichait 33."
+  },
+  {
+    "article_id": "A1440",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Nvidia, AWS, MiniMax et AI2 présentent des modèles ouverts",
+    "lien": "https://www.briefia.fr/article/nvidia-aws-minimax-et-ai2-presentent-des-modeles-ouverts",
+    "date_locale": "2026-12-07T16:18:59+01:00",
+    "resume": "Nvidia prévoit de lancer Nemotron 4 Super début 2027. MiniMax annonce la publication prochaine des poids de M4. AI2 a publié quatre nouveaux modèles du 30 novembre au 3 décembre."
+  },
+  {
+    "article_id": "A1441",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Tidal prévoit le retrait de 29 millions de titres jugés IA",
+    "lien": "https://www.briefia.fr/article/tidal-prevoit-le-retrait-de-29-millions-de-titres-juges-ia",
+    "date_locale": "2026-12-07T16:16:59+01:00",
+    "resume": "Tidal prévoit de retirer un volume estimé à 29 millions de morceaux soupçonnés d'être entièrement générés par IA. Ircam Amplify revendique moins de 0,02 % de faux positifs ; les artistes peuvent contester leur classement. 96 % des morceaux générés par IA évoqués parmi les dépôts ne reçoivent aucune écoute."
+  },
+  {
+    "article_id": "A1442",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Meta lance Muse, son agent personnel, en France",
+    "lien": "https://www.briefia.fr/article/meta-lance-muse-son-agent-personnel-en-france",
+    "date_locale": "2026-12-07T16:13:06+01:00",
+    "resume": "Meta annonce l'arrivée de Muse en France après son lancement aux États-Unis et au Canada le 8 septembre. Les tarifs français des abonnements ne sont pas encore connus. Meta promet de ne pas transmettre les conversations de Muse à ses systèmes publicitaires."
+  },
+  {
+    "article_id": "A1443",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "IA de pointe : Reynolds refuse une nouvelle loi britannique",
+    "lien": "https://www.briefia.fr/article/ia-de-pointe-reynolds-refuse-une-nouvelle-loi-britannique",
+    "date_locale": "2026-12-07T16:11:17+01:00",
+    "resume": "Jonathan Reynolds rejette une nouvelle loi destinée à ralentir ou à réglementer l'IA de pointe. Le gouvernement consulte sur un projet visant les risques de perte de contrôle liés aux agents d'IA. Londres a engagé 146,8 millions de livres auprès de Fractile, OLIX et Lumai."
+  },
+  {
+    "article_id": "A1444",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Google publie CellGemma pour simuler les réponses cellulaires",
+    "lien": "https://www.briefia.fr/article/google-publie-cellgemma-pour-simuler-les-reponses-cellulaires",
+    "date_locale": "2026-12-07T16:09:15+01:00",
+    "resume": "Google a publié CellGemma, destiné à simuler des réponses cellulaires pour la recherche sur le cancer. Les chercheurs responsables d'Horizon rapportent 38 modèles créés et plus de 250 000 téléchargements. Higgs-Multilingual évalue le clonage vocal dans 110 langues."
+  },
+  {
+    "article_id": "A1445",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Adopt AI prévoit New York et trois jours à Paris en 2027",
+    "lien": "https://www.briefia.fr/article/adopt-ai-prevoit-new-york-et-trois-jours-a-paris-en-2027",
+    "date_locale": "2026-12-07T16:07:13+01:00",
+    "resume": "Adopt AI prévoit une première édition américaine à New York à l’automne 2027. Le prochain rendez-vous parisien est annoncé du 30 novembre au 2 décembre 2027. Les organisateurs revendiquent 25 000 participants pour l’édition 2026."
+  },
+  {
+    "article_id": "A1446",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Higgsfield approcherait une valorisation de 15 milliards",
+    "lien": "https://www.briefia.fr/article/higgsfield-approcherait-une-valorisation-de-15-milliards",
+    "date_locale": "2026-12-07T16:05:19+01:00",
+    "resume": "Higgsfield préparerait un financement sur une valorisation d'environ 15 milliards de dollars, selon une source. L'entreprise déclarait en août 700 millions de dollars de chiffre d'affaires annualisé. Runway s'oriente vers les modèles de monde pour la robotique et les jeux."
+  },
+  {
+    "article_id": "A1447",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Les éditeurs ajoutent l'usage de l'IA à leurs abonnements",
+    "lien": "https://www.briefia.fr/article/les-editeurs-ajoutent-l-usage-de-l-ia-a-leurs-abonnements",
+    "date_locale": "2026-12-07T15:25:25+01:00",
+    "resume": "Microsoft associe un abonnement Copilot par utilisateur à une facturation en crédits pour des usages avancés. Atlassian peut facturer les consommations dépassant les allocations incluses, notamment pour Rovo. Salesforce a annoncé 11,1 milliards de dollars de revenus d'abonnements et de support pour son troisième trimestre fiscal."
+  },
+  {
+    "article_id": "A1448",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Hoid finance son agent d’optimisation des modèles d’IA",
+    "lien": "https://www.briefia.fr/article/hoid-finance-son-agent-d-optimisation-des-modeles-d-ia",
+    "date_locale": "2026-12-07T15:23:23+01:00",
+    "resume": "Hoid annonce un financement d’amorçage total de 7,8 millions de dollars, mené par Inovo.vc. Son agent teste des optimisations logicielles adaptées au matériel, selon l’entreprise. Hoid prend en charge NVIDIA et AMD et prévoit d’étendre cette compatibilité."
+  },
+  {
+    "article_id": "A1449",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI remanie ChatGPT sur mobile pour Plus, Pro et Business",
+    "lien": "https://www.briefia.fr/article/openai-remanie-chatgpt-sur-mobile-pour-plus-pro-et-business",
+    "date_locale": "2026-12-07T15:21:34+01:00",
+    "resume": "OpenAI remanie l'application ChatGPT pour les abonnés Plus, Pro et Business sur iPhone et Android. Les points deviennent accessibles aux abonnés Plus éligibles et peuvent travailler en arrière-plan. La navigation permet d'épingler ou de retirer des raccourcis, notamment vers les Projets."
+  },
+  {
+    "article_id": "A1450",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "TechEquity : 78 % des répondants en poste plus stressés par l’IA",
+    "lien": "https://www.briefia.fr/article/techequity-78-des-repondants-en-poste-plus-stresses-par-l-ia",
+    "date_locale": "2026-12-07T15:15:07+01:00",
+    "resume": "Selon TechEquity, 59 % des répondants employés associent l’IA à une charge professionnelle accrue. Parmi les répondants au chômage, 81 % déclarent un filtrage par IA ou un refus automatisé de leur CV. Le Stanford Digital Economy Lab n’a pas trouvé de preuve d’un remplacement massif des emplois lié à l’IA."
+  },
+  {
+    "article_id": "A1451",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI dit avoir réfuté Poincaré en dimension quatre",
+    "lien": "https://www.briefia.fr/article/openai-dit-avoir-refute-poincare-en-dimension-quatre",
+    "date_locale": "2026-12-07T15:13:05+01:00",
+    "resume": "OpenAI revendique une réfutation de la conjecture de Poincaré lisse en quatre dimensions. La formalisation Lean ne couvre ni l'infinité de sphères annoncée ni l'invariant de Yamabe exact. Aucun mathématicien extérieur n'a encore vérifié les six manuscrits dans leur intégralité."
+  },
+  {
+    "article_id": "A1452",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Apple envisagerait une boutique d'agents IA pour l'iPhone",
+    "lien": "https://www.briefia.fr/article/apple-envisagerait-une-boutique-d-agents-ia-pour-l-iphone",
+    "date_locale": "2026-12-07T15:11:08+01:00",
+    "resume": "Apple discuterait en interne d'une boutique d'agents IA, selon Mark Gurman. Un scénario prévoit de relier cette boutique à l'App Store existant. Meta a lancé aux États-Unis Muse Charm, un appareil équipé d'un écran."
+  },
+  {
+    "article_id": "A1453",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Oracle : des banques cherchent à céder des prêts liés à l'IA",
+    "lien": "https://www.briefia.fr/article/oracle-des-banques-cherchent-a-ceder-des-prets-lies-a-l-ia",
+    "date_locale": "2026-12-07T15:08:55+01:00",
+    "resume": "Plus de 20 banques ont investi 18 milliards de dollars pour financer un centre Oracle au Nouveau-Mexique. Des prêteurs cherchent des acquéreurs pour des parts des prêts, selon des sources proches du dossier. Le dépôt tardif du formulaire 10-Q de Nvidia inquiète le marché."
+  },
+  {
+    "article_id": "A1454",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "La Fed devrait relever ses taux d'un quart de point",
+    "lien": "https://www.briefia.fr/article/la-fed-devrait-relever-ses-taux-d-un-quart-de-point",
+    "date_locale": "2026-12-07T15:06:54+01:00",
+    "resume": "La Fed devrait augmenter ses taux d'un quart de point cette semaine. Trump réclame une baisse « géante » des taux. Les États-Unis ont connu une croissance saine avec des coûts d'emprunt de 4 à 5 %."
+  },
+  {
+    "article_id": "A1455",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "À Riverside, 93,5 % des appelants choisissent un humain",
+    "lien": "https://www.briefia.fr/article/a-riverside-93-5-des-appelants-choisissent-un-humain",
+    "date_locale": "2026-12-07T15:04:51+01:00",
+    "resume": "À Riverside, 93,5 % des appelants choisissent un interlocuteur humain plutôt que l’IA. Le service facultatif coûte 50 000 $ par an. Des habitants s’inquiètent pour l’emploi, des erreurs et des usages policiers."
+  },
+  {
+    "article_id": "A1456",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Databricks rend son ontologie Genie disponible en novembre",
+    "lien": "https://www.briefia.fr/article/databricks-rend-son-ontologie-genie-disponible-en-novembre",
+    "date_locale": "2026-12-07T14:15:16+01:00",
+    "resume": "L'ontologie Genie de Databricks est disponible de manière générale depuis novembre. IFS Copperleaf fait examiner les définitions métiers par son Conseil IA avant leur généralisation. Chez Uniper, un assistant enrichi du contexte des processus a identifié 27 candidats en sélection restreinte depuis plus de 14 jours."
+  },
+  {
+    "article_id": "A1457",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Shrek 5 : DreamWorks visé par des soupçons d'IA non confirmés",
+    "lien": "https://www.briefia.fr/article/shrek-5-dreamworks-vise-par-des-soupcons-d-ia-non-confirmes",
+    "date_locale": "2026-12-07T14:13:08+01:00",
+    "resume": "Un extrait de Shrek 5 suscite des accusations d'IA, sans utilisation établie. DreamWorks n'a ni confirmé ni démenti ces soupçons. Lois van Baarle et Adam Ellis ont aussi dû répondre à des accusations d'IA."
+  },
+  {
+    "article_id": "A1458",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "La NSA veut des habilitations pour certaines recherches",
+    "lien": "https://www.briefia.fr/article/la-nsa-veut-des-habilitations-pour-certaines-recherches",
+    "date_locale": "2026-12-07T14:11:24+01:00",
+    "resume": "La NSA envisage des habilitations pour les recherches cryptographiques sensibles utilisant l'IA, selon deux personnes proches du dossier. Google aurait suspendu ses travaux en novembre et Anthropic serait en attente depuis octobre. Sam Altman soutient que le gouvernement décide des modalités de recherche et de l'accès initial aux résultats."
+  },
+  {
+    "article_id": "A1459",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI prépare des limites à l'IA, selon Sam Altman",
+    "lien": "https://www.briefia.fr/article/openai-prepare-des-limites-a-l-ia-selon-sam-altman",
+    "date_locale": "2026-12-07T14:08:56+01:00",
+    "resume": "Selon Sam Altman, OpenAI discute de limites avec d'autres laboratoires et prépare une proposition plus précise. Jakub Pachocki propose des restrictions à l'échelle de l'industrie fondées sur la perplexité. Altman anticipe des failles cryptographiques graves, mais écarte une crise immédiate."
+  },
+  {
+    "article_id": "A1460",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Dario Amodei accepterait un arrêt mondial de l'IA avec la Chine",
+    "lien": "https://www.briefia.fr/article/dario-amodei-accepterait-un-arret-mondial-de-l-ia-avec-la-chine",
+    "date_locale": "2026-12-07T14:07:01+01:00",
+    "resume": "Dario Amodei conditionne son soutien à un arrêt mondial vérifiable à la participation chinoise. Anthropic attendrait 14 jours avant d'utiliser un nouveau modèle de pointe pour améliorer les suivants. Jaan Tallinn souhaite suspendre l'entraînement des IA pour les maintenir sous contrôle humain."
+  },
+  {
+    "article_id": "A1461",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Blue Origin lève plus de 10 milliards, avec OpenAI et Nvidia",
+    "lien": "https://www.briefia.fr/article/blue-origin-leve-plus-de-10-milliards-avec-openai-et-nvidia",
+    "date_locale": "2026-12-07T14:04:56+01:00",
+    "resume": "Blue Origin a réuni plus de 10 milliards de dollars pour son premier financement externe. OpenAI, Nvidia et Amazon figurent parmi les investisseurs. Project Sunrise prévoit environ 51 600 satellites pour un centre de données spatial."
+  },
+  {
+    "article_id": "A1462",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Jensen Huang auditionné, l'IA ouverte craint les restrictions",
+    "lien": "https://www.briefia.fr/article/jensen-huang-auditionne-l-ia-ouverte-craint-les-restrictions",
+    "date_locale": "2026-12-07T13:17:08+01:00",
+    "resume": "Jensen Huang a été entendu à huis clos à la Chambre puis publiquement au Sénat. Nvidia a présenté sa famille de modèles à poids ouverts Nemotron 4 à GTC DC. Selon Lu Zhang, des développeurs ont téléchargé des modèles Hugging Face par peur de leur disparition."
+  },
+  {
+    "article_id": "A1463",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Meta discute avec Crux AI d'une location sur cinq ans",
+    "lien": "https://www.briefia.fr/article/meta-discute-avec-crux-ai-d-une-location-sur-cinq-ans",
+    "date_locale": "2026-12-07T13:15:24+01:00",
+    "resume": "Meta discute avec Crux AI d'une location de 375 mégawatts sur cinq ans. Blackstone a annoncé 5 milliards de dollars de fonds propres dans Crux AI. Meta a signé avec AMD un accord portant sur 6 gigawatts de GPU Instinct."
+  },
+  {
+    "article_id": "A1464",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Clover Security teste six modèles d’IA avancés",
+    "lien": "https://www.briefia.fr/article/clover-security-teste-six-modeles-d-ia-avances",
+    "date_locale": "2026-12-07T13:13:20+01:00",
+    "resume": "Clover Security a comparé six modèles sur 27 demandes de modification comportant 68 défauts de logique métier. Sans contexte supplémentaire, les modèles avancés ont manqué 39 % des défauts, selon l'entreprise. Avec des menaces documentées, les petits modèles ont ramené leur taux de défauts manqués de 36 % à 18 %, selon Clover Security."
+  },
+  {
+    "article_id": "A1465",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "ChatGPT Ads propose une connexion GA4 en bêta",
+    "lien": "https://www.briefia.fr/article/chatgpt-ads-propose-une-connexion-ga4-en-beta",
+    "date_locale": "2026-12-07T13:11:15+01:00",
+    "resume": "ChatGPT Ads propose en bêta une connexion à une propriété GA4. Selon OpenAI, le premier import couvre les 30 jours précédents, puis les rapports sont actualisés quotidiennement. OpenAI indique conserver les rapports déjà reçus après la déconnexion."
+  },
+  {
+    "article_id": "A1466",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Serveurs d'IA vers la Chine : Taïwan enquête avec Washington",
+    "lien": "https://www.briefia.fr/article/serveurs-d-ia-vers-la-chine-taiwan-enquete-avec-washington",
+    "date_locale": "2026-12-07T13:09:08+01:00",
+    "resume": "Taïwan annonce coopérer avec les États-Unis sur de possibles expéditions illégales de serveurs d'IA vers la Chine. Neuf personnes ont été inculpées à Taïwan en août, dont des salariés de Nvidia et de Super Micro. Selon Todd Blanche, aucune preuve n'établit que Nvidia ou Jensen Huang aient commis un crime."
+  },
+  {
+    "article_id": "A1467",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Dario Amodei conditionne une pause de l’IA à un accord mondial",
+    "lien": "https://www.briefia.fr/article/dario-amodei-conditionne-une-pause-de-l-ia-a-un-accord-mondial",
+    "date_locale": "2026-12-07T13:07:07+01:00",
+    "resume": "Dario Amodei conditionne une pause américaine à une suspension mondiale vérifiable incluant la Chine. Il propose des règles strictes dans les démocraties, le maintien des restrictions sur les puces et l’interdiction de la distillation des modèles américains. Il estime que cette démarche a de fortes chances de donner au moins un ou deux ans supplémentaires pour la sécurité et l’alignement."
+  },
+  {
+    "article_id": "A1468",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Goldman Sachs signale des fragilités dans l’emploi face à l’IA",
+    "lien": "https://www.briefia.fr/article/goldman-sachs-signale-des-fragilites-dans-l-emploi-face-a-l-ia",
+    "date_locale": "2026-12-07T13:04:52+01:00",
+    "resume": "Goldman Sachs observe des fragilités dans le marketing, le service client et le design graphique. Les postes de direction restent recherchés, tandis que les possibilités pour les débutants diminuent. Selon le Département du Commerce, la part du revenu national brut revenant aux travailleurs est passée sous 50 % au troisième trimestre."
+  },
+  {
+    "article_id": "A1469",
+    "categorie": "Avancé informatique",
+    "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+    "titre": "TESLA et SPACEX mettent fin à leurs discussions de fusion faute d’accord sur la valorisation",
+    "lien": "https://www.frenchweb.fr/breaking-news/tesla-et-spacex-mettent-fin-a-leurs-discussions-de-fusion-faute-d-accord-sur-la-valorisation/cd0564bd-c098-4de7-b6b0-89e40d154a31?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+    "date_locale": "2026-12-07T15:23:12+01:00",
+    "resume": "TESLA et SPACEX mettent fin à leurs discussions de fusion faute d’accord sur la valorisation"
+  },
+  {
+    "article_id": "A1470",
+    "categorie": "Avancé informatique",
+    "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+    "titre": "FRICHTI : salariés aux prud’hommes, indépendants au pénal ?",
+    "lien": "https://www.frenchweb.fr/frichti-salaries-aux-prud-hommes-independants-au-penal/900000097?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+    "date_locale": "2026-12-07T15:15:44+01:00",
+    "resume": "CODE OF POWER · Richard Menneveux · 07/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Des anciens livreurs de FRICHTI ont été reconnus salariés par les prud’hommes. Le 2 décembre, le tribunal correctionnel de Paris a toutefois relaxé les deux anciens dirigeants de la plateforme. Pour comprendre ces décisions, il faut revenir à une question concrète : qui décidait du travail des coursiers ? Lire l’article sur FRENCHWEB.FR → Depuis 2008, FrenchWeb décrypte la tech et l’innovation. Recevoir la sélection FrenchWeb par e-mail →"
+  },
+  {
+    "article_id": "A1471",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "C* spliceosome interface mutations and YLPM1 loss drive aberrant splicing in cancer",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.01.770565v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Splicing dysregulation is pervasive and therapeutically targetable in cancer, but only a few trans-acting drivers, such as SF3B1, have been characterized. Differential splicing analyses require sample groupings to be specified in advance, typically by mutation status in a candidate gene, and so they cannot recover programs driven by uncharacterized factors. Here we present Quetzal, a sequential matrix factorization approach that resolves axes of splicing variation from splice-junction counts alone, without phenotype labels or transcript annotation. We applied Quetzal to 10,608 TCGA tumor samples across 33 cancer types. Three genome-wide splicing programs were strongly associated with mutations in one or more trans-acting splicing factors. One recapitulated the SF3B1 hotspot phenotype, recovering 52 of 53 annotated hotspot mutants. A second was associated with damaging mutations in four physically interacting exon-ligation spliceosome (C* spliceosome) proteins, NKAP, PRPF8, FAM50A, and SLU7, and is marked by cryptic 3' splice-site use across tumor suppressors. A third was accounted for by YLPM1 loss of function, which is associated with widespread disruption of long-intron splicing. Splicing-disrupted tumors are therefore more common than splicing-factor mutation rates imply, enlarging the candidate population for splicing-directed therapy."
+  },
+  {
+    "article_id": "A1472",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Improved Parameterization of Ion Channel Kinetic Models with Dataset Supplementation",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771169v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Markov models of ion channel kinetics can represent state-dependent gating behavior that simpler Hodgkin-Huxley formulations cannot, and demand for larger topologies has grown alongside new experimental measurements and models of drug binding. However, parameterizing these large models against sparse voltage-clamp datasets frequently produces overfitting, where models reproduce their training data closely but behave erratically under conditions unseen during training. To address this limitation, we present an optimization pipeline that fits a cubic interpolating spline to each voltage-clamp protocol and samples one supplemental datapoint between each pair of measured points, roughly doubling dataset density without additional experiments. We tested this approach by optimizing 11-state Markov models to two behaviorally distinct datasets, Nav1.5 sodium current (INa) recorded in Xenopus oocytes and the fast transient outward potassium current (Ito,f) recorded in human left ventricular myocytes, comparing the 20 best of 500 optimization runs trained on baseline and interpolation-supplemented versions of each dataset. Interpolation reduced average validation error by about 73% for INa and 82% for Ito,f and largely eliminated the erratic deviations seen between training points in baseline models. Interpolated models also tracked measured conductance traces more consistently, even though neither training set constrained trace shape, suggesting that their lower validation error does not arise solely from validation points informing the interpolating splines. These improvements came at the cost of about 54% to 65% longer optimization runtime. Parameter diversity was similar in both groups, suggesting that interpolation neither resolves the practical unidentifiability of these models nor artificially collapses their solution space. Together, these results indicate that dataset supplementation through interpolation suppresses overfitting in large Markov models trained on sparse data, without requiring any new experimental measurements."
+  },
+  {
+    "article_id": "A1473",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Identification of Candidate Pockets at the MYC-MAX Interface for Protein-Protein Interaction Disruption",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771159v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "The MYC proto-oncogene is a critical cancer target, but its intrinsically disordered nature makes direct inhibition challenging. Given that MYC's binding partner MAX induces structural order in the disordered bHLHLZ domain of MYC, the MYC:MAX interface offers a potential target for disrupting their protein-protein interaction. In this work, we performed 3.6 us of all-atom molecular dynamics simulations of an isolated c-MYC and of the c-MYC:MAX heterodimer in aqueous solution to characterize how MAX's binding impacts on c-MYC's dynamics and to map potential inhibitor-binding sites. Our simulations show that MAX's binding stabilizes c-MYC, maintaining a stable interface supported by an average of 344 interchain atomic contacts. This interface is remarkably anchored by two interchain salt bridges: LYS256(MAX)-GLU957(MYC) (~90% occupancy) and ARG970(MYC)-GLU275(MAX) (~70% occupancy). To identify candidate drug pockets, we integrated MDpocket cavity detection, MM-GBSA per-residue energy decomposition, and salt bridge persistence analysis. MDpocket revealed six sub-pockets in the interface region, two of which (SP2 and SP3) span both chains and are lined by hydrophobic residues that contribute significantly to binding energetics. Per-residue decomposition further showed that binding is driven by van der Waals interactions, peaking in the leucine zipper region. By combining all three analytical criteria, six critical interfacial residues were flagged by multiple methods: LEU917, VAL940 and ARG970 in MYC, and ILE218, ARG254 and LYS256 in MAX. Based on these findings, we propose SP2 and SP3 as primary candidate pockets for future in silico small-molecule and peptide design targeting the MYC:MAX interface."
+  },
+  {
+    "article_id": "A1474",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Epistatic rescue does not generalise between regions of the same protein, and standard cross-validation hides it",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771172v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "A mutation that cripples a protein can be rescued by a second substitution elsewhere in the sequence, and which substitutions rescue which backgrounds is a central question for both protein engineering and the study of compensatory evolution. We ask whether rescue measured in one part of a protein tells us anything about rescue in another part, using the His3 combinatorial deep mutational scan, in which twelve segments of a single enzyme were assayed as separate libraries, and the combinatorially complete folA landscape. Two biological results emerge. The first is that rescue information is strongly local. A candidate substitution's mean effect across other damaged backgrounds within the same segment predicts its effect on a held-out background far better than its effect on the wild type does, and this holds even when the training backgrounds share no mutation with the target ({Delta}{rho} = +0.230 {+/-} 0.029, t = +8.0), while across segments the same information is worth less than nothing. The second is that evolutionary coupling strength, the standard prior for where epistasis should live, does not predict where epistasis is found ({rho} = -0.039, p = 0.12, n = 1564 double mutants). Both results are invisible under the cross-validation design the field uses. Grouping held-out data by genetic background, which is the careful choice, leaves gradient boosting at {rho} = 0.556 {+/-} 0.012, while grouping by protein segment collapses the same model, features and metric to -0.040 {+/-} 0.010. The collapse appears for ridge regression, random forests and a neural network alike, is largest for the strongest learner, and survives every feature ablation we tried, so it is a property of the split rather than of any leaky column. It also reverses conclusions. Under background grouping the trained models appear to beat an untrained alignment score (0.380 {+/-} 0.012) by nearly half, and under segment grouping all of them lose to it. In folA, which is a single three-residue site with no region structure, measurement on the target background does pay, rising monotonically with assay budget to {rho} = 0.419 {+/-} 0.059 at twenty assays against an additive null of 0.192. We recommend region-held-out evaluation as the default whenever a landscape permits it."
+  },
+  {
+    "article_id": "A1475",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development. This remains a major challenge for biological foundation models, with many approaches failing to outperform empirical baselines such as cell population-level mean responses. Here, we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations. CellGemma learns from more than 564 million single-cell profiles represented as 500 billion tokens and is fine-tuned on 10 datasets spanning 15,905 perturbations across 235 cell lines and 20 tissue lineages. By modeling residual deviations from population-average responses and representing genes as dedicated tokens, CellGemma focuses learning on context-specific variation beyond the shared response. Against eight competing methods across 32 held-out settings, it recovers 49% of the achievable biological signal on differential expression correlation, compared with 33% for a population-mean baseline and 31% for the best broad-coverage published model, making CellGemma the only broad-coverage method to surpass the population-mean baseline. Beyond benchmarking, we asked whether model-guided perturbations could increase cancer-cell antigen expression, sensitizing tumor cells to CAR T cells. In GPNMB-low or -negative thyroid carcinoma models, we performed virtual genome-wide gene knockdown and 15,000-compound screens to prioritize candidate modulators of GPNMB, a tumor-associated antigen. Prospective testing of perturbations absent from the training and evaluation data identified compounds that increased surface GPNMB expression and enhanced GPNMB CAR T cell killing, with effects varying across cell lines. These findings provide proof of concept for using foundation models to conduct virtual perturbation screens and prioritize experimentally testable hypotheses in cancer biology."
+  },
+  {
+    "article_id": "A1476",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Assessing the influence of transcript enrichment methods on RNA-sequencing expression profiles",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.769225v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Background Bulk RNA-sequencing (RNA-seq) has been an invaluable tool for biomedical research. Two commonly used transcript enrichment methods utilized during RNA sequencing library construction are Poly(A)-selection (PolyA) and ribosomal RNA-depletion (RiboD). These methods target transcript populations that only partially overlap, and it is unclear to what extent data from these two approaches are comparable. The Treehouse Childhood Cancer Initiative has generated large harmonized tumor RNA-seq compendia, which are organized based on transcript enrichment methods. In this study, we evaluated the effects of PolyA and RiboD transcript enrichment methods on RNA-seq-measured gene expression and quantified the errors introduced when comparing datasets derived from libraries constructed using the different transcript enrichment methods. We analyzed the effects of transcript enrichment methods on dataset similarity, gene expression profiles, and differential expression analysis. Findings We found that RNA-seq datasets generated from libraries constructed using PolyA and RiboD generally detected different numbers of expressed genes within a disease, and varied in the measured expression values for a given gene. These different transcriptomic profiles returned conflicting differentially expressed gene results when comparing diseases across transcript enrichment methods. Conclusions Our study indicated that samples prepared with PolyA and RiboD transcript enrichment methods yield distinct transcriptomic profiles. Consequently, caution must be taken when performing comparative gene expression studies across transcript enrichment methods, and the usage of transcript enrichment methods must be well-documented and considered prior to comparative analysis."
+  },
+  {
+    "article_id": "A1477",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Single-cell transcriptomics of stem cell-derived human neurons reveals critical developmental timepoints for brain diseases",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.765567v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Neurons derived from induced pluripotent stem cells (iPSCs) are widely used to study genetic risk factors of brain disorders. However, protocols to differentiate them vary considerably, and it is not known which cell types and developmental stages of these models best capture the genetic risk of a particular trait. We performed a systematic benchmarking of cortical and midbrain neurons cultured in 2D and 3D against primary neurons from the fetal brain by constructing a transcriptomic atlas of 2.90 million uniformly processed single cells. The in vitro-derived cell types recapitulated fetal developmental trajectories and were most similar to the first-trimester fetal brain irrespective of 2D or 3D origin. No significant difference in transcriptomic fidelity was detected among age-matched cultures. Heritability partitioning of 29 common brain-related traits across the cell types in the atlas revealed comparable enrichment of genetic risk in neuronal cells in vitro and in vivo, with post-mitotic excitatory and inhibitory neurons in both 2D and 3D capturing most signal overall. By resolving heritability across the developmental trajectories of the cells, we identified specific timepoints and cellular states across multiple in vitro differentiation systems where genetic risk of brain disorders is most likely to have an effect. Together, these results highlight that the genetic risk of brain disorders is dynamic and context-specific and confirm the ability of both 2D and 3D differentiation systems to produce these dynamic cellular states."
+  },
+  {
+    "article_id": "A1478",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Resolving the evolution of the Medicago sativa complex and the origin of alfalfa domestication",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771080v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "The evolutionary history and domestication of alfalfa, the world major forage legume, remain unresolved. Polyploidy and gene flow obscure relationships within the Medicago sativa complex. Using genotyping by sequencing data from 1,498 accessions, we reconstruct relationships among subspecies and test domestication scenarios. Our results place subsp. caerulea as the deepest branching lineage, closely related to subsp. sativa. Wild subsp. varia represents a lineage derived from a caerulea-related ancestor, from which subsp. falcata subsequently diverged. Our results support at least three independent polyploidization events giving rise to subsp. sativa and the tetraploid forms of subsp. varia and falcata. A single domestication origin from a Caucasus Mediterranean related wild lineage, followed by geographically structured wild to crop gene flow, was strongly supported. Introgression from subsp. falcata was detected in East Asian, Scandinavian and North American cultivated germplasm. Together, these findings clarify evolutionary relationships within the M. sativa complex and reveal how gene flow shaped alfalfa diversity."
+  },
+  {
+    "article_id": "A1479",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "A nuclear-cytoplasmic compartment model of the cell cycle with two coupled bistable switches",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.770988v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "The early embryonic cell cycle is driven by a cytoplasmic cyclin B-Cdk1 relaxation oscillator. However, experiments in frog egg extracts show that the presence of a nucleus can lengthen the period, increasingly so as the nucleus grows. To explore possible mechanisms, we analyze a minimal two-compartment model in which nucleus and cytoplasm each carry a bistable cyclin B-Cdk1 switch, coupled by cyclin B import and export and by nuclear envelope breakdown. The period is set by the compartment that activates first, provided its activation is sufficient to trigger the other through coupling. It increases with nuclear volume while the nucleus activates first and peaks when both compartments activate together. We derive an analytical estimate of the nuclear volume at which the period peaks. A wider nuclear switch, as expected from higher nuclear Wee1 activity, makes the period more sensitive to nuclear volume but narrows the range over which oscillations persist, revealing a trade-off between tunability and robustness. Finally, at fixed nuclear volume the model cannot buffer the period against changes in cyclin B synthesis, whereas coupling nuclear size to the synthesis rate offers a candidate explanation for such buffering."
+  },
+  {
+    "article_id": "A1480",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "High prevalence of fungicide resistance in Botrytis cinerea isolated from Australian small fruits.",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771045v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "BACKGROUND: Botrytis cinerea, the causal agent of gray mold, is a destructive broad host range pathogen of small fruits in Australia and worldwide. Canopy management and fungicide application are required for the control of B. cinerea in small fruits. Adequate management of B. cinerea relies on accurate knowledge of the distribution and severity of the disease. However, continuous application of single site fungicides can result in selection of fungicide resistant B. cinerea strains. RESULTS: In 2021 - 2022, a total of 374 isolates were obtained from small fruit and strawberry transplants that were under conventional or organic management from across five different regions in Western Australia and Victoria, Australia. Total resistant frequencies for isolates from conventionally managed fruit; strawberries (n = 202), blueberries (n = 18), raspberry (n = 11), blackberries (n = 9), table grapes (n = 67) and strawberry transplants (n = 27) were 99, 72, 100, 100, 100, and 37%, respectively. Total resistance frequencies for organically managed fruit; strawberries (n = 26) and blueberries (n = 14) were 69 and 14%, respectively. Resistance characterised in this study was associated with previously published genotypes in the fungicide target genes (G143A), (P225F, N230I, H272R/Y), (P80H), SdhD (V9A), (I365S/N, Q369P + N373S, I365S + Q369P, F127S + I365N), (L412F), (S466R), B-tub (E198A), and (F412C/I/S). Pydiflumetofen was the most effective overall at controlling strains with or without changes in the genes. Species identification using a cleaved amplified polymorphic sequence (CAPS) test, showed the presence of isolates (n = 8) originating only from runner samples. CONCLUSION: Resistance frequencies observed in this study were generally higher when compared published reports in small fruits. This report provides data on the status of fungicide resistance in across Australian small fruits, with a focus on conventionally managed strawberry. This work could ultimately assist the development of resistance management strategies in small fruits."
+  },
+  {
+    "article_id": "A1481",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Metabolic flexibility enables bacterial adaptation to changing rhizosphere conditions",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771144v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "The rhizosphere is shaped not only by plant-derived nutrients but also by intense competition within the resident microbiome. Transposon Insertion Sequencing (Tn-seq) has become a powerful approach for defining bacterial fitness determinants, yet how these requirements are modified by the surrounding microbial community remains poorly understood. Here, we used saturated transposon insertion sequencing (Tn-seq) in Agrobacterium pusense IRBG74 to compare the genetic requirements for rhizosphere colonisation of Lotus japonicus and barley, and to determine how these requirements are modified by the presence of a defined microbial community (DMC). Barley colonisation imposed greater biosynthetic requirements on IRBG74 than Lotus, particularly for amino acid, nucleotide, and coenzyme biosynthesis. Addition of a Lotus-derived defined microbial community (LjDMC56) increased the number of genes required by IRBG74 for colonisation of the Lotus rhizosphere. Notably, the genetic requirements observed in the presence of the microbial community more closely resembled those identified during barley colonisation than those observed during Lotus colonisation alone, with shared requirements for cobalamin, branched-chain amino acid, and purine biosynthesis. These requirements were also recapitulated under nutrient-limited growth, showing that restricted nutrient availability and microbial competition impose similar biosynthetic demands on IRBG74 despite representing distinct ecological pressures. By combining functional genomics with a defined ecological context, this study identifies metabolic flexibility and biosynthetic capacity as common and critical determinants of bacterial fitness under both nutritional limitation and microbial competition. Together, these findings provide a framework for understanding ecologically relevant rhizosphere competence and for the improved selection and design of robust microbial inoculants for agricultural applications."
+  },
+  {
+    "article_id": "A1482",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Investigation of Distal Lung Tissue Reveals Restricted Microbial Diversity in Advanced Lung Disease",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.02.769020v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Muco-obstructive diseases are characterized by recurrent cycles of infection and inflammation that lead to progressive tissue damage. These changes are associated with an increased abundance of pathogenic bacteria in the sputum and bronchoalveolar lavage fluid of patients with cystic fibrosis (CF) and chronic obstructive pulmonary disease (COPD)1-5. Given the compositional changes in the airway microbiome and structural damage observed in advanced CF and COPD6, we hypothesized that distal lung tissue from patients with advanced CF and COPD would be dominated by bacterial pathogens. To test this hypothesis, metagenomic RNA sequencing (mNGS) was performed on distal lung tissue from 70 patients with advanced lung disease. Unlike bronchoalveolar lavage fluid and sputum1-4, distal lung tissue from patients with CF and COPD showed limited evidence of microbial colonization."
+  },
+  {
+    "article_id": "A1483",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Neutrophils support brown adipose tissue function in the cold",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.770604v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Neutrophils are innate immune cells that patrol nearly all tissues as a first-line defense against invading microorganisms. Since the 1950s, low blood neutrophil numbers have also been linked to hypothermia for unclear reasons. Here, we demonstrate that neutrophils are the most abundant immune cell in brown adipose tissue (BAT), where they undergo dramatic transcriptional and metabolic reprogramming to acquire a BAT-specific functional state. Neutrophils rapidly migrate from blood into BAT in response to cold stress and are required for maintenance of ether lipid levels in BAT, optimal adaptive thermogenesis, defense of core body temperature, and survival. As neutrophils infiltrate into BAT, they sense mitochondria released by thermogenically stressed brown adipocytes and form neutrophil extracellular traps (NETs). Genetic disruption of mitochondrial metabolism or ether lipid synthesis specifically in neutrophils or impairment of NET formation in BAT severely compromises cold defense and leads to hypothermia. These findings suggest that neutrophils undergo tissue-specific immunometabolic reprogramming in BAT and are critical for BAT homeostasis and physiologic adaptation to cold environments."
+  },
+  {
+    "article_id": "A1484",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Nerve Injury Increases AAV9-Delivered GCaMP6s Protein Levels in Sensory Neurons",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771128v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Functional optical imaging has become a method of choice to measure population activity in vivo. An increasing number of studies are using this approach to investigate plastic changes in sensory processing. Yet, because calcium indicators are used as indirect proxies of activity, it becomes important to assess the linearity of their reporting behaviour when cellular activity is changed or in models of pathology. Here we investigated the response properties of L4 dorsal root ganglion (DRG) neurons after nerve injury using in vivo imaging of virally transduced GCaMP6s. Unexpectedly, we found markedly increased baseline GCaMP6s fluorescence in DRG cell bodies in the nerve injured animals. Yet, exciting GCaMP at the calcium-insensitive isosbestic point revealed a similar increase in fluorescence in nerve-injured DRGs, indicating that the higher fluorescence was not reflecting higher baseline calcium levels. Similarly, using the ratiometric calcium indicator Twitch-2B revealed no difference in baseline calcium. Immunoblotting for GCaMP6s revealed increased protein expression in transduced DRGs following nerve injury. In contrast, baseline GCaMP6s fluorescence was not affected by nerve injury in transgenic GCaMP6s mice. Thus, nerve injury appears to enhance AAV-mediated GCaMP6s protein expression. This finding needs to be taken in consideration when studying effects of transduction of sensors to assess changes in activity in experimental models of pathology as several factors may affect the behaviour and expression of the sensor."
+  },
+  {
+    "article_id": "A1485",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "Sex Specific Role for Neuronal Brevican in Aversion Resistant Ethanol Consumption",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.770909v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "BACKGROUND: Persistent alcohol drinking despite negative consequences is a hallmark of alcohol use disorder that is driven, in part, by the anterior insular cortex. Extracellular matrix structures called perineuronal nets (PNNs) accumulate in the anterior insula after chronic binge ethanol drinking and promote aversion-resistant ethanol consumption in mice. The individual PNN components contributing to aversion-resistant ethanol consumption are not known. Brevican (BCAN) is a PNN protein that regulates addictive behaviors and is expressed by parvalbumin (PV)-expressing inhibitory neurons and glia. METHODS: We generated Bcan floxed mice to selectively deplete BCAN in PV neurons, astrocytes or anterior insula neurons, and tested mice for binge ethanol intake and aversion-resistant ethanol consumption. We also evaluated PNNs, PV immunoreactivity, PV neuron activity, and excitatory and inhibitory synapse density on PV neurons in the anterior insula of male and female Bcan PV knockout mice. RESULTS: We found that male, but not female, mice with Bcan knockout in PV or anterior insula neurons drank less in the aversion-resistant ethanol consumption test. Bcan knockout in PV or anterior insula neurons had no effect on binge ethanol consumption, and Bcan knockout in astrocytes had no effect on ethanol consumption in either test. We also discovered that Bcan knockout in PV neurons resulted in reduced PV immunoreactivity and excitatory presynaptic inputs onto PNN-enveloped PV interneurons. CONCLUSION: These results indicate that BCAN expressed by PV neurons is important for maintaining excitatory synapses on anterior insular PV neurons and has a sex-specific role in the anterior insula in inflexible ethanol consumption."
+  },
+  {
+    "article_id": "A1486",
+    "categorie": "Thèse sortie",
+    "source": "bioRxiv Subject Collection: All",
+    "titre": "The minimum inhibitory dose (MID): a dynamic alternative to the minimum inhibitory concentration (MIC) for guiding antibiotic treatment",
+    "lien": "https://www.biorxiv.org/content/10.64898/2026.12.03.771163v1?rss=1",
+    "date_locale": "2026-12-07T01:00:00+01:00",
+    "resume": "Rising antimicrobial resistance is a global public health crisis. It is essential to develop antibiotic dosing strategies that maximize efficacy while minimizing unnecessary drug exposure, which can accelerate the emergence of resistance. Antibiotic susceptibility testing primarily relies on minimum inhibitory concentrations (MICs), a single value summarizing susceptibility, measured at static concentrations. However, designing clinical dosing strategies based on MICs poses significant challenges, also because antibiotic concentrations fluctuate with repeated dosing. To address this gap, we introduce the minimum inhibitory dose (MID), a dynamic analog of the MIC, calculated from accessible experimental data, dosing intervals, and antibiotic half-lives. The MID describes a dose threshold above which bacterial populations show net decline from one dose to the next. This single value captures effects that the MIC cannot reflect, including fitness costs of resistance and fluctuating drug concentrations. We calculate the MID using Floquet theory to analyze a mathematical model that couples bacterial growth with antibiotic pharmacokinetics/pharmacodynamics. We show how this MID framework recapitulates recommendations across distinct antibiotic classes for Escherichia coli: minimizing the total daily dose using the MID recovers frequent low dosing for time-dependent antibiotics (e.g., ampicillin) and infrequent high dosing for concentration-dependent antibiotics (e.g., rifampin). Finally, we apply this framework to N. gonorrhoeae treated with ceftriaxone and show that MID trends mirror the historical dose-size adjustments driven by rising resistance."
+  },
+  {
+    "article_id": "A1487",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Le récit du divorce entre Emmanuel Macron et la culture : « J’ai cru comme beaucoup d’autres qu’il se battrait pour des questions culturelles, on s’est trompés »",
+    "lien": "https://www.lemonde.fr/culture/article/2026/12/07/le-recit-du-divorce-entre-emmanuel-macron-et-la-culture-j-ai-cru-comme-beaucoup-d-autres-qu-il-se-battrait-pour-des-questions-culturelles-on-s-est-trompes_6819155_3246.html",
+    "date_locale": "2026-12-07T19:00:10+01:00",
+    "resume": "Après dix années marquées par une présidentialisation exacerbée de la culture, le chef de l’Etat laisse derrière lui un ministère fragilisé par la valse des portefeuilles et des auteurs inquiets pour leurs droits face à l’intelligence artificielle."
+  },
+  {
+    "article_id": "A1488",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Ce qu’il faut retenir des annonces du gouvernement sur les lycées et l’enseignement supérieur",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/07/ce-qu-il-faut-retenir-des-annonces-du-gouvernement-sur-les-lycees-et-l-enseignement-superieur_6819150_823448.html",
+    "date_locale": "2026-12-07T18:28:20+01:00",
+    "resume": "Le premier ministre, Sébastien Lecornu, a déclaré, lundi, que les budgets de l’éducation et de l’enseignement supérieur allaient ensemble augmenter de 2 milliards d’euros."
+  },
+  {
+    "article_id": "A1489",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Déterrer de vieux tweets de candidats à la présidentielle, une guerre des archives « un peu fouille-merde, un peu barbouze »",
+    "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
+    "date_locale": "2026-12-07T06:30:07+01:00",
+    "resume": "A l’image de David Lisnard, dont des tweets datant des années 2010 ont été exhumés, les candidats à l’Elysée s’attaquent par archives numériques interposées. Une pratique très répandue mais encore peu avouable."
+  },
+  {
+    "article_id": "A1490",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "L’Allemagne à la veille d’un scrutin historique qui pourrait porter au pouvoir le premier dirigeant régional issu de l’extrême droite",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/07/l-allemagne-a-la-veille-d-un-scrutin-historique-qui-pourrait-porter-au-pouvoir-le-premier-dirigeant-regional-issu-de-l-extreme-droite_6819157_3210.html",
+    "date_locale": "2026-12-07T19:00:19+01:00",
+    "resume": "Arrivé en tête lors des élections régionales du 6 septembre, le candidat du parti Alternative für Deutschland pourrait être élu « ministre-président » du Land de Saxe-Anhalt, mardi 8 décembre."
+  },
+  {
+    "article_id": "A1491",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors du grand oral devant la presse",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/07/presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-assument-la-conflictualite-avec-les-journalistes-lors-du-grand-oral-devant-la-presse_6819161_3234.html",
+    "date_locale": "2026-12-07T19:27:26+01:00",
+    "resume": "A l’invitation de l’Association de la presse présidentielle, huit candidats à l’élection ont défendu, lundi à Paris, leurs conceptions de la liberté d’informer, de l’indépendance des journalistes et du pluralisme des médias."
+  },
+  {
+    "article_id": "A1492",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
+    "lien": "https://www.lemonde.fr/planete/article/2026/12/07/jo-d-hiver-2030-une-feuille-de-route-environnementale-ambitieuse-mais-tres-incomplete_6819165_3244.html",
+    "date_locale": "2026-12-07T19:46:15+01:00",
+    "resume": "Le gouvernement et le comité d’organisation de la compétition ont annoncé, lundi 7 décembre, que le bilan carbone des Jeux olympiques et paralympiques d’hiver 2030 dans les Alpes françaises serait le plus bas jamais enregistré. Un plan prometteur qui peine à convaincre."
+  },
+  {
+    "article_id": "A1493",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "EN DIRECT, guerre en Ukraine : « Nous avons besoin d’une paix fiable et d’une Europe forte », dit Volodymyr Zelensky, en visite à Londres",
+    "lien": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-quinze-morts-et-122-blesses-dans-l-oblast-de-kharkiv-en-une-semaine_6818765_3210.html",
+    "date_locale": "2026-12-07T17:27:59+01:00",
+    "resume": "Le président ukrainien, qui a rencontré lundi le premier ministre britannique, Andy Burnham, a plaidé pour une Europe pleinement associée aux discussions visant à mettre fin à la guerre."
+  },
+  {
+    "article_id": "A1494",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Pauvreté en France : la redistribution a permis de protéger 4,1 millions de personnes en 2024, selon la Drees",
+    "lien": "https://www.lemonde.fr/societe/article/2026/12/07/pauvrete-en-france-la-redistribution-a-permis-de-proteger-4-1-millions-de-personnes-en-2024-selon-la-drees_6819159_3224.html",
+    "date_locale": "2026-12-07T19:03:49+01:00",
+    "resume": "Sans ce mécanisme de solidarité basé sur les aides sociales et la fiscalité directe, quelque 13,9 millions de personnes auraient été considérées comme vivant en dessous du seuil de pauvreté en France en 2024, contre 9,8 millions, selon les dernières données de l’Insee."
+  },
+  {
+    "article_id": "A1495",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Carte Vitale : d’où viennent les milliards d’euros d’économies espérés par le camp de David Lisnard ?",
+    "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/carte-vitale-d-ou-viennent-les-milliards-d-euros-d-economies-esperes-par-le-camp-de-david-lisnard_6819148_4355770.html",
+    "date_locale": "2026-12-07T18:00:04+01:00",
+    "resume": "L’équipe du candidat Nouvelle Energie cible le maintien des droits à l’Assurance-maladie après la fin d’un contrat de travail ou un départ à l’étranger. Le montant qui pourrait être économisé n’a cependant jamais été précisément établi."
+  },
+  {
+    "article_id": "A1496",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "La Commission européenne change les règles de fusions et acquisitions pour favoriser l’émergence de « champions mondiaux »",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/07/la-commission-europeenne-change-les-regles-de-fusions-et-acquisitions-pour-favoriser-l-emergence-de-champions-mondiaux_6819143_3234.html",
+    "date_locale": "2026-12-07T17:48:57+01:00",
+    "resume": "Bruxelles a dévoilé, lundi 7 décembre, une refonte de sa politique de la concurrence. La compétitivité des entreprises, leur capacité à innover et la résilience du continent pèseront désormais davantage dans l’examen des concentrations."
+  },
+  {
+    "article_id": "A1497",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "« L’instrumentalisation de la qualification pénale d’“apologie du terrorisme” à des fins de répression de la parole politique est largement documentée »",
+    "lien": "https://www.lemonde.fr/idees/article/2026/12/07/l-instrumentalisation-de-la-qualification-penale-d-apologie-du-terrorisme-a-des-fins-de-repression-de-la-parole-politique-est-largement-documentee_6819138_3232.html",
+    "date_locale": "2026-12-07T17:00:10+01:00",
+    "resume": "Un collectif de plus de cinquante juristes alerte, dans une tribune au « Monde », sur les dérives auxquelles donne lieu l’application du délit d’apologie du terrorisme et sur les atteintes à la liberté d’expression qui en résultent."
+  },
+  {
+    "article_id": "A1498",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Le directeur du Théâtre de Sartrouville contraint de démissionner : « J’ai subi une forme de pression institutionnelle »",
+    "lien": "https://www.lemonde.fr/culture/article/2026/12/07/le-directeur-du-theatre-de-sartrouville-contraint-de-demissionner-j-ai-subi-une-forme-de-pression-institutionnelle_6819142_3246.html",
+    "date_locale": "2026-12-07T17:45:07+01:00",
+    "resume": "Malgré un bon bilan, et après six mois de silence du ministère de la culture, Abdelwaheb Sefsaf a appris que son mandat ne serait pas renouvelé. Le metteur en scène reconnu, qui a toujours dû composer avec l’opposition du maire, Pierre Fond (Les Républicains), restera en poste jusqu’à fin juin 2027, malgré les tensions."
+  },
+  {
+    "article_id": "A1499",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo",
+    "lien": "https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html",
+    "date_locale": "2026-12-07T14:24:53+01:00",
+    "resume": "« Vous êtes un voleur. Vous avez volé Michel Rocard », a déclaré, lundi 7 décembre, Michel Bosio, l’auteur de la gifle."
+  },
+  {
+    "article_id": "A1500",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Après la mort d’une jeune femme malgré son appel au SAMU, la ministre de la santé, Stéphanie Rist, promet d’être « particulièrement attentive » aux circonstances",
+    "lien": "https://www.lemonde.fr/sante/article/2026/12/07/apres-la-mort-d-une-jeune-femme-malgre-son-appel-au-samu-la-ministre-de-la-sante-stephanie-rist-promet-d-etre-particulierement-attentive-aux-circonstances_6819164_1651302.html",
+    "date_locale": "2026-12-07T19:32:13+01:00",
+    "resume": "L’étudiante de 28 ans est morte après la mise en attente de son appel. Une enquête a été ouverte. Mme Rist a également affirmé vouloir « mieux former les professionnels de santé » aux risques et symptômes spécifiques que peuvent présenter les femmes."
+  },
+  {
+    "article_id": "A1501",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Dans « Mes mains, pleines de sang », Claude Askolovitch raconte son déchirement intime face aux exactions d’Israël en Palestine",
+    "lien": "https://www.lemonde.fr/idees/article/2026/12/07/dans-mes-mains-pleines-de-sang-claude-askolovitch-raconte-son-dechirement-intime-face-aux-exactions-d-israel-en-palestine_6819128_3232.html",
+    "date_locale": "2026-12-07T16:00:06+01:00",
+    "resume": "Le journaliste et écrivain livre, dans son nouvel ouvrage, un récit intime sur l’identité juive après la guerre à Gaza. Tiraillé entre la honte liée aux crimes commis par Israël et son attachement pour ce pays, il signe un essai courageux et émouvant."
+  },
+  {
+    "article_id": "A1502",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Deux salariés de l’OGC Nice placés en garde à vue pour des propos racistes en marge du match contre l’OM",
+    "lien": "https://www.lemonde.fr/sport/article/2026/12/07/deux-salaries-de-l-ogc-nice-places-en-garde-a-vue-pour-des-propos-racistes-en-marge-du-match-contre-l-om_6819152_3242.html",
+    "date_locale": "2026-12-07T18:45:46+01:00",
+    "resume": "Une enquête pour « injures publiques et provocation à la haine dans une enceinte sportive » a été ouverte, lundi 7 décembre, au lendemain d’une rencontre au Stade-Vélodrome, avant laquelle Frédéric Braquet, référent supporteur, et Patrick Vallauri, vacataire du service de sécurité, s’étaient filmés en train de tenir des propos racistes."
+  },
+  {
+    "article_id": "A1503",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Places dans l'enseignement supérieur, revalorisation des bourses, emplois du temps allégés… Ce qu'il faut retenir de la nouvelle réponse du gouvernement aux revendications des lycéens",
+    "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-dans-l-enseignement-superieur-revalorisation-des-bourses-emplois-du-temps-alleges-ce-qu-il-faut-retenir-de-la-nouvelle-reponse-du-gouvernement-aux-revendications-des-lyceens_8318031.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T18:02:07+01:00",
+    "resume": "Parmi les mesures annoncées, le gouvernement a notamment mis en avant la création de 60 000 places dans l'enseignement supérieur à la rentrée 2028."
+  },
+  {
+    "article_id": "A1504",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"La justice n'a pas fait son travail\" : après la mort de Francis Heaulme, le meurtre de Jean-Joseph Clément restera sans réponse pénale, regrette sa fille",
+    "lien": "https://www.franceinfo.fr/societe/justice/francis-heaulme/la-justice-n-a-pas-fait-son-travail-apres-la-mort-de-francis-heaulme-le-meurtre-de-jean-joseph-clement-restera-sans-reponse-penale_8318430.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T17:10:27+01:00",
+    "resume": "Le \"routard du crime\", Francis Heaulme, est mort lundi à 67 ans en détention, avant d'avoir pu comparaître pour un douzième meurtre dont il était accusé, celui de Jean-Joseph Clément, commis en 1989 dans le Vaucluse."
+  },
+  {
+    "article_id": "A1505",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Ce que l'on sait de la mort de Morgane, 28 ans, victime d'une embolie pulmonaire après un appel au Samu de l'Isère",
+    "lien": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-morgane-28-ans-victime-d-une-embolie-pulmonaire-apres-un-appel-au-samu-de-l-isere_8318460.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T17:54:29+01:00",
+    "resume": "Les parents d'une étudiante grenobloise ont déposé plainte contre X pour homicide involontaire pour comprendre pourquoi son appel de détresse aux urgences n'a pas donné lieu à une intervention plus rapide."
+  },
+  {
+    "article_id": "A1506",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Le prix Clémentine Vergnaud 2026 décerné au podcast \"Là où les croix tombent\"",
+    "lien": "https://www.franceinfo.fr/economie/medias/le-prix-clementine-vergnaud-2026-decerne-au-podcast-la-ou-les-croix-tombent_8318796.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T19:21:17+01:00",
+    "resume": "Ce concours de podcasts est dédié aux étudiants en école de journalisme reconnue. Il met à l'honneur le reportage et le témoignage, deux marqueurs forts du travail de Clémentine Vergnaud, journaliste de franceinfo disparue le 23 décembre 2023."
+  },
+  {
+    "article_id": "A1507",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Après la mort d'un homme tué par une flèche, un suspect placé en détention provisoire",
+    "lien": "https://france3-regions.franceinfo.fr/bretagne/finistere/brest/apres-la-mort-d-un-homme-tue-par-une-fleche-un-suspect-place-en-detention-provisoire-3462464.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T18:59:48+01:00",
+    "resume": "Un homme de 38 ans a été retrouvé mort, vendredi 4 décembre, au Relecq-Kerhuon, près de Brest (Finistère), avec une flèche plantée dans le thorax. Une connaissance de la victime, âgée de 48 ans, a été mise en examen pour assassinat et placée en détention provisoire ce lundi 7 décembre."
+  },
+  {
+    "article_id": "A1508",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Quels partis soutiennent Gadi Eisenkot pour succéder au Premier ministre israélien, Benyamin Nétanyahou ?",
+    "lien": "https://www.franceinfo.fr/monde/israel/quels-partis-soutiennent-gadi-eisenkot-pour-succeder-au-premier-ministre-israelien-benyamin-netanyahou_8317890.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T16:34:46+01:00",
+    "resume": "En dépit de l'absence de majorité après les dernières législatives, l'ancien chef d'état-major de 66 ans est parvenu à former une coalition hétéroclite et à s'assurer le soutien sans participation d'un parti arabe."
+  },
+  {
+    "article_id": "A1509",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Beaucoup de choses vont encore se passer\" : face à Jean-Luc Mélenchon, Raphaël Glucksmann peut-il encore inverser la tendance ?",
+    "lien": "https://www.franceinfo.fr/elections/interview-beaucoup-de-choses-vont-encore-se-passer-face-a-jean-luc-melenchon-raphael-glucksmann-peut-il-encore-inverser-la-tendance_8318070.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T14:14:02+01:00",
+    "resume": "Lundi, Ipsos a publié une deuxième enquête sur la campagne présidentielle dans \"Le Monde\". Pour franceinfo, Stéphane Zumsteeg, directeur du département politique et opinions, est revenu sur les défis de la gauche pour ce début de campagne."
+  },
+  {
+    "article_id": "A1510",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Interrogé sur un possible recours au 49.3 sur le budget 2027, Sébastien Lecornu affirme qu'il \"prendra\" sa responsabilité \"si personne au Parlement\" ne le fait",
+    "lien": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-si-personne-au-parlement-ne-veut-prendre-sa-responsabilite-s-il-faut-que-je-la-prenne-je-la-prendrai-avertit-sebastien-lecornu_8318526.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T17:08:14+01:00",
+    "resume": "Des sources concordantes affirment à franceinfo que le Premier ministre envisage d'engager la responsabilité du gouvernement via le 49.3 dès mardi, pour faire adopter le projet de loi de financement de la Sécurité sociale."
+  },
+  {
+    "article_id": "A1511",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Accusé de viols lors de prétendus \"jeu du goût\", l'ex-instituteur bordelais nie lors de son interrogatoire au sixième jours de son procès",
+    "lien": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/j-ai-eu-le-sexe-de-m-delignac-dans-ma-bouche-et-mes-camarades-aussi-recit-du-6e-jour-du-proces-de-l-instituteur-accuse-de-viols-sur-ses-eleves-3462185.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T19:03:15+01:00",
+    "resume": "Au sixième jour du procès de Gilles Delignac devant la cour criminelle de la Gironde, plusieurs anciennes élèves ont livré des témoignages bouleversants sur les viols subis lors du prétendu \"jeu du goût\". Décrit comme un prédateur méthodique par des experts, l’ancien professeur des écoles de Bordeaux a pourtant continué de contester fermement les faits de viols à la barre, ce lundi 7 décembre 2026."
+  },
+  {
+    "article_id": "A1512",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Vous avez volé Michel Rocard\" : le milliardaire Vincent Bolloré giflé à son arrivée au tribunal de Paris pour son procès pour corruption au Togo, une enquête ouverte",
+    "lien": "https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T15:18:20+01:00",
+    "resume": "L'homme a été immédiatement interpellé par deux policiers. Son geste a été condamné par le garde des Sceaux."
+  },
+  {
+    "article_id": "A1513",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Disparition du vol MH370 : pourquoi les recherches reprennent pour retrouver l'avion disparu il y a 12 ans",
+    "lien": "https://www.franceinfo.fr/monde/asie/boeing-disparu/disparition-du-vol-mh370-pourquoi-les-recherches-reprennent-pour-retrouver-l-avion-disparu-il-y-a-12-ans_8318325.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T14:55:31+01:00",
+    "resume": "L’État malaisien promet 70 millions de dollars à l'entreprise chargée des recherches si elle retrouve l’épave du vol MH370. Volatilisée en 2014 avec 239 personnes à son bord, la disparition de l'appareil alimente les théories du complot."
+  },
+  {
+    "article_id": "A1514",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Everybody Digs Bill Evans\", un biopic intimiste et bouleversant sur le légendaire pianiste de jazz",
+    "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/everybody-digs-bill-evans-un-biopic-intimiste-et-bouleversant-sur-le-legendaire-pianiste-de-jazz_8314227.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T18:17:42+01:00",
+    "resume": "Le film de Grant Gee, en salle mercredi, aborde une période douloureuse de la vie du musicien profondément ébranlé par la mort du contrebassiste Scott LaFaro, son partenaire en trio, en 1961."
+  },
+  {
+    "article_id": "A1515",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Angoulême bande dessinée : 44 titres en lice pour les Phoenix du nouveau festival 2027",
+    "lien": "https://www.franceinfo.fr/culture/bd/festival-de-bd-d-angouleme/angouleme-bande-dessinee-44-titres-en-lice-pour-les-phoenix-du-nouveau-festival-2027_8318577.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T17:39:54+01:00",
+    "resume": "Ce nouveau rendez-vous succède au Festival international de la bande dessinée d'Angoulême qui n'a pas survécu à sa 52e édition."
+  },
+  {
+    "article_id": "A1516",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Analyse de la vidéosurveillance, auditions de témoins… Où en est l'enquête sur l'explosion mortelle lors d'un feu dans le quartier de la Plaine, à Marseille ?",
+    "lien": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/analyse-de-la-videosurveillance-auditions-de-temoins-ou-en-est-l-enquete-sur-l-explosion-mortelle-lors-d-un-feu-dans-le-quartier-de-la-plaine-3462095.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T15:20:14+01:00",
+    "resume": "Après l'explosion au milieu d'un \"feu de joie\" place Jean Jaurès dans la soirée du vendredi 4 décembre, faisant un mort et quatre blessés à Marseille, les enquêteurs tentent d'éclaircir les circonstances du drame. Sur place, les hommages se multiplient."
+  },
+  {
+    "article_id": "A1517",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Le ministre de la Santé du Nigeria déclare le pays \"exempt\" du virus Ebola, après 42 jours sans nouveau cas recensé",
+    "lien": "https://www.franceinfo.fr/sante/maladie/ebola/le-ministre-de-la-sante-du-nigeria-declare-le-pays-exempt-du-virus-ebola_8318370.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T17:10:14+01:00",
+    "resume": "Après un premier signalement en octobre, lié à l'épidémie qui fait rage en République démocratique du Congo, le Nigeria n'a plus recensé aucun cas."
+  },
+  {
+    "article_id": "A1518",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Emmanuel Macron inaugure les nouveaux vitraux de Notre-Dame de Paris",
+    "lien": "https://www.franceinfo.fr/culture/patrimoine/emmanuel-macron-inaugure-les-nouveaux-vitraux-de-notre-dame-de-paris_8318517.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T16:11:38+01:00",
+    "resume": "Le président de la République s’est rendu lundi 7 décembre à la cathédrale Notre-Dame de Paris pour le dévoilement de six vitraux contemporains censés incarner la “renaissance” de cet édifice."
+  },
+  {
+    "article_id": "A1519",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"La dernière fois que je l'ai vue, c'était en décembre 2021\" : Diana Fomenko veut être \"la voix\" de sa sœur, détenue en secret en Russie",
+    "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/temoignage-la-derniere-fois-que-je-l-ai-vue-c-etait-en-decembre-2021-diana-fomenko-veut-etre-la-voix-de-sa-s-ur-detenue-en-secret-en-russie_8318388.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T18:01:07+01:00",
+    "resume": "Cette professeure d'histoire de l'art à Kiev n'a plus de nouvelles de sa sœur Anastasia, depuis un coup de filet du FSB à Melitopol, ville du sud-est de l'Ukraine que la Russie occupe depuis 2022."
+  },
+  {
+    "article_id": "A1520",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Pose de volets, travaux dans les établissements scolaires… Ce qu'il faut retenir du plan à 50 milliards du gouvernement pour accélérer l'adaptation de la France à un climat à +4°C",
+    "lien": "https://www.franceinfo.fr/environnement/crise-climatique/pose-de-volets-travaux-dans-les-etablissements-scolaires-financement-ce-qu-il-faut-retenir-du-plan-du-gouvernement-pour-accelerer-l-adaptation-de-la-france-un-climat-a-4-c_8318109.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T13:59:12+01:00",
+    "resume": "La ministre de la Transition écologique veut \"mieux protéger les Français dès l'été prochain\"."
+  },
+  {
+    "article_id": "A1521",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Golden Globes 2027 : \"L'Odyssée\" en tête des nominations, suivi de près par \"La Bola Negra\" et \"L'Invitation\"",
+    "lien": "https://www.franceinfo.fr/culture/cinema/golden-globes-2027-l-odyssee-en-tete-des-nominations_8318403.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T14:59:10+01:00",
+    "resume": "Une sélection marquée par la consécration des grandes productions américaines, la place accordée aux productions étrangères et quelques surprises dans les catégories télévisées."
+  },
+  {
+    "article_id": "A1522",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Deux suspects présentés à la justice après une rixe mortelle à Nîmes, une minute de silence prévue mardi",
+    "lien": "https://www.franceinfo.fr/faits-divers/deux-suspects-presentes-a-la-justice-apres-une-rixe-mortelle-a-nimes-une-minute-de-silence-prevue-mardi_8318676.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T18:14:34+01:00",
+    "resume": "Valentin, 22 ans, était employé municipal à l'hôtel de ville. Il a été tué d'un coup de couteau dans la nuit de samedi à dimanche."
+  },
+  {
+    "article_id": "A1523",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"J'ai besoin de temps pour prendre une décision\", affirme Paul Seixas, en contact avec plusieurs équipes",
+    "lien": "https://www.franceinfo.fr/sports/cyclisme/paul-seixas/j-ai-besoin-de-temps-pour-prendre-une-decision-affirme-paul-seixas-en-contact-avec-plusieurs-equipes_8318400.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T14:27:08+01:00",
+    "resume": "Courtisé par de nombreuses formations après une année 2026 au cours de laquelle il a fini 4e de son premier Tour de France et remporté son premier Monument, Paul Seixas réfléchit à son avenir. Le coureur français de la formation Decathlon-CMA CGM a confirmé qu'il avait plusieurs propositions intéressantes. Il sera en fin de contrat avec l'équipe française à l'issue de la saison 2027."
+  },
+  {
+    "article_id": "A1524",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Les drama queens, c'est bon quoi !\" : Marine Le Pen qualifie de \"grotesque\" la polémique qui a suivi ses propos visant Mediapart",
+    "lien": "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T15:25:14+01:00",
+    "resume": "La candidate du Rassemblement national à la présidentielle est revenue sur ses déclarations ciblant le média d'investigation dans la foulée des révélations sur Jordan Bardella. Elle avait suggéré aux journalistes de Mediapart de porter un \"costard en Kevlar\"."
+  },
+  {
+    "article_id": "A1525",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "La redistribution a évité à 4 millions de personnes de vivre dans la pauvreté, en 2024, en France hexagonale",
+    "lien": "https://www.franceinfo.fr/economie/la-redistribution-a-evite-a-4-millions-de-personnes-de-vivre-dans-la-pauvrete-en-2024-en-france-hexagonale_8318736.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T19:16:02+01:00",
+    "resume": "Selon une étude de la Direction de la recherche, des études, de l'évaluation et des statistiques (Drees) à paraître mardi, le taux de pauvreté en France hexagonale s'est élevé à 15,4% de la population, en 2024."
+  },
+  {
+    "article_id": "A1526",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Des annonces encourageantes\" mais \"insuffisantes\", juge l'Union étudiante après la conférence de presse de Sébastien Lecornu",
+    "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-annonces-encourageantes-mais-insuffisantes-juge-l-union-etudiante-apres-la-conference-de-presse-de-sebastien-lecornu_8318550.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T16:52:03+01:00",
+    "resume": "\"La mobilisation doit continuer à exister\", défend Sabrine Kharbach, porte-parole de l'Union étudiante, lundi sur franceinfo, alors que le syndicat étudiant la Fage appelle de son côté à mettre fin à la mobilisation."
+  },
+  {
+    "article_id": "A1527",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "La Peep, association de parents d'élèves, estime que les annonces du gouvernement vont \"dans le bon sens\"",
+    "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-peep-association-de-parents-d-eleves-estime-que-les-annonces-du-gouvernement-vont-dans-le-bon-sens_8318574.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T17:07:14+01:00",
+    "resume": "\"Les promesses qui sont faites sont des promesses qui excèdent de beaucoup l'espérance de vie du gouvernement\", nuance Emmanuel Garot, président de la fédération des parents d'élèves de l'enseignement public, lundi sur franceinfo. Le Premier ministre a fait des annonces un peu plus tôt sur les lycéens et les étudiants."
+  },
+  {
+    "article_id": "A1528",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Le regard glaçant, fixe, vide\" : un photographe raconte sa rencontre avec Francis Heaulme",
+    "lien": "https://www.franceinfo.fr/faits-divers/le-regard-glacant-fixe-vide-un-photographe-raconte-sa-rencontre-avec-francis-heaulme_8318394.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T18:01:40+01:00",
+    "resume": "Alexandre Marchi est le seul à avoir pu photographier en studio le tueur en série Francis Heaulme avant un procès à Nancy. Après la mort du criminel, il se remémore cette rencontre inoubliable."
+  },
+  {
+    "article_id": "A1529",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "BFMTV n'invitera plus LFI sur ses plateaux \"jusqu'à nouvel ordre\" après des critiques de Jean-Luc Mélenchon contre la chaîne",
+    "lien": "https://www.franceinfo.fr/politique/melenchon/bfmtv-n-invitera-plus-lfi-sur-ses-plateaux-jusqu-a-nouvel-ordre-apres-des-critiques-de-jean-luc-melenchon-contre-la-chaine_8318832.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T19:37:27+01:00",
+    "resume": "Le directeur général de BFMTV a indiqué que les membres de LFI ne seraient plus invités sur la chaîne \"le temps de digérer\" des attaques formulées par le candidat de La France insoumise, lors de son meeting samedi au Havre."
+  },
+  {
+    "article_id": "A1530",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Présidentielle 2027 : posez vos questions à David Lisnard, invité de \"L'Heure de vérité\"",
+    "lien": "https://www.franceinfo.fr/politique/david-lisnard/appel-a-temoignages-presidentielle-2027-posez-vos-questions-a-david-lisnard-invite-de-l-heure-de-verite_8318241.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-07T15:29:35+01:00",
+    "resume": "Le maire de Cannes, candidat du parti Nouvelle Energie à l'élection présidentielle, est l'invité de Caroline Roux jeudi soir sur France 2."
+  },
+  {
+    "article_id": "A1531",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Budget : le gouvernement aurait tranché en faveur d’une réindexation totale des pensions de retraite",
+    "lien": "https://www.lefigaro.fr/conjoncture/budget-le-gouvernement-aurait-tranche-en-faveur-d-une-reindexation-totale-des-pensions-de-retraite-20261207",
+    "date_locale": "2026-12-07T19:53:28+01:00",
+    "resume": "Sébastien Lecornu devrait déclencher, mardi, l’article 49.3 pour faire adopter son budget de la Sécurité sociale. Selon Le Parisien-Aujourd’hui en France, le gouvernement prévoit par ailleurs de limiter l’abattement fiscal dont bénéficient les retraités."
+  },
+  {
+    "article_id": "A1532",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Le comité d’éthique entrouvre la porte à une GPA «altruiste»",
+    "lien": "https://www.lefigaro.fr/actualite-france/le-comite-d-ethique-entrouvre-la-porte-a-une-gpa-altruiste-20261207",
+    "date_locale": "2026-12-07T19:45:45+01:00",
+    "resume": "INFO LE FIGARO - Dans son nouvel avis sur la bioéthique, l’instance ne rejette plus en bloc la pratique de recours aux mères porteuses. Bien qu’opposée à une GPA dite «commerciale», elle l’envisage dans un cadre intrafamilial pour les femmes privées d’utérus."
+  },
+  {
+    "article_id": "A1533",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Feux de joie, dégradations… À Marseille, la mort d’un étudiant ravive les critiques sur la Plaine, bastion de l’ultragauche",
+    "lien": "https://www.lefigaro.fr/marseille/feux-de-joie-degradations-a-marseille-la-mort-d-un-etudiant-ravive-les-critiques-sur-la-plaine-bastion-de-l-ultragauche-20261207",
+    "date_locale": "2026-12-07T17:20:22+01:00",
+    "resume": "RÉCIT - Cette place populaire est devenue au fil des ans l’épicentre des contestations sociales, de quoi rendre le quotidien des riverains invivable. Un étudiant britannique a perdu la vie vendredi dans une explosion provoquée par l’alimentation d’un feu de joie."
+  },
+  {
+    "article_id": "A1534",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Présidentielle 2027 : Volodymyr Zelensky «inquiet» d’une possible victoire de Marine Le Pen",
+    "lien": "https://www.lefigaro.fr/international/presidentielle-2027-volodymyr-zelensky-inquiet-d-une-possible-victoire-de-marine-le-pen-20261207",
+    "date_locale": "2026-12-07T18:30:45+01:00",
+    "resume": "La chef de file du Rassemblement national s’était dite prête le vendredi 13 novembre à une rencontre avec le président ukrainien et a proposé qu’elle ait lieu à Bruxelles, pour parler notamment du «financement» de l’Ukraine."
+  },
+  {
+    "article_id": "A1535",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Guerre en Ukraine : la position de la Russie «n'a jamais été aussi faible depuis des années», estime Volodymyr Zelensky",
+    "lien": "https://www.lefigaro.fr/international/guerre-en-ukraine-la-position-de-la-russie-n-a-jamais-ete-aussi-faible-depuis-des-annees-estime-volodymyr-zelensky-20261207",
+    "date_locale": "2026-12-07T17:39:15+01:00",
+    "resume": "En visite à Londres, le président ukrainien a indiqué lundi que la position militaire de la Russie sur le front n’avait «jamais été aussi faible depuis des années». Il appelle Washington à accentuer la pression sur Moscou."
+  },
+  {
+    "article_id": "A1536",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Présidentielle 2027 : ce flou juridique qui plane sur l’éligibilité de Marine Le Pen",
+    "lien": "https://www.lefigaro.fr/actualite-france/presidentielle-2027-ce-flou-juridique-qui-plane-sur-l-eligibilite-de-marine-le-pen-20261207",
+    "date_locale": "2026-12-07T19:30:00+01:00",
+    "resume": "DÉCRYPTAGE - Pour la première fois, la candidate à la présidentielle a évoqué la possibilité de retirer son pourvoi en Cassation dans l’affaire des collaborateurs parlementaires, de peur que celui-ci ne finisse par lui faire barrage à l’Élysée."
+  },
+  {
+    "article_id": "A1537",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "« Il n’y a pas de totem d’immunité » : le grand oral des candidats à la présidentielle sur leurs rapports aux médias",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/il-n-y-a-pas-de-totem-d-immunite-le-grand-oral-des-candidats-a-la-presidentielle-sur-leurs-rapports-aux-medias-20261207",
+    "date_locale": "2026-12-07T19:00:00+01:00",
+    "resume": "RÉCIT - De Marine Le Pen à Jean-Luc Mélenchon, la plupart des prétendants à l’Élysée ont répondu ce lundi à l’invitation de l’Association de la presse présidentielle. Après dix ans de relations tendues avec Emmanuel Macron, ils ont promis plus de transparence."
+  },
+  {
+    "article_id": "A1538",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Audiovisuel public, IA, liberté d’informer… Ce qu’il faut retenir du grand oral de huit candidats à la présidentielle sur leur rapport à la presse",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/audiovisuel-public-ia-liberte-d-informer-ce-qu-il-faut-retenir-du-grand-oral-de-huit-candidats-a-la-presidentielle-sur-leur-rapport-a-la-presse-20261207",
+    "date_locale": "2026-12-07T14:35:54+01:00",
+    "resume": "Ce lundi, huit candidats étaient interrogés par l’Association de la presse présidentielle, lors d’un grand oral qui «s’inscrit dans une réflexion plus large à l’heure où les responsables politiques sont tentés de contourner les journalistes, voire de les chasser des lieux de pouvoir»."
+  },
+  {
+    "article_id": "A1539",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "En Israël, Gadi Eisenkot accouche d’une coalition au forceps",
+    "lien": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-accouche-d-une-coalition-au-forceps-20261207",
+    "date_locale": "2026-12-07T18:15:59+01:00",
+    "resume": "DÉCRYPTAGE - L’ancien chef d’état-major est prêt à renoncer à certains de ses principaux engagements pour susciter les ralliements autour de sa candidature au poste de premier ministre."
+  },
+  {
+    "article_id": "A1540",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "L’éditorial de Patrick Saint-Paul : «En Israël, le pari de la normalité du futur premier ministre»",
+    "lien": "https://www.lefigaro.fr/vox/monde/l-editorial-de-patrick-saint-paul-en-israel-le-pari-de-la-normalite-du-futur-premier-ministre-20261207",
+    "date_locale": "2026-12-07T19:42:04+01:00",
+    "resume": "Après la tempête Netanyahou, Gadi Eisenkot s’est engagé à normaliser Israël sur le plan extérieur et intérieur. Mais il n’a pas l’intention de faire la paix avec les Palestiniens."
+  },
+  {
+    "article_id": "A1541",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Turquie : au moins 14 blessés après une explosion dans une mine de charbon",
+    "lien": "https://www.lefigaro.fr/flash-actu/turquie-au-moins-14-blesses-apres-une-explosion-dans-une-mine-de-charbon-20261207",
+    "date_locale": "2026-12-07T19:48:36+01:00",
+    "resume": "Le gouverneur de Bartin, Ali Calgan, a précisé que sur les 620 employés de la mine, 60 «se trouvaient au fond» au moment de l’explosion."
+  },
+  {
+    "article_id": "A1542",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Ligue 1 de football : aucune décision sur l’attribution des droits TV ce lundi soir",
+    "lien": "https://www.lefigaro.fr/medias/ligue-1-de-football-aucune-decision-sur-l-attribution-des-droits-tv-ce-lundi-soir-20261207",
+    "date_locale": "2026-12-07T19:41:15+01:00",
+    "resume": "Les négociations se poursuivant entre la Ligue de football professionnel (LFP) et les deux candidats en lice, la plateforme américaine Disney+ et la chaîne qatarie beIN Sports."
+  },
+  {
+    "article_id": "A1543",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Contrôle continu au lycée, 60 000 places en plus à l’université… Ce qu’il faut retenir des annonces du gouvernement pour les lycéens et étudiants",
+    "lien": "https://www.lefigaro.fr/actualite-france/enseignement-superieur-le-gouvernement-va-creer-60-000-places-supplementaires-pour-les-etudiants-annonce-sebastien-lecornu-20261207",
+    "date_locale": "2026-12-07T16:58:29+01:00",
+    "resume": "Face aux blocages de lycées et d’universités, le premier ministre et les ministres de l’Éducation et de l’Enseignement supérieur ont dévoilé ce lundi une série de mesures destinées à répondre aux attentes des jeunes."
+  },
+  {
+    "article_id": "A1544",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Mort de Francis Heaulme : le « routard du crime » emporte ses macabres secrets dans la tombe",
+    "lien": "https://www.lefigaro.fr/actualite-france/mort-de-francis-heaulme-le-routard-du-crime-emporte-ses-macabres-secrets-dans-la-tombe-20261207",
+    "date_locale": "2026-12-07T15:55:36+01:00",
+    "resume": "RÉCIT - Condamné plusieurs fois à perpétuité, il n’avait jamais voulu reconnaître sa culpabilité dans le double meurtre de Montigny-lès-Metz, en 1986. Il est mort ce lundi en prison à l’âge de 67 ans."
+  },
+  {
+    "article_id": "A1545",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Refus de mariage à Béziers : le ressortissant algérien porte plainte contre Gérald Darmanin et Hugues Moutouh",
+    "lien": "https://www.lefigaro.fr/flash-actu/refus-de-mariage-a-beziers-le-ressortissant-algerien-porte-plainte-contre-gerald-darmanin-et-hugues-moutouh-20261207",
+    "date_locale": "2026-12-07T19:20:57+01:00",
+    "resume": "Mustapha B., ressortissant algérien que Robert Ménard, le maire de Béziers, avait refusé de marier à une Française le 7 juillet 2023 car il était sous OQTF, avait été placé en centre de rétention dix jours plus tard."
+  },
+  {
+    "article_id": "A1546",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "\"Il y a des bébés ici\" : en Haïti, les inquiétudes d’un hôpital de Cité Soleil face à l’intervention salvadorienne",
+    "lien": "https://www.france24.com/fr/am%C3%A9riques/20261207-haiti-bebes-inquietudes-hopital-cite-soleil-fontaine-intervention-salvador",
+    "date_locale": "2026-12-07T19:13:27+01:00",
+    "resume": "Alors que les troupes salvadoriennes poursuivent leurs opérations en Haïti, le centre hospitalier de Fontaine, situé à Cité Soleil, au nord de Port-au-Prince, craint d’être touché par des frappes de façon accidentelle. Pour éviter un tel scénario, des croix blanches ont été peintes sur son toit et une vidéo adressée aux Salvadoriens a été publiée."
+  },
+  {
+    "article_id": "A1547",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Le pic d'El Niño est atteint: quelles conséquences pour le climat?",
+    "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261207-le-pic-d-el-ni%C3%B1o-est-atteint-quelles-cons%C3%A9quences-pour-le-climat",
+    "date_locale": "2026-12-07T18:47:53+01:00",
+    "resume": "Le pic du super El Niño est atteint. Il provoque une anomalie de +3,8°C dans le Pacifique. Il provoque des pluies diluviennes en Equateur, où il a fait 45 morts en 3 mois. Il est aussi à l'origine des records de chaleur en Australie ou dans la région de Shanghai en Chine. Ce phénomène a des effets contraires selon les régions du globe. Sur sa force, un début d'explication: une étude scientifique parue le 1er décembre conclue à son renforcement par le réchauffement climatique."
+  },
+  {
+    "article_id": "A1548",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Face au Hezbollah, l’État va-t-il céder ?",
+    "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261207-face-au-hezbollah-l-%C3%A9tat-va-t-il-c%C3%A9der",
+    "date_locale": "2026-12-07T18:42:32+01:00",
+    "resume": "Au Liban, les partisans du Hezbollah poursuivent leur mobilisation contre le gouvernement depuis sept jours. À l’origine de cette crise : la décision des autorités de saisir la justice dans une affaire d’explosifs appartenant au mouvement. Le gouvernement peut-il tenir tête au Hezbollah et aller jusqu’à son désarmement ? Anthony Samrani, directeur de la rédaction de L’Orient-Le Jour, analyse les enjeux de ce bras de fer."
+  },
+  {
+    "article_id": "A1549",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Afrique : Vincent Bolloré devant la justice pour l’affaire dite des « ports africains »",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-afrique-vincent-bollor%C3%A9-devant-la-justice-pour-l-affaire-dite-des-ports-africains",
+    "date_locale": "2026-12-07T18:31:14+01:00",
+    "resume": "L’homme d'affaires français, Vincent Bolloré, comparait devant le tribunal judiciaire de Paris pour ses activités en Afrique. Il est accusé de corruption et complicité d'abus de confiance au Togo et en Guinée. Le milliardaire aurait financé les campagnes de Faure Gnassingbé et d'Alpha Condé et bénéficié en échange, de la gestion des principaux ports de ces pays."
+  },
+  {
+    "article_id": "A1550",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Liban : des partisans du Hezbollah bloquent la route de l’aéroport de Beyrouth",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-liban-des-partisans-du-hezbollah-bloquent-la-route-de-l-a%C3%A9roport-de-beyrouth",
+    "date_locale": "2026-12-07T18:11:19+01:00",
+    "resume": "Des partisans du Hezbollah ont bloqué dimanche soir la route de l'aéroport international de Beyrouth, protestant, pour la sixième journée consécutive, contre un durcissement gouvernemental envers leur mouvement, malgré un appel du président à ne pas aggraver les tensions dans le pays."
+  },
+  {
+    "article_id": "A1551",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Affaire Nvidia : Alice Huang au pays des disparus",
+    "lien": "https://www.france24.com/fr/asie-pacifique/20261207-affaire-nvidia-alice-huang-disparition-chine-%C3%A9tats-unis-justice-espionnage",
+    "date_locale": "2026-12-07T18:06:44+01:00",
+    "resume": "Alice Huang, l’ex-maîtresse chinoise du PDG de Nvidia Jensen Huang, a disparu depuis plus de dix mois. Les États-Unis voudraient s'entretenir avec celle qui est accusée d'espionnage dans le cadre d'une enquête qui vient d'être ouverte, d'après les médias américains. Une perspective que la Chine semble décidée à éviter."
+  },
+  {
+    "article_id": "A1552",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Manifestations du Hezbollah : \"La population libanaise ne sortira pas gagnante de ce bras de fer\"",
+    "lien": "https://www.france24.com/fr/moyen-orient/20261207-liban-manifestations-du-hezbollah-la-population-libanaise-ne-sortira-pas-gagnante-de-ce-bras-de-fer",
+    "date_locale": "2026-12-07T17:54:22+01:00",
+    "resume": "Opposé à son désarmement, le Hezbollah s'est lancé depuis une semaine dans une confrontation avec les autorités libanaises, protestant contre l'interdiction de ses activités militaires et le renvoi devant la plus haute juridiction du pays d'une affaire de trafic d’explosifs. Karim El Mufti, chargé d'enseignement à Sciences Po Paris et à l'Université Saint-Joseph de Beyrouth, revient sur les enjeux de ce bras de fer."
+  },
+  {
+    "article_id": "A1553",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Le meurtre d’un chef chinois à New York ravive les inquiétudes sur les violences anti-asiatiques",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-le-meurtre-d-un-chef-chinois-%C3%A0-new-york-ravive-les-inqui%C3%A9tudes-sur-les-violences-anti-asiatiques",
+    "date_locale": "2026-12-07T17:49:30+01:00",
+    "resume": "Agressé par des adolescents dans le métro de New York, un chef cuisinier chinois a succombé à ses blessures vendredi. Sa mort a provoqué une vive émotion au sein de la communauté américano-asiatique, avec des rassemblements à Brooklyn et San Francisco. Pékin a appelé Washington à agir contre ce qu’il qualifie de violences \"discriminatoires\". Les précisions de Lou Kisiela."
+  },
+  {
+    "article_id": "A1554",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Sébastien Lecornu annonce 60 000 places supplémentaires dans le supérieur",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-s%C3%A9bastien-lecornu-annonce-60-000-places-suppl%C3%A9mentaires-dans-le-sup%C3%A9rieur",
+    "date_locale": "2026-12-07T17:46:49+01:00",
+    "resume": "Face à la mobilisation lycéenne et étudiante, Sébastien Lecornu a annoncé la création de 60 000 places supplémentaires dans l'enseignement supérieur, dont 30 000 dès l'année prochaine. Le Premier ministre prévoit également un dispositif pour soutenir 100 000 étudiants boursiers supplémentaires, en réponse aux revendications exprimées ces dernières semaines."
+  },
+  {
+    "article_id": "A1555",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Enquête sur la \"Dame de Sotchi\"",
+    "lien": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261207-enqu%C3%AAte-sur-la-dame-de-sotchi",
+    "date_locale": "2026-12-07T17:29:29+01:00",
+    "resume": "Star sur internet, Nathalie Yamb a trouvé un filon : le panafricanisme militant. Une souveraineté... sous le joug des Russes. Nathalie Yamb s’est elle même surnommée la \"Dame de Sotchi\". Des positions pro-russes qui lui valent des sanctions européennes. Jeune Afrique a enquêté."
+  },
+  {
+    "article_id": "A1556",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "La Chine mise sur 100 000 robots humanoïdes pour transformer le quotidien",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-la-chine-mise-sur-100-000-robots-humano%C3%AFdes-pour-transformer-le-quotidien",
+    "date_locale": "2026-12-07T17:27:12+01:00",
+    "resume": "La Chine prévoit de fabriquer jusqu'à 100 000 robots humanoïdes en 2026. Pour Pékin, leur développement est devenu une priorité nationale, avec l'objectif de les faire travailler dans l'industrie mais aussi d'en faire, à terme, des assistants du quotidien. Une ambition qui illustre l'accélération spectaculaire du secteur robotique chinois, expliquée par notre correspondant Baptiste Fallevoz."
+  },
+  {
+    "article_id": "A1557",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Le chef de la CIA contredit Trump sur la situation militaire en Ukraine",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-le-chef-de-la-cia-contredit-trump-sur-la-situation-militaire-en-ukraine",
+    "date_locale": "2026-12-07T17:18:50+01:00",
+    "resume": "Selon le chef de la CIA, Vladimir Poutine aurait assuré que les Ukrainiens \"tomberaient cet hiver\", une analyse qui diverge de celle présentée par Donald Trump. Les explications de notre correspondant Matthieu Mabin depuis Washington."
+  },
+  {
+    "article_id": "A1558",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Notre-Dame : six vitraux controversés dévoilés en présence de Macron",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-notre-dame-six-vitraux-controvers%C3%A9s-d%C3%A9voil%C3%A9s-en-pr%C3%A9sence-de-macron",
+    "date_locale": "2026-12-07T17:16:19+01:00",
+    "resume": "Deux ans jour pour jour après la réouverture de Notre-Dame, Emmanuel Macron et l'archevêque de Paris ont dévoilé ce lundi six nouveaux vitraux contemporains. Leur installation continue toutefois de susciter la controverse : une pétition opposée au projet a recueilli environ 350 000 signatures et deux procédures judiciaires sont toujours en cours. Reportage France 2."
+  },
+  {
+    "article_id": "A1559",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Israël se rapproche d'un nouveau gouvernement avec Gadi Eisenkot",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-isra%C3%ABl-se-rapproche-d-un-nouveau-gouvernement-avec-gadi-eisenkot",
+    "date_locale": "2026-12-07T17:13:29+01:00",
+    "resume": "L'hypothèse d'un nouveau gouvernement se précise en Israël. Gadi Eisenkot affirme avoir réussi à réunir les soutiens nécessaires pour former une coalition et en a informé le président Isaac Herzog. Une première étape décisive avant le vote de la Knesset, qui pourrait faire de lui le quinzième Premier ministre du pays. Reportage France 2."
+  },
+  {
+    "article_id": "A1560",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Syrie : qui sont les responsables de l'incursion du 4 décembre au Golan?",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-syrie-six-morts-sur-le-plateau-du-golan-qui-est-%C3%A0-l-origine-de-l-attaque",
+    "date_locale": "2026-12-07T16:49:04+01:00",
+    "resume": "Au moins six personnes ont été tuées ce week-end sur le plateau du Golan syrien. Qui est à l'origine de ces frappes et que révèlent-elles des tensions persistantes dans la région ? À l'approche des deux ans du changement de pouvoir en Syrie, Wassim Nasr, spécialiste des mouvements jihadistes, revient sur la ligne suivie par les nouvelles autorités syriennes, qui disent vouloir éviter une escalade avec les pays voisins, notamment Israël."
+  },
+  {
+    "article_id": "A1561",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Places supplémentaires, boursiers : les annonces du gouvernement pour les lycéens et les étudiants",
+    "lien": "https://www.france24.com/fr/france/20261207-places-suppl%C3%A9mentaires-boursiers-les-annonces-de-lecornu-pour-les-lyc%C3%A9ens-et-%C3%A9tudiants",
+    "date_locale": "2026-12-07T16:41:28+01:00",
+    "resume": "Le Premier ministre Sébastien Lecornu a tenu, lundi, une conférence de presse à Matignon pour dévoiler \"des annonces importantes\" visant à répondre à la colère des lycéens et étudiants, mobilisés depuis fin septembre. Parmi les mesures annoncées : le Premier ministre a promis un plan visant à soutenir 100 000 boursiers supplémentaires dans l'enseignement supérieur et 60 000 places supplémentaires pour les étudiants dans les universités."
+  },
+  {
+    "article_id": "A1562",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Qui est Gadi Eisenkot, le général imperturbable prêt à détrôner Netanyahu ?",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-qui-est-gadi-eisenkot-le-g%C3%A9n%C3%A9ral-imperturbable-pr%C3%AAt-%C3%A0-d%C3%A9tr%C3%B4ner-netanyahu",
+    "date_locale": "2026-12-07T16:35:14+01:00",
+    "resume": "Il a su éviter les pièges tendus par le Premier ministre sortant Benjamin Netanyahu et maintenir la cohésion de son camp qui menaçait d'imploser : Gadi Eisenkot, un ancien général aux nerfs d'acier, se rapproche du pouvoir en Israël. À 66 ans, cet ex-chef d'état-major, qui dirige le parti centriste Yashar, a annoncé dimanche 6 décembre être en mesure de former le prochain gouvernement."
+  },
+  {
+    "article_id": "A1563",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Anaïs Rosso et Gally Garvey : chanter l'amour et les racines congolaises",
+    "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261207-ana%C3%AFs-rosso-et-gally-garvey-chanter-l-amour-et-les-racines-congolaises",
+    "date_locale": "2026-12-07T16:33:56+01:00",
+    "resume": "La musique congolaise est à l'honneur de cette nouvelle édition d'\"À l'Affiche, Planète afro\". Délia Coliné reçoit Anaïs Rosso, une autrice-compositrice et interprète d'origine congolaise qui mêle blues, pop et chanson française dans son premier EP \"Scandale au paradis\" ; et Gally Garvey, qui fait vibrer la rumba congolaise avec son nouvel album \"ADN\". Un projet avec de beaux invités comme JB Mpiana, Lokua Kanza et Reddy Amisi. Amour, héritage, identité, et transmission… ils se livrent sur leurs parcours et leurs inspirations."
+  },
+  {
+    "article_id": "A1564",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Bolloré giflé avant l'ouverture de son procès pour corruption en Afrique",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-bollor%C3%A9-gifl%C3%A9-avant-l-ouverture-de-son-proc%C3%A8s-pour-corruption-en-afrique",
+    "date_locale": "2026-12-07T16:23:24+01:00",
+    "resume": "Vincent Bolloré a été giflé lundi juste avant l'ouverture de son procès au tribunal de Paris. Le milliardaire français est soupçonné d'avoir corrompu le président du Togo Faure Gnassingbé en échange de contrats portuaires il y a 15 ans."
+  },
+  {
+    "article_id": "A1565",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Gambie, Adama Barrow réélu pour un troisième mandat",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-gambie-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat",
+    "date_locale": "2026-12-07T16:09:16+01:00",
+    "resume": "Le président gambien Adama Barrow a remporté un troisième mandat lors de l'élection présidentielle de samedi. Des milliers de partisans ont célébré sa victoire malgré les inquiétudes concernant le blocage des réformes démocratiques et les difficultés économiques."
+  },
+  {
+    "article_id": "A1566",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Madagascar : l'ex président Andry Rajoelina poursuivi dans l'affaire Mahan Air",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-madagascar-l-ex-pr%C3%A9sident-andry-rajoelina-poursuivi-dans-l-affaire-mahan-air",
+    "date_locale": "2026-12-07T16:00:42+01:00",
+    "resume": "🇲🇬 Un mandat d’arrêt international a été émis contre l’ancien président Andry Rajoelina pour financement du terrorisme et fourniture d’armes de guerre. Son ancien Premier ministre Christian Ntsay est également visé. Les deux hommes sont hors de Madagascar depuis plus d'un an."
+  },
+  {
+    "article_id": "A1567",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Sénégal : Une marche pour des \"visas justes\" organisée à Dakar",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-s%C3%A9n%C3%A9gal-une-marche-pour-des-visas-justes-organis%C3%A9e-%C3%A0-dakar",
+    "date_locale": "2026-12-07T16:00:36+01:00",
+    "resume": "Au Sénégal, plusieurs centaines de personnes se sont mobilisées pour réclamer des politiques de visas justes et équitables. La manifestation faisait suite au récent drame migratoire qui a fait plus de 200 morts. Les victimes étaient des migrants qui tentaient de rejoindre en pirogue les îles Canaries."
+  },
+  {
+    "article_id": "A1568",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Présidentielle 2027 : Mathieu Souquière veut \"casser la vague\" de l'extrême droite",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-pr%C3%A9sidentielle-2027-mathieu-souqui%C3%A8re-veut-casser-la-vague-de-l-extr%C3%AAme-droite",
+    "date_locale": "2026-12-07T15:57:17+01:00",
+    "resume": "Comment répondre à la progression de l'extrême droite en France ? Dans son livre \"Casser la vague : et si l'on s'y prenait autrement pour faire reculer l'extrême droite ?\", publié aux éditions de l'Aube, le politologue Mathieu Souquière plaide notamment pour recréer du lien social et interroge le rôle des médias dans la diffusion de certaines idées."
+  },
+  {
+    "article_id": "A1569",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Derrière l'image : les traces laissées par l'impact d'une sonde de la Nasa sur un astéroïde",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-derri%C3%A8re-l-image-les-traces-laiss%C3%A9es-par-l-impact-d-une-sonde-de-la-nasa-sur-un-ast%C3%A9ro%C3%AFde",
+    "date_locale": "2026-12-07T15:51:17+01:00",
+    "resume": "Quatre ans après qu'une sonde de la Nasa a percuté volontairement un astéroïde, de nouvelles images de l'Agence spatiale européenne permettent d'en observer les conséquences. Cette photographie révèle les dégâts provoqués par le choc et offre aux scientifiques de nouveaux éléments pour comprendre l'effet d'un tel impact sur un petit corps céleste. Explications de notre journaliste Sylvain Rousseau."
   }
 ]
