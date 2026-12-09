@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NewsApp</title>
+    <script src="js/features.js"></script>
+    <script src="js/translator.js"></script>
     <script src="js/Button.js"></script>
     <script src="js/Card.js"></script>
     <script src="js/jsonReader.js"></script>
@@ -13,6 +15,38 @@
 <body>
     <h1>Bienvenue sur les actualités</h1>
     <p>Dernière mise à jour : <span id="date"></span></p>
+
+    <div id="filters" class="filters">
+        <label class="filter-item">
+            <span>Recherche</span>
+            <input id="searchInput" type="search" placeholder="Titre, résumé, source..." />
+        </label>
+        <label class="filter-item">
+            <span>Trier par</span>
+            <select id="sortBy">
+                <option value="recent">Plus récent</option>
+                <option value="score">Score global</option>
+                <option value="impact">Impact actuel</option>
+                <option value="importance">Importance</option>
+                <option value="fiabilite">Fiabilité</option>
+                <option value="profondeur">Profondeur</option>
+            </select>
+        </label>
+        <label class="filter-check">
+            <input id="hideNoAnalysis" type="checkbox" />
+            <span>Masquer non analysés</span>
+        </label>
+        <label class="filter-check">
+            <input id="hideBioinfo" type="checkbox" checked />
+            <span>Masquer bio-informatique (bioRxiv)</span>
+        </label>
+        <label class="filter-check">
+            <input id="hideArxivUpdates" type="checkbox" checked />
+            <span>Masquer mises à jour arXiv (replace)</span>
+        </label>
+    </div>
+    <p id="resultsStatus" class="results-status"></p>
+
     <div id="categories" >   
 
     </div>

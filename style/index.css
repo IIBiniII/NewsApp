@@ -22,6 +22,52 @@ h1 {
     color: #e60000ff;
     text-decoration: underline;
 }
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    align-items: end;
+    justify-content: center;
+    margin: 10px auto 6px;
+    max-width: 1200px;
+}
+
+.filter-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    color: #444;
+}
+
+.filter-item input,
+.filter-item select {
+    border: 1px solid #d8b0b0;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: 14px;
+    min-width: 220px;
+    background: #fff;
+}
+
+.filter-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #444;
+    padding: 8px 4px;
+}
+
+.results-status {
+    text-align: center;
+    color: #555;
+    font-size: 13px;
+    margin: 4px 0 10px;
+    min-height: 1.2em;
+}
+
 .hide{
     display: none;
     visibility: hidden;

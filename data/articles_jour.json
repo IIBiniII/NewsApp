@@ -17368,5 +17368,410 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-le-personnel-diplomatique-taliban-bient%C3%B4t-%C3%A0-l-ambassade-afghane-%C3%A0-paris",
     "date_locale": "2026-12-09T15:16:27+01:00",
     "resume": "Le personnel diplomatique taliban va remplacer prochainement l'actuelle équipe de l'ambassade afghane à Paris en échange d'une facilitation du renvoi de ressortissants afghans de France vers l'Afghanistan. Si des diplomates talibans venaient à s'installer à Paris, ils auraient notamment accès aux archives consulaires."
+  },
+  {
+    "article_id": "A1931",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Claude peut modifier QuickBooks sous validation humaine",
+    "lien": "https://www.briefia.fr/article/claude-peut-modifier-quickbooks-sous-validation-humaine",
+    "date_locale": "2026-12-09T22:17:09+01:00",
+    "resume": "Claude peut intervenir dans QuickBooks après approbation de chaque modification. Intuit indique que plus de 85 000 entreprises ont utilisé l'intégration depuis le lancement de la bêta en octobre. QuickBooks Essentials, à 85 $/mois, ne propose pas de fichier de sauvegarde permettant un retour rapide après erreur."
+  },
+  {
+    "article_id": "A1932",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI déploie des suspensions de 24 heures dans ChatGPT",
+    "lien": "https://www.briefia.fr/article/openai-deploie-des-suspensions-de-24-heures-dans-chatgpt",
+    "date_locale": "2026-12-09T22:15:11+01:00",
+    "resume": "OpenAI introduit des avertissements, des fermetures de conversation et des suspensions de 24 heures face à certains usages préoccupants liés à la violence. Selon OpenAI, les comptes dotés des protections ont envoyé en moyenne 43 % de messages en moins signalant un risque potentiel pour autrui. Moonshot a participé aux tests, au choix des moments d'intervention et à la conception des messages adressés aux utilisateurs."
+  },
+  {
+    "article_id": "A1933",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "HP annonce ses PC pour l'IA, jusqu'à 192 Go de RAM",
+    "lien": "https://www.briefia.fr/article/hp-annonce-ses-pc-pour-l-ia-jusqu-a-192-go-de-ram",
+    "date_locale": "2026-12-09T22:13:07+01:00",
+    "resume": "HP a présenté à Amplify des matériels professionnels et des logiciels pour l'IA. Le ZBook Ultra G3a peut recevoir jusqu'à 192 Go de RAM. L'ElitePad G2i relance les tablettes professionnelles de HP au format 13 pouces."
+  },
+  {
+    "article_id": "A1934",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Google Home corrige ses caméras et prépare la mémoire de Gemini",
+    "lien": "https://www.briefia.fr/article/google-home-corrige-ses-cameras-et-prepare-la-memoire-de-gemini",
+    "date_locale": "2026-12-09T22:11:14+01:00",
+    "resume": "Google déploie des correctifs pour les caméras Nest Cam et Doorbell dans Google Home. La mémoire domestique de Gemini for Home est prévue pour les abonnés Google Home Premium aux États-Unis. Les recherches personnalisées dans les caméras nécessiteront Google Home Premium Advanced aux États-Unis."
+  },
+  {
+    "article_id": "A1935",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI ajoute des interventions de sécurité à ChatGPT",
+    "lien": "https://www.briefia.fr/article/openai-ajoute-des-interventions-de-securite-a-chatgpt",
+    "date_locale": "2026-12-09T22:08:50+01:00",
+    "resume": "OpenAI a annoncé mercredi des interventions supplémentaires dans ChatGPT. Le dispositif comprend des avertissements, l'arrêt de conversations et des restrictions d'accès aux comptes. Moonshot a mobilisé des cliniciens et des spécialistes des menaces et de la prévention des violences."
+  },
+  {
+    "article_id": "A1936",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "TextGrain : 47,26 % de détection après suppression de mots",
+    "lien": "https://www.briefia.fr/article/textgrain-47-26-de-detection-apres-suppression-de-mots",
+    "date_locale": "2026-12-09T22:06:54+01:00",
+    "resume": "TextGrain détecte environ 90 % des textes marqués de GPT-5.4 sans modification. Après suppression aléatoire de 20 % des mots, son taux de détection tombe à 47,26 %. OpenAI ne rend son marquage obligatoire que dans l’Union européenne."
+  },
+  {
+    "article_id": "A1937",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Meta étend Muse à Messenger et Facebook",
+    "lien": "https://www.briefia.fr/article/meta-etend-muse-a-messenger-et-facebook",
+    "date_locale": "2026-12-09T22:04:54+01:00",
+    "resume": "Meta rend Muse accessible dans Messenger et Facebook. Selon Meta, Sentinel doit valider les opérations de Muse sur le web. Une enquête britannique examine un éventuel blocage des agents concurrents dans WhatsApp."
+  },
+  {
+    "article_id": "A1938",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "IA : six responsables précisent quand reporter un déploiement",
+    "lien": "https://www.briefia.fr/article/ia-six-responsables-precisent-quand-reporter-un-deploiement",
+    "date_locale": "2026-12-09T21:55:09+01:00",
+    "resume": "Six responsables technologiques précisent leurs motifs de report malgré un pilote favorable. Selon Accenture, 64 % des responsables interrogés en novembre déclarent une extension des usages de l'IA dans leur organisation. Neeraj Kumar Singh Beshane rapporte que 93 des 148 brouillons audités avaient été relus par leur propre agent rédacteur."
+  },
+  {
+    "article_id": "A1939",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI et ses partenaires défendent le transfert du contexte IA",
+    "lien": "https://www.briefia.fr/article/openai-et-ses-partenaires-defendent-le-transfert-du-contexte-ia",
+    "date_locale": "2026-12-09T21:49:03+01:00",
+    "resume": "OpenAI, Microsoft, Nvidia et Notion soutiennent le transfert du contexte entre plateformes d'agents IA. Le groupe prévoit de s'appuyer sur Model Context Protocol, AGENTS.md et Agent Skills. Aucun calendrier ni ordre de priorité des contextes à transférer n'est annoncé."
+  },
+  {
+    "article_id": "A1940",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Claude lance Explore pour retrouver les Artifacts des collègues",
+    "lien": "https://www.briefia.fr/article/claude-lance-explore-pour-retrouver-les-artifacts-des-collegues",
+    "date_locale": "2026-12-09T21:44:59+01:00",
+    "resume": "Claude propose Explore pour retrouver les Artifacts créés dans une organisation. Explore reste désactivé par défaut sur Enterprise et indisponible pour les organisations conformes à HIPAA, selon Anthropic. La page publique distincte n'est accessible ni dans l'Union européenne ni au Royaume-Uni."
+  },
+  {
+    "article_id": "A1941",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Explore permet de découvrir des outils conçus avec Claude",
+    "lien": "https://www.briefia.fr/article/explore-permet-de-decouvrir-des-outils-concus-avec-claude",
+    "date_locale": "2026-12-09T21:41:16+01:00",
+    "resume": "Anthropic lance Explore pour découvrir et adapter des outils réalisés avec Claude. Les entreprises sous Team ou Enterprise disposent d'un espace dédié. La sélection publique est inaccessible dans l'Union européenne et au Royaume-Uni."
+  },
+  {
+    "article_id": "A1942",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Apple : demandes ouvertes pour l'accord à 250 millions de dollars",
+    "lien": "https://www.briefia.fr/article/apple-demandes-ouvertes-pour-l-accord-a-250-millions-de-dollars",
+    "date_locale": "2026-12-09T21:36:58+01:00",
+    "resume": "Les demandes sont ouvertes jusqu'au 21 décembre 2026 pour les acheteurs éligibles aux États-Unis. Les paiements attendus vont de 25 à 95 dollars par appareil concerné. L'échéance d'approbation finale a été avancée au 24 février 2027."
+  },
+  {
+    "article_id": "A1943",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Google déploie l'Agent Gemini et les Minis dans Workspace",
+    "lien": "https://www.briefia.fr/article/google-deploie-l-agent-gemini-et-les-minis-dans-workspace",
+    "date_locale": "2026-12-09T21:32:55+01:00",
+    "resume": "Google propose l'Agent Gemini et les Minis aux entreprises utilisant Workspace. Les Minis d'équipe disposent, selon Google, de leur propre compte et d'une adresse électronique dédiée. Le moteur de recherche et l'application Gemini sont visés par une future extension des fonctions agentiques."
+  },
+  {
+    "article_id": "A1944",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Piratage : Kimi K3.1 Pro rejoint Mythos 5, selon l’AISI",
+    "lien": "https://www.briefia.fr/article/piratage-kimi-k3-1-pro-rejoint-mythos-5-selon-l-aisi",
+    "date_locale": "2026-12-09T21:31:34+01:00",
+    "resume": "Selon l’AISI, Kimi K3.1 Pro atteint le niveau de Claude Mythos 5 dans des attaques simulées. Aucun des deux modèles n’a réussi l’environnement Zero Energy. Moonshot a publié les poids de Kimi deux semaines après son lancement."
+  },
+  {
+    "article_id": "A1945",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Après la révélation des propos antisémites de Jordan Bardella, le RN doute de sa défense : « S’il a tort, c’est très grave et il s’est suicidé »",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/09/apres-la-revelation-des-propos-antisemites-de-jordan-bardella-le-rn-doute-de-sa-defense-s-il-a-tort-c-est-tres-grave-et-il-s-est-suicide_6819844_823448.html",
+    "date_locale": "2026-12-09T21:29:23+01:00",
+    "resume": "Rares sont les élus d’extrême droite à défendre la thèse du complot portée par Jordan Bardella, dont le destin semble désormais à la merci de l’enquête judiciaire ouverte pour « faux ». Au sein de la communauté juive, les révélations de « Mediapart » et du « Monde » semblent porter un contrecoup à la normalisation du RN."
+  },
+  {
+    "article_id": "A1946",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Aux Etats-Unis, la Cour suprême se penche sur la légalité des expulsions de migrants vers des pays tiers",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-cour-supreme-se-penche-sur-la-legalite-des-expulsions-de-migrants-vers-des-pays-tiers_6819848_3210.html",
+    "date_locale": "2026-12-09T22:01:46+01:00",
+    "resume": "Sans rendre de décision sur le fond, la plus haute juridiction du pays a examiné le recours massif de l’administration Trump aux expulsions d’immigrés en situation irrégulière vers des pays avec lesquels ils n’ont aucun lien, souvent des Etats autoritaires où les droits humains sont bafoués."
+  },
+  {
+    "article_id": "A1947",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
+    "lien": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-visite-de-volodymyr-zelensky-a-paris-initialement-prevue-demain-est-reportee_6818765_3210.html",
+    "date_locale": "2026-12-09T20:17:05+01:00",
+    "resume": "Le président ukrainien était attendu jeudi à Paris pour des discussions sur le renforcement de la défense antiaérienne ukrainienne. La visite a été reportée « d’un commun accord », a annoncé mercredi soir l’Elysée."
+  },
+  {
+    "article_id": "A1948",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "« Il m’a ruiné et ma famille en a souffert pendant des années » : Michel Bosio revient sur les raisons qui l’ont poussé à gifler Vincent Bolloré",
+    "lien": "https://www.lemonde.fr/afrique/article/2026/12/09/il-m-a-ruine-et-ma-famille-en-a-souffert-pendant-des-annees-michel-bosio-revient-sur-les-raisons-qui-l-ont-pousse-a-gifler-vincent-bollore_6819852_3212.html",
+    "date_locale": "2026-12-09T23:05:44+01:00",
+    "resume": "Interrogé par « Le Monde », l’expert ferroviaire assure que la gifle envoyée au milliardaire breton, qui comparaît devant le tribunal de Paris pour corruption présumée dans l’obtention de concessions portuaires en Afrique, « n’était pas préméditée »."
+  },
+  {
+    "article_id": "A1949",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Aux Etats-Unis, le spectre d’une paralysie budgétaire avant Noël s’éloigne",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-le-spectre-d-une-paralysie-budgetaire-avant-noel-s-eloigne_6819849_3210.html",
+    "date_locale": "2026-12-09T22:09:52+01:00",
+    "resume": "Un texte qui prévoit une prolongation de l’actuel budget fédéral a été adopté à la Chambre des représentants. Les sénateurs travaillent à leur propre version. Pour éviter un shutdown, un budget doit être approuvé par les deux chambres avant samedi."
+  },
+  {
+    "article_id": "A1950",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Bien-être animal : la Commission européenne engage une interdiction historique des cages pour les volailles mais ne s’attaque pas aux densités des élevages",
+    "lien": "https://www.lemonde.fr/planete/article/2026/12/09/bien-etre-animal-la-commission-europeenne-engage-une-interdiction-historique-des-cages-pour-les-volailles-mais-ne-s-attaque-pas-aux-densites-des-elevages_6819850_3244.html",
+    "date_locale": "2026-12-09T22:30:08+01:00",
+    "resume": "Les associations de défense animale saluent une avancée majeure mais relèvent l’absence de mesures contre le recours aux poulets à croissance rapide."
+  },
+  {
+    "article_id": "A1951",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Les catastrophes naturelles n’ont jamais autant coûté à la France qu’en 2026",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/09/les-catastrophes-naturelles-n-ont-jamais-autant-coute-a-la-france-qu-en-2026_6819845_3234.html",
+    "date_locale": "2026-12-09T21:29:38+01:00",
+    "resume": "La détérioration des bâtiments, sous le coup de la sécheresse, représente une facture comprise entre 5,9 à 6,7 milliards d’euros. Le coût des inondations est quant à lui estimé à 1,3 milliard d’euros."
+  },
+  {
+    "article_id": "A1952",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Porté par un immense Florian Thauvin, le RC Lens signe contre Bodo/Glimt le plus large succès de son histoire en Ligue des champions",
+    "lien": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T23:23:11+01:00",
+    "resume": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0)."
+  },
+  {
+    "article_id": "A1953",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Des messages antisémites et complotistes repérés par Mediapart sur les comptes Facebook de Jean-Luc Mélenchon, LFI plaide des \"erreurs\" dans la modération",
+    "lien": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T22:52:38+01:00",
+    "resume": "Contacté par le média d'investigation, le parti explique que les membres chargés de la modération des contenus ont pu partager ces posts par erreur, \"en copiant le lien sans volonté de le partager\"."
+  },
+  {
+    "article_id": "A1954",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "La maire de Grenoble demande l'interdiction du banquet du Canon français prévu la veille du premier tour de l'élection présidentielle",
+    "lien": "https://www.franceinfo.fr/societe/le-canon-francais/la-maire-de-grenoble-demande-l-interdiction-du-banquet-du-canon-francais-prevu-la-veille-du-premier-tour-de-l-election-presidentielle_8322390.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T23:09:21+01:00",
+    "resume": "L'élue écrit à la préfecture pour \"envisager son interdiction au regard des risques qu'il est susceptible de faire peser sur les principes républicains, la tranquillité publique et le bon déroulement de la période électorale\"."
+  },
+  {
+    "article_id": "A1955",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Grossesse \"à haut risque\", suspect sous contrôle judiciaire, patrouilles de surveillance… Une semaine après l'agression de Julie Martinez à Clichy, où en est l'affaire ?",
+    "lien": "https://www.franceinfo.fr/faits-divers/grossesse-a-haut-risque-suspect-sous-controle-judiciaire-patrouilles-de-surveillance-une-semaine-apres-l-agression-de-julie-martinez-a-clichy-ou-en-est-l-affaire_8321643.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T22:22:12+01:00",
+    "resume": "Le ministre de l'Intérieur a dénoncé mardi \"une agression extrêmement violente\". Un rassemblement de soutien à la conseillère municipale des Hauts-de-Seine est organisé mercredi à Clichy-la-Garenne. Le suspect de l'agression de l'élue d'opposition socialiste sera jugé en mars 2027."
+  },
+  {
+    "article_id": "A1956",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Fusillade mortelle à Saint-Nazaire. Un jeune homme de 16 ans tué, un deuxième blessé dans le quartier de la Bouletterie",
+    "lien": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/saint-nazaire/fusillade-a-saint-nazaire-un-jeune-homme-de-16-ans-tue-un-deuxieme-blesse-dans-le-quartier-de-la-bouletterie-3463721.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T20:09:59+01:00",
+    "resume": "Drame dans le quartier de la Bouletterie à Saint-Nazaire ce mercredi 9 décembre. Un jeune homme de 16 ans a été tué par balles, un second a été blessé lors d'une fusillade qui a éclaté dans l'après-midi."
+  },
+  {
+    "article_id": "A1957",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"On a vraiment peur que tout s'effondre sur nous\" : les Gazaouis se réfugient dans les ruines de l'enclave au péril de leur vie pour échapper aux inondations",
+    "lien": "https://www.franceinfo.fr/monde/palestine/gaza/on-a-vraiment-peur-que-tout-s-effondre-sur-nous-les-gazaouis-se-refugient-dans-les-ruines-de-l-enclave-au-peril-de-leur-vie-pour-echapper-aux-inondations_8322294.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T21:17:04+01:00",
+    "resume": "A Gaza, l'hiver aggrave encore un peu plus la situation déjà dramatique : de fortes pluies et des vents violents ont inondé ou endommagé plus de 100 000 tentes ces derniers jours. Des familles entières vivent au milieu de la boue et de l'eau. Certaines ont trouvé refuge dans des bâtiments en ruine, au péril de leur vie."
+  },
+  {
+    "article_id": "A1958",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Plusieurs centaines de personnes réunies à Clichy en soutien à Julie Martinez, une semaine après l'agression de l'élue",
+    "lien": "https://www.franceinfo.fr/faits-divers/plusieurs-centaines-de-personnes-reunies-a-clichy-en-soutien-a-julie-martinez-une-semaine-apres-l-agression-de-l-elue_8322339.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T21:45:53+01:00",
+    "resume": "De nombreuses personnalités politiques étaient présentes, dont Xavier Bertrand, Boris Vallaud, Jérôme Guedj ou encore la présidente de l'Assemblée nationale, Yaël Braun-Pivet, qui a pris la parole."
+  },
+  {
+    "article_id": "A1959",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Suicide ou féminicide ? Les parents de Margaux Tinel veulent la vérité",
+    "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/suicide-ou-feminicide-les-parents-de-margaux-tinel-veulent-la-verite_8322273.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T20:33:03+01:00",
+    "resume": "Comment Margaux Tinel a-t-elle perdu la vie à la gendarmerie de Soissons (Aisne) le 21 août dernier ? La jeune femme y est morte d’une balle dans le thorax. Son compagnon gendarme parle d’un suicide, les parents de Margaux n’y croient pas."
+  },
+  {
+    "article_id": "A1960",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Une \"attaque massive\" ukrainienne fait au moins huit morts et 77 blessés dans le sud de la Russie",
+    "lien": "https://www.franceinfo.fr/monde/russie/une-attaque-massive-ukrainienne-fait-au-moins-huit-morts-et-77-blesses-dans-le-sud-de-la-russie_8322315.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T21:32:54+01:00",
+    "resume": "Le sud de la Russie est régulièrement pris pour cible par l'Ukraine, où les forces russes mènent une offensive militaire de grande ampleur depuis février 2022."
+  },
+  {
+    "article_id": "A1961",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Vainqueur à Stuttgart, Lille enchaîne un deuxième succès en Ligue des champions et entretient l'espoir d'une qualification en barrages",
+    "lien": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/vainqueur-a-stuttgart-lille-enchaine-un-deuxieme-succes-en-ligue-des-champions-et-entretient-l-espoir-d-une-qualification-en-barrages_8322348.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T22:53:56+01:00",
+    "resume": "Grâce à une entame de match parfaite, marquée par l'ouverture du score d'Ayase Ueda dès la troisième minute, le Losc se replace dans cette phase de ligue."
+  },
+  {
+    "article_id": "A1962",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Kylian Mbappé assomme Arsenal et permet au Real Madrid de poursuivre son sans-faute en Ligue des champions",
+    "lien": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/kylian-mbappe-assomme-arsenal-et-permet-au-real-madrid-de-poursuivre-son-sans-faute-en-ligue-des-champions_8322324.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-09T22:58:46+01:00",
+    "resume": "L'attaquant merengue a signé un doublé pour lancer parfaitement la soirée de son équipe, mercredi, faisant parler ses qualités d'athlète et de finisseur."
+  },
+  {
+    "article_id": "A1963",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "La France engage un programme de missiles balistiques capable de frapper à 2500 km",
+    "lien": "https://www.lefigaro.fr/international/la-france-engage-un-programme-de-missiles-balistiques-capable-de-frapper-a-2500-km-20261209",
+    "date_locale": "2026-12-09T23:01:14+01:00",
+    "resume": "DÉCRYPTAGE - Avec cette portée annoncée, le futur missile balistique conventionnel français pourrait atteindre Moscou ou Saint-Pétersbourg. Le ministère des Armées a confié à ArianeGroup une première étude en vue d’une mise en service à l’horizon 2035."
+  },
+  {
+    "article_id": "A1964",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Ginette Kolinka, la «sur-vivante»",
+    "lien": "https://www.lefigaro.fr/actualite-france/ginette-kolinka-la-sur-vivante-20230313",
+    "date_locale": "2026-12-09T22:28:49+01:00",
+    "resume": "REPORTAGE - Décédée mercredi à 101 ans, l’ancienne déportée sillonnait encore, inlassablement, la France en 2023 pour raconter la guerre et sa déportation à Birkenau. Nous l’avions suivie lors de l’une de ses interventions, devant des élèves de troisième. Une véritable leçon de vie. À l’image de son livre, «Une vie heureuse» (Grasset)."
+  },
+  {
+    "article_id": "A1965",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "«Il a perdu beaucoup de crédibilité» : Jensen Huang, le patron de Nvidia, pris au piège de ses «trous de mémoire»",
+    "lien": "https://www.lefigaro.fr/societes/il-a-perdu-beaucoup-de-credibilite-jensen-huang-le-patron-de-nvidia-pris-au-piege-de-ses-trous-de-memoire-20261209",
+    "date_locale": "2026-12-09T22:27:22+01:00",
+    "resume": "DÉCRYPTAGE - Le patron du fabricant de puces IA se présente jeudi devant la commission du renseignement. Entre omissions et déclarations d’une naïveté coupable sur le volet espionnage lié à la Chine, il a passablement agacé les élus démocrates comme républicains."
+  },
+  {
+    "article_id": "A1966",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Épinglé par Mediapart, Mélenchon dénonce une «campagne d’accusation d’antisémitisme» et plaide une «erreur»",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/candidats/epingle-par-mediapart-melenchon-denonce-une-campagne-d-accusation-d-antisemitisme-et-plaide-une-erreur-20261209",
+    "date_locale": "2026-12-09T23:21:52+01:00",
+    "resume": "Accusé d’avoir partagé sur ses comptes Facebook, depuis juin, plusieurs publications antisémites, complotistes ou issues de l’«extrême droite», le leader insoumis se dit «triste» que le journal en ligne se livre à de telles mises en cause."
+  },
+  {
+    "article_id": "A1967",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Retraites : Jean-Luc Mélenchon dévoile sa pension et s’invite dans la bataille de l’abattement fiscal",
+    "lien": "https://www.lefigaro.fr/politique/retraites-jean-luc-melenchon-devoile-sa-pension-et-s-invite-dans-la-bataille-de-l-abattement-fiscal-20261209",
+    "date_locale": "2026-12-09T22:09:06+01:00",
+    "resume": "À quelques jours de l’adoption du budget, le candidat insoumis à la présidentielle a révélé toucher «plus de 4 000 euros» de retraite et s’est dit prêt à payer davantage, à condition que les pensions modestes soient épargnées."
+  },
+  {
+    "article_id": "A1968",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Jensen Huang accepte de réduire son salaire à 1 dollar symbolique par an chez Nvidia",
+    "lien": "https://www.lefigaro.fr/secteur/high-tech/jensen-huang-accepte-de-reduire-son-salaire-a-1-dollar-symbolique-par-an-chez-nvidia-20261209",
+    "date_locale": "2026-12-09T23:26:08+01:00",
+    "resume": "Réintégré à la tête du géant américain des puces le 23 novembre, le dirigeant avait également renoncé, lors de sa démission, à un plan de rémunération en actions d’une valeur de quelque 189 millions de dollars."
+  },
+  {
+    "article_id": "A1969",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Arsenal-Real Madrid : Mbappé chirurgical, Diomandé létal, les Gunners au plus mal… Les tops et flops d’un choc mémorable",
+    "lien": "https://www.lefigaro.fr/sports/football/ligue-des-champions/arsenal-real-madrid-mbappe-chirurgical-diomande-letal-les-gunners-au-plus-mal-les-tops-et-flops-d-un-choc-memorable-20261209",
+    "date_locale": "2026-12-09T23:26:54+01:00",
+    "resume": "DÉCRYPTAGE – Découvrez ce qui a retenu l’attention de la rédaction lors de la folle victoire du Real Madrid face à Arsenal, mercredi soir, lors de la 6e journée de Ligue des champions."
+  },
+  {
+    "article_id": "A1970",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Mohammed Ali al-Hassani, du play-boy des clubs huppés londoniens au terroriste présumé pour le compte de l’Iran",
+    "lien": "https://www.lefigaro.fr/international/mohammed-ali-al-hassani-du-play-boy-des-clubs-huppes-londoniens-au-terroriste-presume-pour-le-compte-de-l-iran-20261209",
+    "date_locale": "2026-12-09T21:47:33+01:00",
+    "resume": "RÉCIT - Les enquêtes britanniques et américaines dévoilent l’étrange profil de l’homme qui serait derrière les projets d’attentat contre la base de la RAF de Fairford et une vingtaine d’actes antisémites en Europe."
+  },
+  {
+    "article_id": "A1971",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Ligue des champions : Mbappé sans pitié, le Real Madrid punit Arsenal et fait cavalier seul",
+    "lien": "https://www.lefigaro.fr/sports/football/ligue-des-champions/ligue-des-champions-mbappe-sans-pitie-le-real-madrid-punit-arsenal-et-fait-cavalier-seul-20261209",
+    "date_locale": "2026-12-09T23:19:49+01:00",
+    "resume": "Les Madrilènes se sont imposés sur la pelouse d’Arsenal ce mercredi soir pour le compte de la 6e journée de Ligue des champions."
+  },
+  {
+    "article_id": "A1972",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Ligue des champions : Lille sur sa lancée à Stuttgart, Lens balaye Bodo/Glimt",
+    "lien": "https://www.lefigaro.fr/sports/football/ligue-des-champions/ligue-des-champions-lille-sur-sa-lancee-a-stuttgart-lens-balaye-bodo-glimt-20261209",
+    "date_locale": "2026-12-09T23:13:08+01:00",
+    "resume": "Lille et Lens, les deux clubs français sur le pont ce mercredi en Ligue des champions, se sont imposés, respectivement face à Stuttgart et Bodo/Glimt."
+  },
+  {
+    "article_id": "A1973",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "«Je suis venu en France pour être libre d’écrire des romans» : accusé d’avoir raconté la vie d’une Algérienne malgré elle, Kamel Daoud défend son roman Houris",
+    "lien": "https://www.lefigaro.fr/faits-divers/je-suis-venu-en-france-pour-etre-libre-d-ecrire-des-romans-accuse-d-avoir-raconte-la-vie-d-une-algerienne-malgre-elle-kamel-daoud-defend-son-roman-houris-20261209",
+    "date_locale": "2026-12-09T22:07:25+01:00",
+    "resume": "COMPTE RENDU D’AUDIENCE - Houris (prix Goncourt 2024) raconte l’histoire d’Aube, une rescapée de la décennie noire en Algérie, qui porte au cou les stigmates de son égorgement. Saâda Arbane, qui se reconnaît dans ce personnage, a déjà fait condamner l’écrivain en Algérie."
+  },
+  {
+    "article_id": "A1974",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "L'Afrique concentre à elle seule 94 % des cas et 95 % des décès mondiaux dus au paludisme",
+    "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261209-l-afrique-concentre-%C3%A0-elle-seule-94-des-cas-et-95-des-d%C3%A9c%C3%A8s-mondiaux-dus-au-paludisme",
+    "date_locale": "2026-12-09T22:31:59+01:00",
+    "resume": "C'est un fléau qui continue de gagner du terrain. Selon le dernier rapport de l'Organisation mondiale de la santé, le paludisme a touché près de 287 millions de personnes dans le monde en 2025... 9 millions de cas en plus par rapport à 2024. Une progression inquiétante, alors que l'Afrique reste de loin le continent le plus durement frappée."
+  },
+  {
+    "article_id": "A1975",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Iran : France 24 découvre une preuve que Téhéran utilise Starlink contre les États-Unis",
+    "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261209-iran-france-24-d%C3%A9couvre-une-preuve-que-t%C3%A9h%C3%A9ran-utilise-starlink-contre-les-%C3%A9tats-unis",
+    "date_locale": "2026-12-09T21:56:17+01:00",
+    "resume": "L’Iran utilise bien des terminaux Starlink dans sa guerre contre les États-Unis : c’est ce que prouve une photo publiée sur les réseaux sociaux par des comptes iraniens proches des Gardiens de la révolution et repérée par la rédaction des Observateurs de France 24. Cette image contredit les récents démentis de Starlink, la société d’Elon Musk, sur l'utilisation militaire iranienne de son service Internet par satellite. Info Intox avec Jules Boiteau."
   }
 ]

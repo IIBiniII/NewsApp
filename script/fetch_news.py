@@ -63,7 +63,6 @@ FLUX_PAR_CATEGORIE: dict[str, list[str]] = {
         "https://rss.arxiv.org/rss/cs",
         "https://rss.arxiv.org/rss/cs.ai",
         "https://rss.arxiv.org/rss/cs.LG",
-        "https://connect.biorxiv.org/biorxiv_xml.php?subject=all",
     ],
     "Les grandes info du jour": [
         "https://www.lemonde.fr/rss/une.xml",
@@ -476,6 +475,14 @@ def extraire_date_locale(entry: dict, fuseau_local: ZoneInfo) -> datetime | None
     return dt_utc.astimezone(fuseau_local)
 
 
+def est_article_exclu(categorie: str, source: str, lien: str, titre: str = "", resume: str = "") -> bool:
+    """Filtre les contenus hors périmètre (ex: thèses bio-informatique/bioRxiv)."""
+    texte_source = f"{source} {lien}".lower()
+    if categorie == "Thèse sortie" and "biorxiv" in texte_source:
+        return True
+    return False
+
+
 def recuperer_articles_du_jour(
     fuseau_str: str = "Europe/Paris",
     fenetre_heures: float = 24.0,
@@ -511,14 +518,19 @@ def recuperer_articles_du_jour(
                 if lien:
                     liens_vus.add(lien)
 
+                titre = nettoyer_texte(entry.get("title", "Sans titre"))
+                resume = nettoyer_texte(entry.get("summary") or entry.get("description") or "")
+                if est_article_exclu(categorie, source_nom, lien, titre, resume):
+                    continue
+
                 articles_du_jour.append(
                     Article(
                         categorie=categorie,
                         source=source_nom,
-                        titre=nettoyer_texte(entry.get("title", "Sans titre")),
+                        titre=titre,
                         lien=lien,
                         date_locale=date_locale,
-                        resume=nettoyer_texte(entry.get("summary") or entry.get("description") or ""),
+                        resume=resume,
                     )
                 )
 
@@ -965,6 +977,7 @@ if __name__ == "__main__":
         )
         journaliser(journal, "recuperation_rss", f"{ajoutes} nouvel/aux article(s)")
         ecrire_snapshot_articles(journal)
+        exporter_articles_analyses(journal, fuseau_str=FUSEAU)
         sauvegarder_journal(journal, chemin)
 
     if not journal["articles"]:
@@ -1081,6 +1094,7 @@ if __name__ == "__main__":
                     "analyse_lot",
                     f"{len(analyses_lot)}/{len(ids_lot)} article(s) analysé(s)",
                 )
+                exporter_articles_analyses(journal, fuseau_str=FUSEAU)
                 sauvegarder_journal(journal, chemin)
 
             print("\n=== ÉTAPE : ANALYSE LLM ===")
@@ -1112,6 +1126,7 @@ if __name__ == "__main__":
             "quota",
             "Quota par minute atteint, reprise au prochain run.",
         )
+        exporter_articles_analyses(journal, fuseau_str=FUSEAU)
         sauvegarder_journal(journal, chemin)
         print(
             "\n⚠ Quota par minute atteint et délai trop long pour ce run : "
@@ -1129,6 +1144,7 @@ if __name__ == "__main__":
             "quota",
             "Quota journalier épuisé, reprise au prochain run.",
         )
+        exporter_articles_analyses(journal, fuseau_str=FUSEAU)
         sauvegarder_journal(journal, chemin)
         print(
             "\n⚠ Quota journalier épuisé. Le run s'arrête ; "
@@ -1138,6 +1154,10 @@ if __name__ == "__main__":
     except Exception as erreur:
         journal["statut"] = "erreur"
         journaliser(journal, "erreur", str(erreur)[:500])
+        try:
+            exporter_articles_analyses(journal, fuseau_str=FUSEAU)
+        except Exception:
+            pass
         sauvegarder_journal(journal, chemin)
         raise
 
