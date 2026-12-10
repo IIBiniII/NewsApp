@@ -1,5 +1,6 @@
 import fcntl
 import json
+import math
 import os
 import re
 import sys
@@ -47,6 +48,38 @@ SEUIL_DOUBLON = 0.85
 TAILLE_LOT_ANALYSE = 20
 TAILLE_LOT_EMBEDDING = 100
 PAUSE_ENTRE_LOTS = 4.0
+
+# Pré-tri par thèmes (avant analyse LLM) pour limiter la consommation de quota.
+PRETRI_BUDGET_TOKENS_TOTAL = int(os.getenv("PRETRI_BUDGET_TOKENS_TOTAL", "20000"))
+PRETRI_REPARTITION = {
+    "info": 0.70,    # Avancé informatique
+    "global": 0.30,  # Grandes info du jour
+}
+PRETRI_THEME_SEUIL_MIN = float(os.getenv("PRETRI_THEME_SEUIL_MIN", "0.20"))
+PRETRI_MAX_THESES = int(os.getenv("PRETRI_MAX_THESES", "8"))
+PRETRI_MAX_THESES_TOKENS = int(os.getenv("PRETRI_MAX_THESES_TOKENS", "2500"))
+PRETRI_ARXIV_TYPES_AUTORISES = {"new"}
+
+THEMES_PRETRI: dict[str, list[str]] = {
+    "Avancé informatique": [
+        "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
+        "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
+        "cloud infrastructure Linux open source bases de données performance systèmes distribués DevOps",
+        "régulation numérique plateformes vie privée protection des données IA droits numériques",
+        "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
+    ],
+    "Les grandes info du jour": [
+        "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+        "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
+        "société éducation santé environnement justice faits majeurs d'actualité",
+        "technologie numérique impact sociétal régulation désinformation plateformes",
+    ],
+    "Thèse sortie": [
+        "large language models agents reasoning retrieval evaluation software engineering systems",
+        "machine learning applied methods optimization robustness security privacy",
+        "computer systems databases distributed systems networking performance",
+    ],
+}
 
 RSS = os.getenv("RUN_RSS", "true").strip().lower() in {"1", "true", "yes", "on"}
 IA = os.getenv("RUN_IA", "true").strip().lower() in {"1", "true", "yes", "on"}
@@ -372,6 +405,341 @@ def construire_texte_embedding(article: Article) -> str:
     return article.titre
 
 
+def estimer_tokens_texte(texte: str | None) -> int:
+    """Estimation simple et conservative (sans appel API)."""
+    if not texte:
+        return 0
+    # Approximation mix FR/EN : ~4 caractères/token, arrondi au supérieur.
+    return max(1, math.ceil(len(texte) / 4))
+
+
+def extraire_type_annonce_arxiv(article: Article | dict) -> str | None:
+    resume = article.get("resume", "") if isinstance(article, dict) else (article.resume or "")
+    titre = article.get("titre", "") if isinstance(article, dict) else (article.titre or "")
+    texte = f"{resume}\n{titre}"
+    match = re.search(r"Announce Type:\s*([a-z-]+)", texte, re.IGNORECASE)
+    return match.group(1).lower() if match else None
+
+
+def est_these_arxiv(article: Article | dict) -> bool:
+    categorie = article.get("categorie") if isinstance(article, dict) else article.categorie
+    source = (article.get("source") if isinstance(article, dict) else article.source) or ""
+    lien = (article.get("lien") if isinstance(article, dict) else article.lien) or ""
+    return categorie == "Thèse sortie" and ("arxiv" in source.lower() or "arxiv.org" in lien.lower())
+
+
+def calculer_tokens_article(article: Article) -> dict[str, int]:
+    texte_titre_resume = f"{article.titre or ''}\n{article.resume or ''}".strip()
+    texte_embedding = construire_texte_embedding(article)
+    # Prompt d'analyse ~ cadre + métadonnées + extrait résumé (tronqué dans le prompt).
+    texte_analyse = (
+        f"{article.article_id} {article.categorie} {article.source} {article.titre} {article.lien}\n"
+        f"{(article.resume or '')[:280]}"
+    )
+    overhead_prompt = 220  # instructions + schéma de réponse attendu (estimation)
+    return {
+        "tokens_est_titre_resume": estimer_tokens_texte(texte_titre_resume),
+        "tokens_est_embedding": estimer_tokens_texte(texte_embedding),
+        "tokens_est_analyse": estimer_tokens_texte(texte_analyse) + overhead_prompt,
+    }
+
+
+def enrichir_articles_tokens(journal: dict) -> int:
+    """Ajoute les estimations de tokens sur les articles du journal (sans écraser si déjà présentes)."""
+    maj = 0
+    for entree in journal.get("articles", []):
+        art = Article(
+            categorie=entree.get("categorie", ""),
+            source=entree.get("source", ""),
+            titre=entree.get("titre", ""),
+            lien=entree.get("lien", ""),
+            date_locale=_parser_date_locale(entree.get("date_locale")),
+            resume=entree.get("resume", ""),
+            article_id=entree.get("article_id", ""),
+        )
+        tokens = calculer_tokens_article(art)
+        changed = False
+        for k, v in tokens.items():
+            if entree.get(k) != v:
+                entree[k] = v
+                changed = True
+        if changed:
+            maj += 1
+    return maj
+
+
+def _slug_theme(texte: str) -> str:
+    base = _normaliser_texte(texte)[:50].replace(" ", "_")
+    return base or "theme"
+
+
+def charger_embeddings_themes(modele_embedding) -> dict[str, np.ndarray]:
+    """Calcule (ou récupère du cache disque) les embeddings des thèmes de pré-tri."""
+    cache_path = EMBEDDINGS_DIR / f"themes_{MODELE_EMBEDDING.replace('/', '_')}.npz"
+    attendu: dict[str, str] = {}
+    for categorie, themes in THEMES_PRETRI.items():
+        for idx, theme in enumerate(themes):
+            cle = f"{_normaliser_texte(categorie)[:20]}__{idx}__{_slug_theme(theme)}"
+            attendu[cle] = theme
+
+    embeddings = charger_embeddings(cache_path)
+    manquants = {k: v for k, v in attendu.items() if k not in embeddings}
+    if not manquants:
+        return {k: embeddings[k] for k in attendu if k in embeddings}
+
+    print(f"→ Calcul de {len(manquants)} embedding(s) de thème(s) (pré-tri)...")
+    cles = list(manquants.keys())
+    textes = [manquants[k] for k in cles]
+    vecteurs = appeler_avec_reessai(modele_embedding.embed_documents, textes)
+    for cle, vecteur in zip(cles, vecteurs):
+        embeddings[cle] = np.asarray(vecteur, dtype=np.float32)
+    sauvegarder_embeddings(cache_path, embeddings)
+    return {k: embeddings[k] for k in attendu if k in embeddings}
+
+
+def score_theme_article(article: dict, article_embedding: np.ndarray, theme_embeddings: dict[str, np.ndarray]) -> tuple[float | None, str | None]:
+    """Retourne (score_max, theme_label) pour l'article dans sa catégorie."""
+    categorie = article.get("categorie", "")
+    themes = THEMES_PRETRI.get(categorie, [])
+    if not themes or article_embedding is None:
+        return None, None
+
+    meilleur_score = None
+    meilleur_theme = None
+    for idx, theme in enumerate(themes):
+        cle = f"{_normaliser_texte(categorie)[:20]}__{idx}__{_slug_theme(theme)}"
+        vec_theme = theme_embeddings.get(cle)
+        if vec_theme is None:
+            continue
+        score = similarite_cosinus(article_embedding, vec_theme)
+        if meilleur_score is None or score > meilleur_score:
+            meilleur_score = score
+            meilleur_theme = theme
+    return (round(float(meilleur_score), 4) if meilleur_score is not None else None), meilleur_theme
+
+
+def construire_groupes_doublons(articles: list[dict], paires: list[tuple[str, str, float]]) -> dict[str, str]:
+    """Retourne article_id -> id représentant de cluster (union-find sur paires)."""
+    parent = {a.get("article_id"): a.get("article_id") for a in articles if a.get("article_id")}
+
+    def find(x):
+        parent.setdefault(x, x)
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(a, b):
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[rb] = ra
+
+    for id1, id2, _score in paires:
+        if id1 in parent and id2 in parent:
+            union(id1, id2)
+
+    return {aid: find(aid) for aid in parent}
+
+
+def calculer_paires_intra_categorie(
+    articles: list[Article],
+    embeddings: dict[str, np.ndarray],
+    seuil: float = SEUIL_DOUBLON,
+) -> list[tuple[str, str, float]]:
+    """Calcule les paires proches uniquement à l'intérieur d'une même catégorie."""
+    par_categorie: dict[str, list[tuple[str, np.ndarray]]] = {}
+    for article in articles:
+        if article.article_id in embeddings:
+            par_categorie.setdefault(article.categorie, []).append(
+                (article.article_id, embeddings[article.article_id])
+            )
+
+    resultats: list[tuple[str, str, float]] = []
+    for categorie, disponibles in par_categorie.items():
+        if len(disponibles) < 2:
+            continue
+        for i in range(len(disponibles)):
+            id1, vec1 = disponibles[i]
+            for j in range(i + 1, len(disponibles)):
+                id2, vec2 = disponibles[j]
+                score = similarite_cosinus(vec1, vec2)
+                if score >= seuil:
+                    resultats.append((id1, id2, round(score, 3)))
+        print(f"  - {categorie}: {len(disponibles)} article(s) comparés")
+    resultats.sort(key=lambda x: x[2], reverse=True)
+    print(f"  {len(resultats)} paire(s) de doublons intra-catégorie détectée(s) (seuil {seuil}).")
+    return resultats
+
+
+def choisir_representant_cluster(ids_cluster: list[str], articles_par_id: dict[str, dict]) -> str:
+    def cle(article_id: str):
+        a = articles_par_id.get(article_id, {})
+        score = a.get("pretri_score_theme")
+        score = float(score) if isinstance(score, (int, float)) else -1.0
+        ts = _parser_date_locale(a.get("date_locale"))
+        ts_val = ts.timestamp() if ts else 0.0
+        resume_len = len((a.get("resume") or ""))
+        return (score, ts_val, resume_len)
+    return sorted(ids_cluster, key=cle, reverse=True)[0]
+
+
+def appliquer_pretri_selection(
+    journal: dict,
+    embeddings: dict[str, np.ndarray],
+    paires: list[tuple[str, str, float]],
+    theme_embeddings: dict[str, np.ndarray],
+) -> dict:
+    """Calcule score thème + décision de sélection LLM selon budget tokens estimés."""
+    articles = journal.get("articles", [])
+    articles_par_id = {a.get("article_id"): a for a in articles if a.get("article_id")}
+
+    # 1) Scores thèmes
+    for a in articles:
+        aid = a.get("article_id")
+        emb = embeddings.get(aid)
+        if emb is None:
+            a["pretri_score_theme"] = None
+            a["pretri_theme"] = None
+            continue
+        score, theme = score_theme_article(a, emb, theme_embeddings)
+        a["pretri_score_theme"] = score
+        a["pretri_theme"] = theme
+
+    # 2) Doublons (intra-catégorie, paires déjà filtrées plus bas mais on sécurise)
+    groupes = construire_groupes_doublons(articles, paires)
+    clusters: dict[str, list[str]] = {}
+    for aid, root in groupes.items():
+        clusters.setdefault(root, []).append(aid)
+    representants = {}
+    for root, ids in clusters.items():
+        rep = choisir_representant_cluster(ids, articles_par_id)
+        for aid in ids:
+            representants[aid] = rep
+
+    # 3) Buckets / budgets (70% info, 30% global, thèses plafonnées)
+    total_budget = max(0, PRETRI_BUDGET_TOKENS_TOTAL)
+    budget_info = int(total_budget * PRETRI_REPARTITION.get("info", 0.70))
+    budget_global = int(total_budget * PRETRI_REPARTITION.get("global", 0.30))
+    budget_theses = min(PRETRI_MAX_THESES_TOKENS, budget_info)
+    budget_info_articles = max(0, budget_info - budget_theses)
+
+    budgets_restants = {
+        "info": budget_info_articles,
+        "global": budget_global,
+        "these": budget_theses,
+    }
+    compte_bucket = {"info": 0, "global": 0, "these": 0}
+
+    # Réinitialiser décisions des articles non analysés
+    for a in articles:
+        if a.get("analyse") is not None:
+            a["pretri_decision"] = "deja_analyse"
+            a["pretri_reason"] = "Analyse déjà présente"
+            continue
+        if a.get("statut") == "echec":
+            a["pretri_decision"] = "echec"
+            a["pretri_reason"] = "Échec définitif précédent"
+            continue
+        a["pretri_decision"] = None
+        a["pretri_reason"] = None
+
+    # Candidats
+    candidats = []
+    for a in articles:
+        if a.get("analyse") is not None or a.get("statut") == "echec":
+            continue
+        aid = a.get("article_id")
+        cat = a.get("categorie", "")
+        bucket = "global" if cat == "Les grandes info du jour" else ("info" if cat == "Avancé informatique" else ("these" if cat == "Thèse sortie" else "autre"))
+        a["pretri_bucket"] = bucket
+        a["pretri_is_duplicate"] = representants.get(aid) != aid
+        a["pretri_representant_id"] = representants.get(aid)
+
+        # Règles dures
+        if a["pretri_is_duplicate"]:
+            a["pretri_decision"] = "skip_duplicate"
+            a["pretri_reason"] = f"Doublon probable du cluster (représentant: {a['pretri_representant_id']})"
+            a["statut"] = "skip_pretri"
+            continue
+
+        if cat == "Thèse sortie" and est_these_arxiv(a):
+            t = extraire_type_annonce_arxiv(a)
+            a["pretri_arxiv_announce_type"] = t
+            if t not in PRETRI_ARXIV_TYPES_AUTORISES:
+                a["pretri_decision"] = "skip_arxiv_non_new"
+                a["pretri_reason"] = f"Thèse arXiv ignorée pour le moment (announce type={t or 'inconnu'})"
+                a["statut"] = "skip_pretri"
+                continue
+        elif cat == "Thèse sortie":
+            a["pretri_arxiv_announce_type"] = extraire_type_annonce_arxiv(a)
+
+        score = a.get("pretri_score_theme")
+        if score is None:
+            # Sans embedding/score thème, on ne tente pas de pré-tri fin: laisser passer en dernier recours.
+            score_tri = -1.0
+        else:
+            score_tri = float(score)
+
+        # Seuil de pertinence (évite d'envoyer des articles trop éloignés des thèmes)
+        if isinstance(score, (int, float)) and float(score) < PRETRI_THEME_SEUIL_MIN and cat != "Thèse sortie":
+            a["pretri_decision"] = "skip_theme"
+            a["pretri_reason"] = f"Score thème trop faible ({float(score):.3f} < {PRETRI_THEME_SEUIL_MIN})"
+            a["statut"] = "skip_pretri"
+            continue
+
+        candidats.append((score_tri, get_article_date(a), a))
+
+    # Tri: meilleur score thème puis plus récent
+    candidats.sort(key=lambda x: (x[0], x[1]), reverse=True)
+
+    for score_tri, _ts, a in candidats:
+        bucket = a.get("pretri_bucket", "autre")
+        cout = int(a.get("tokens_est_analyse") or 0)
+        if bucket not in budgets_restants:
+            a["pretri_decision"] = "skip_pretri"
+            a["pretri_reason"] = "Bucket non configuré"
+            a["statut"] = "skip_pretri"
+            continue
+
+        # Cap spécifique thèses
+        if bucket == "these" and compte_bucket["these"] >= PRETRI_MAX_THESES:
+            a["pretri_decision"] = "skip_budget"
+            a["pretri_reason"] = f"Plafond thèses atteint ({PRETRI_MAX_THESES} articles max)"
+            a["statut"] = "skip_pretri"
+            continue
+
+        if cout > budgets_restants[bucket]:
+            a["pretri_decision"] = "skip_budget"
+            a["pretri_reason"] = f"Budget tokens {bucket} insuffisant ({cout} > {budgets_restants[bucket]} restants)"
+            a["statut"] = "skip_pretri"
+            continue
+
+        # Sélectionné
+        a["pretri_decision"] = "select"
+        a["pretri_reason"] = f"Sélectionné (score thème {score_tri:.3f}, coût estimé {cout} tokens)"
+        a["statut"] = "a_analyser"
+        budgets_restants[bucket] -= cout
+        compte_bucket[bucket] += 1
+
+    resume = {
+        "budget_total_tokens_est": total_budget,
+        "budgets_initiaux": {
+            "info": budget_info_articles,
+            "global": budget_global,
+            "these": budget_theses,
+        },
+        "budgets_restants": budgets_restants,
+        "selectionnes": compte_bucket,
+        "skips": {},
+    }
+    for a in articles:
+        d = a.get("pretri_decision")
+        if d and d.startswith("skip_"):
+            resume["skips"][d] = resume["skips"].get(d, 0) + 1
+    journal["pretri"] = resume
+    return resume
+
+
 def charger_embeddings(chemin: Path) -> dict[str, np.ndarray]:
     """Charge un fichier .npz d'embeddings, ou renvoie un dictionnaire vide."""
     if not chemin.exists():
@@ -664,6 +1032,12 @@ def traiter_par_lots(
 # Export
 # ---------------------------------------------------------------------------
 
+def get_article_date(article: dict | Article) -> float:
+    raw = article.get("date_locale") if isinstance(article, dict) else getattr(article, "date_locale", None)
+    dt = _parser_date_locale(raw) if not isinstance(raw, datetime) else raw
+    return dt.timestamp() if dt else 0.0
+
+
 def _serialiser_valeur(valeur):
     if isinstance(valeur, datetime):
         return valeur.isoformat()
@@ -906,6 +1280,18 @@ def exporter_articles_analyses(
                 "date_locale": article.get("date_locale"),
                 "resume": article.get("resume", ""),
                 "analyse": article.get("analyse"),
+                "statut_traitement": article.get("statut"),
+                "tokens_est_titre_resume": article.get("tokens_est_titre_resume"),
+                "tokens_est_embedding": article.get("tokens_est_embedding"),
+                "tokens_est_analyse": article.get("tokens_est_analyse"),
+                "pretri_score_theme": article.get("pretri_score_theme"),
+                "pretri_theme": article.get("pretri_theme"),
+                "pretri_bucket": article.get("pretri_bucket"),
+                "pretri_decision": article.get("pretri_decision"),
+                "pretri_reason": article.get("pretri_reason"),
+                "pretri_is_duplicate": article.get("pretri_is_duplicate"),
+                "pretri_representant_id": article.get("pretri_representant_id"),
+                "pretri_arxiv_announce_type": article.get("pretri_arxiv_announce_type"),
             }
         )
 
@@ -914,6 +1300,8 @@ def exporter_articles_analyses(
         "fuseau": fuseau_str,
         "nombre_articles": len(articles_enrichis),
         "nombre_analyses": sum(1 for a in articles_enrichis if a["analyse"] is not None),
+        "nombre_ignores_pretri": sum(1 for a in articles_enrichis if str(a.get("statut_traitement", "")).startswith("skip_")),
+        "pretri": journal.get("pretri"),
         "articles": articles_enrichis,
     }
 
@@ -1000,10 +1388,19 @@ if __name__ == "__main__":
     print("\n=== ÉTAPE : ANALYSE IA ===")
 
     try:
+        # --- Estimation tokens (pour pilotage budget) ---
+        nb_tokens_maj = enrichir_articles_tokens(journal)
+        if nb_tokens_maj:
+            print(f"  Estimation tokens mise à jour pour {nb_tokens_maj} article(s).")
+            exporter_articles_analyses(journal, fuseau_str=FUSEAU)
+            sauvegarder_journal(journal, chemin)
+
         # --- Embeddings incrémentaux ---
-        if len(articles) >= 2:
-            print("\n=== ÉTAPE : RECHERCHE DES DOUBLONS (EMBEDDINGS) ===")
-            embeddings_chemin = chemin_embeddings(date_jour)
+        embeddings = {}
+        embeddings_chemin = chemin_embeddings(date_jour)
+        paires_tuple: list[tuple[str, str, float]] = []
+        if len(articles) >= 1:
+            print("\n=== ÉTAPE : EMBEDDINGS / DOUBLONS / PRÉ-TRI THÈMES ===")
             modele_embedding_change = (
                 (journal.get("modeles") or {}).get("embedding") != MODELE_EMBEDDING
             )
@@ -1024,41 +1421,76 @@ if __name__ == "__main__":
             generes = completer_embeddings(articles, embeddings, embeddings_chemin)
             for article in journal["articles"]:
                 if (
-                    article.get("statut") == "recu"
+                    article.get("statut") in {"recu", "skip_pretri"}
                     and article["article_id"] in embeddings
                 ):
-                    article["statut"] = "embedding_ok"
+                    # On garde skip_pretri (décision métier) mais on sait que l'embedding existe.
+                    if article.get("statut") == "recu":
+                        article["statut"] = "embedding_ok"
             if generes:
                 journaliser(
                     journal,
                     "embedding",
                     f"{generes} embedding(s) généré(s)",
                 )
-            paires = calculer_paires_depuis_embeddings(
+
+            # Doublons intra-catégorie uniquement (plus pertinent, évite comparaisons inutiles)
+            paires_tuple = calculer_paires_intra_categorie(
                 articles, embeddings, SEUIL_DOUBLON
             )
             journal["paires"] = [
-                [id1, id2, score] for id1, id2, score in paires
+                [id1, id2, score] for id1, id2, score in paires_tuple
             ]
+
+            # Pré-tri thèmes (pas de mots-clés) pour limiter les appels LLM
+            embeddings_model = GoogleGenerativeAIEmbeddings(
+                model=MODELE_EMBEDDING,
+                api_key=api_key,
+                output_dimensionality=768,
+            )
+            try:
+                theme_embeddings = charger_embeddings_themes(embeddings_model)
+            except Exception as e:
+                print(f"  ⚠ Impossible de calculer les embeddings de thèmes: {e}")
+                theme_embeddings = {}
+
+            resume_pretri = appliquer_pretri_selection(
+                journal, embeddings, paires_tuple, theme_embeddings
+            )
+            print(
+                "  Pré-tri: "
+                f"sélectionnés={resume_pretri['selectionnes']} "
+                f"budgets_restants={resume_pretri['budgets_restants']} "
+                f"skips={resume_pretri['skips']}"
+            )
+            journaliser(
+                journal,
+                "pretri",
+                f"selection={resume_pretri['selectionnes']} skips={resume_pretri['skips']}",
+            )
+            exporter_articles_analyses(journal, fuseau_str=FUSEAU)
             sauvegarder_journal(journal, chemin)
         else:
-            print("  Un seul article : recherche de doublons ignorée.")
+            print("  Aucun article : pré-tri ignoré.")
 
         paires_tuple = [
             (paire[0], paire[1], float(paire[2]))
             for paire in journal.get("paires", [])
         ]
 
-        # --- Analyse LLM incrémentale ---
+        # --- Analyse LLM incrémentale (seulement les articles sélectionnés par pré-tri) ---
         indices_a_traiter = [
             index
             for index, article in enumerate(journal["articles"])
-            if article.get("analyse") is None and article.get("statut") != "echec"
+            if article.get("analyse") is None
+            and article.get("statut") not in {"echec", "skip_pretri", "skip_duplicate"}
+            and article.get("pretri_decision") == "select"
         ]
-        deja_faits = len(journal["articles"]) - len(indices_a_traiter)
+        deja_faits = sum(1 for article in journal["articles"] if article.get("analyse") is not None)
+        ignores = sum(1 for article in journal["articles"] if str(article.get("statut", "")).startswith("skip_"))
         print(
-            f"  {len(indices_a_traiter)} article(s) à analyser, "
-            f"{deja_faits} déjà traité(s) ou en échec."
+            f"  {len(indices_a_traiter)} article(s) à analyser (sélectionnés), "
+            f"{deja_faits} déjà analysé(s), {ignores} ignoré(s) par pré-tri/règles."
         )
 
         if indices_a_traiter:
@@ -1171,12 +1603,23 @@ if __name__ == "__main__":
         for article in journal["articles"]
         if article.get("analyse") is None and article.get("statut") == "echec"
     )
-    restants = len(journal["articles"]) - analysees - en_echec
+    ignores = sum(
+        1
+        for article in journal["articles"]
+        if article.get("analyse") is None and str(article.get("statut", "")).startswith("skip_")
+    )
+    restants = sum(
+        1
+        for article in journal["articles"]
+        if article.get("analyse") is None
+        and article.get("statut") not in {"echec"}
+        and not str(article.get("statut", "")).startswith("skip_")
+    )
     journal["statut"] = "termine" if restants == 0 else "en_cours"
     journaliser(
         journal,
         "export",
-        f"{analysees} analyse(s), {restants} restante(s), {en_echec} en échec",
+        f"{analysees} analyse(s), {restants} restante(s), {ignores} ignorée(s), {en_echec} en échec",
     )
     sauvegarder_journal(journal, chemin)
 
@@ -1185,13 +1628,17 @@ if __name__ == "__main__":
 
     if restants:
         print(
-            f"  {restants} article(s) restant(s) : "
+            f"  {restants} article(s) restant(s) sélectionnés : "
             "ils seront traités au prochain run."
         )
-    elif en_echec:
+    if ignores:
+        print(
+            f"  {ignores} article(s) ignoré(s) par pré-tri (thèmes/budget/doublons/règles)."
+        )
+    if en_echec:
         print(
             f"  {en_echec} article(s) en échec définitif : "
             "aucune analyse ne sera générée pour eux."
         )
-    else:
-        print("  Tous les articles sont analysés.")
+    if not restants and not en_echec:
+        print("  Traitement terminé (analyses faites ou articles ignorés par pré-tri).")
