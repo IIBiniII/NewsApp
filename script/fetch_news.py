@@ -59,6 +59,8 @@ PRETRI_THEME_SEUIL_MIN = float(os.getenv("PRETRI_THEME_SEUIL_MIN", "0.20"))
 PRETRI_MAX_THESES = int(os.getenv("PRETRI_MAX_THESES", "8"))
 PRETRI_MAX_THESES_TOKENS = int(os.getenv("PRETRI_MAX_THESES_TOKENS", "2500"))
 PRETRI_ARXIV_TYPES_AUTORISES = {"new"}
+# Filtre AVANT embedding (thèses arXiv) : limite le volume envoyé au calcul d'embeddings.
+PRETRI_MAX_THESES_AVANT_EMBEDDING = int(os.getenv("PRETRI_MAX_THESES_AVANT_EMBEDDING", "200"))
 
 THEMES_PRETRI: dict[str, list[str]] = {
     "Avancé informatique": [
@@ -583,6 +585,102 @@ def choisir_representant_cluster(ids_cluster: list[str], articles_par_id: dict[s
     return sorted(ids_cluster, key=cle, reverse=True)[0]
 
 
+def appliquer_filtre_avant_embedding(journal: dict) -> dict:
+    """Filtre déterministe AVANT embeddings pour réduire fortement le volume (surtout arXiv).
+
+    - Thèses arXiv: ne garder que les types autorisés (par défaut: new).
+    - Thèses: plafonner le nombre de candidats conservés avant embedding.
+    Les articles exclus restent dans le journal/export avec un statut skip_pre_embedding_*.
+    """
+    articles = journal.get("articles", [])
+    stats = {
+        "theses_total": 0,
+        "theses_new": 0,
+        "theses_ignorees_type": 0,
+        "theses_ignorees_plafond": 0,
+        "plafond_theses_avant_embedding": PRETRI_MAX_THESES_AVANT_EMBEDDING,
+        "types_arxiv_autorises": sorted(PRETRI_ARXIV_TYPES_AUTORISES),
+    }
+
+    theses_candidates: list[dict] = []
+    for a in articles:
+        if a.get("categorie") != "Thèse sortie":
+            continue
+        if a.get("analyse") is not None:
+            continue
+        stats["theses_total"] += 1
+
+        announce_type = extraire_type_annonce_arxiv(a)
+        a["pretri_arxiv_announce_type"] = announce_type
+
+        if est_these_arxiv(a) and announce_type not in PRETRI_ARXIV_TYPES_AUTORISES:
+            a["pretri_decision"] = "skip_pre_embedding_arxiv_type"
+            a["pretri_reason"] = (
+                f"Thèse arXiv exclue avant embedding (announce type={announce_type or 'inconnu'}, "
+                f"autorisé={','.join(sorted(PRETRI_ARXIV_TYPES_AUTORISES))})"
+            )
+            a["statut"] = "skip_pre_embedding_arxiv_type"
+            stats["theses_ignorees_type"] += 1
+            continue
+
+        # À ce stade: thèse éligible au pré-embedding (new, ou non-arXiv)
+        stats["theses_new"] += 1
+        theses_candidates.append(a)
+
+    # Plafond de thèses conservées avant embedding (les plus récentes)
+    theses_candidates.sort(key=lambda x: get_article_date(x), reverse=True)
+    for a in theses_candidates[PRETRI_MAX_THESES_AVANT_EMBEDDING:]:
+        if a.get("analyse") is not None:
+            continue
+        a["pretri_decision"] = "skip_pre_embedding_cap"
+        a["pretri_reason"] = (
+            f"Thèse exclue avant embedding (plafond {PRETRI_MAX_THESES_AVANT_EMBEDDING} thèses les plus récentes)"
+        )
+        a["statut"] = "skip_pre_embedding_cap"
+        stats["theses_ignorees_plafond"] += 1
+
+    # Si une thèse avait été marquée skip_pretri lors d'un run précédent mais devient éligible,
+    # on la remet en flux normal (sans analyse) pour pouvoir l'embeder/sélectionner.
+    ids_eligibles = set()
+    for a in articles:
+        if a.get("categorie") != "Thèse sortie" or a.get("analyse") is not None:
+            continue
+        if str(a.get("statut", "")).startswith("skip_pre_embedding_"):
+            continue
+        # thèse non exclue avant embedding
+        if est_these_arxiv(a):
+            t = a.get("pretri_arxiv_announce_type") or extraire_type_annonce_arxiv(a)
+            if t in PRETRI_ARXIV_TYPES_AUTORISES:
+                ids_eligibles.add(a.get("article_id"))
+        else:
+            ids_eligibles.add(a.get("article_id"))
+    # appliquer le même plafond sur l'ensemble éligible (stabilité)
+    eligibles = [a for a in articles if a.get("article_id") in ids_eligibles]
+    eligibles.sort(key=lambda x: get_article_date(x), reverse=True)
+    ids_eligibles_final = {a.get("article_id") for a in eligibles[:PRETRI_MAX_THESES_AVANT_EMBEDDING]}
+    for a in articles:
+        if a.get("article_id") in ids_eligibles and a.get("article_id") not in ids_eligibles_final and a.get("analyse") is None:
+            a["pretri_decision"] = "skip_pre_embedding_cap"
+            a["pretri_reason"] = (
+                f"Thèse exclue avant embedding (plafond {PRETRI_MAX_THESES_AVANT_EMBEDDING} thèses les plus récentes)"
+            )
+            a["statut"] = "skip_pre_embedding_cap"
+
+    # Réactiver les thèses éligibles qui portaient un ancien skip_pretri (pas pre-embedding)
+    for a in articles:
+        if a.get("categorie") != "Thèse sortie" or a.get("analyse") is not None:
+            continue
+        if a.get("article_id") in ids_eligibles_final and a.get("statut") == "skip_pretri":
+            a["statut"] = "recu" if not a.get("article_id") else a.get("statut", "recu")
+            # sera remis à embedding_ok/recu selon présence embedding plus bas
+            a["statut"] = "recu"
+            a["pretri_decision"] = None
+            a["pretri_reason"] = None
+
+    journal["pretri_avant_embedding"] = stats
+    return stats
+
+
 def appliquer_pretri_selection(
     journal: dict,
     embeddings: dict[str, np.ndarray],
@@ -656,6 +754,11 @@ def appliquer_pretri_selection(
         a["pretri_representant_id"] = representants.get(aid)
 
         # Règles dures
+        if str(a.get("statut", "")).startswith("skip_pre_embedding_"):
+            a["pretri_decision"] = a.get("statut")
+            a["pretri_reason"] = a.get("pretri_reason") or "Exclu avant embedding"
+            continue
+
         if a["pretri_is_duplicate"]:
             a["pretri_decision"] = "skip_duplicate"
             a["pretri_reason"] = f"Doublon probable du cluster (représentant: {a['pretri_representant_id']})"
@@ -1302,6 +1405,7 @@ def exporter_articles_analyses(
         "nombre_analyses": sum(1 for a in articles_enrichis if a["analyse"] is not None),
         "nombre_ignores_pretri": sum(1 for a in articles_enrichis if str(a.get("statut_traitement", "")).startswith("skip_")),
         "pretri": journal.get("pretri"),
+        "pretri_avant_embedding": journal.get("pretri_avant_embedding"),
         "articles": articles_enrichis,
     }
 
@@ -1395,6 +1499,20 @@ if __name__ == "__main__":
             exporter_articles_analyses(journal, fuseau_str=FUSEAU)
             sauvegarder_journal(journal, chemin)
 
+        # --- Filtre AVANT embedding (réduit fortement le volume, surtout arXiv) ---
+        stats_preembed = appliquer_filtre_avant_embedding(journal)
+        if stats_preembed.get("theses_total"):
+            print(
+                "  Filtre pré-embedding thèses: "
+                f"total={stats_preembed['theses_total']} "
+                f"éligibles_new={stats_preembed['theses_new']} "
+                f"ignorées_type={stats_preembed['theses_ignorees_type']} "
+                f"ignorées_plafond={stats_preembed['theses_ignorees_plafond']} "
+                f"(plafond={stats_preembed['plafond_theses_avant_embedding']})"
+            )
+            exporter_articles_analyses(journal, fuseau_str=FUSEAU)
+            sauvegarder_journal(journal, chemin)
+
         # --- Embeddings incrémentaux ---
         embeddings = {}
         embeddings_chemin = chemin_embeddings(date_jour)
@@ -1418,7 +1536,12 @@ if __name__ == "__main__":
             else:
                 embeddings = charger_embeddings(embeddings_chemin)
 
-            generes = completer_embeddings(articles, embeddings, embeddings_chemin)
+            # N'embarque que les articles non exclus avant embedding
+            articles_a_embedder = [
+                a for a in articles
+                if not str((next((j for j in journal["articles"] if j.get("article_id") == a.article_id), {}) or {}).get("statut", "")).startswith("skip_pre_embedding_")
+            ]
+            generes = completer_embeddings(articles_a_embedder, embeddings, embeddings_chemin)
             for article in journal["articles"]:
                 if (
                     article.get("statut") in {"recu", "skip_pretri"}
