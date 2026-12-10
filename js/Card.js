@@ -10,7 +10,7 @@ class Card extends HTMLElement {
     }
 
     _isThesis(article) {
-        return article?.categorie === "Thèse sortie";
+        return ["Thèse sortie", "Thèses reconnues", "Recherche informatique"].includes(article?.categorie);
     }
 
     _escapeHtml(value) {

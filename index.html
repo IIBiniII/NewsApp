@@ -43,7 +43,7 @@
         </label>
         <label class="filter-check">
             <input id="hideArxivUpdates" type="checkbox" checked />
-            <span>Masquer mises à jour arXiv (replace)</span>
+            <span>Masquer mises à jour arXiv (replace, legacy)</span>
         </label>
     </div>
     <p id="resultsStatus" class="results-status"></p>
@@ -52,6 +52,20 @@
 
     </div>
     <div id="cards" class="">   
+    </div>
+
+    <div id="pagination" class="pagination" aria-label="Pagination des articles">
+        <button id="prevPage" type="button" class="page-btn">Précédent</button>
+        <span id="pageInfo" class="page-info"></span>
+        <button id="nextPage" type="button" class="page-btn">Suivant</button>
+        <label class="page-size">
+            <span>Par page</span>
+            <select id="pageSize">
+                <option value="12">12</option>
+                <option value="24" selected>24</option>
+                <option value="48">48</option>
+            </select>
+        </label>
     </div>
     
 </body>

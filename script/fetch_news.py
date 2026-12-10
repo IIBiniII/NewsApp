@@ -18,6 +18,8 @@ import numpy as np
 from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
 from pydantic import BaseModel, Field
 
+from fetch_theses import fetch_theses_du_jour
+
 
 # ---------------------------------------------------------------------------
 # Configuration
@@ -76,10 +78,15 @@ THEMES_PRETRI: dict[str, list[str]] = {
         "société éducation santé environnement justice faits majeurs d'actualité",
         "technologie numérique impact sociétal régulation désinformation plateformes",
     ],
-    "Thèse sortie": [
+    "Thèses reconnues": [
+        "thèse doctorat informatique systèmes logiciels vérification formelle sécurité méthodes formelles",
+        "apprentissage automatique intelligence artificielle traitement automatique du langage vision robotique",
+        "systèmes distribués cloud bases de données réseaux cybersécurité optimisation performance",
+    ],
+    "Recherche informatique": [
         "large language models agents reasoning retrieval evaluation software engineering systems",
-        "machine learning applied methods optimization robustness security privacy",
-        "computer systems databases distributed systems networking performance",
+        "machine learning applied methods optimization robustness security privacy computer vision NLP",
+        "computer systems databases distributed systems networking performance human computer interaction",
     ],
 }
 
@@ -94,11 +101,6 @@ FLUX_PAR_CATEGORIE: dict[str, list[str]] = {
         "https://www.briefia.fr/rss/secteur/tech.xml",
         "https://www.frenchweb.fr/feed",
     ],
-    "Thèse sortie": [
-        "https://rss.arxiv.org/rss/cs",
-        "https://rss.arxiv.org/rss/cs.ai",
-        "https://rss.arxiv.org/rss/cs.LG",
-    ],
     "Les grandes info du jour": [
         "https://www.lemonde.fr/rss/une.xml",
         "https://www.francetvinfo.fr/titres.rss",
@@ -107,6 +109,9 @@ FLUX_PAR_CATEGORIE: dict[str, list[str]] = {
         "https://www.economie.gouv.fr/rss",
     ],
 }
+
+# Catégories alimentées par script/fetch_theses.py (HAL/OpenAlex)
+CATEGORIES_THESES = ["Thèses reconnues", "Recherche informatique"]
 
 
 # ---------------------------------------------------------------------------
@@ -470,6 +475,10 @@ def enrichir_articles_tokens(journal: dict) -> int:
     return maj
 
 
+def est_categorie_these_ou_recherche(categorie: str) -> bool:
+    return categorie in {"Thèse sortie", "Thèses reconnues", "Recherche informatique"}
+
+
 def _slug_theme(texte: str) -> str:
     base = _normaliser_texte(texte)[:50].replace(" ", "_")
     return base or "theme"
@@ -586,96 +595,68 @@ def choisir_representant_cluster(ids_cluster: list[str], articles_par_id: dict[s
 
 
 def appliquer_filtre_avant_embedding(journal: dict) -> dict:
-    """Filtre déterministe AVANT embeddings pour réduire fortement le volume (surtout arXiv).
+    """Filtre déterministe AVANT embeddings pour réduire le volume des thèses/recherche.
 
-    - Thèses arXiv: ne garder que les types autorisés (par défaut: new).
-    - Thèses: plafonner le nombre de candidats conservés avant embedding.
-    Les articles exclus restent dans le journal/export avec un statut skip_pre_embedding_*.
+    - Pour les thèses arXiv (legacy), conserve seulement les types autorisés.
+    - Pour les catégories thèses/recherche (HAL/OpenAlex), applique un plafond global
+      des articles les plus récents avant embedding.
     """
     articles = journal.get("articles", [])
     stats = {
-        "theses_total": 0,
-        "theses_new": 0,
-        "theses_ignorees_type": 0,
-        "theses_ignorees_plafond": 0,
-        "plafond_theses_avant_embedding": PRETRI_MAX_THESES_AVANT_EMBEDDING,
+        "candidats_total": 0,
+        "retenus": 0,
+        "ignores_type_arxiv": 0,
+        "ignores_plafond": 0,
+        "plafond_avant_embedding": PRETRI_MAX_THESES_AVANT_EMBEDDING,
         "types_arxiv_autorises": sorted(PRETRI_ARXIV_TYPES_AUTORISES),
     }
 
-    theses_candidates: list[dict] = []
+    candidats: list[dict] = []
     for a in articles:
-        if a.get("categorie") != "Thèse sortie":
+        if not est_categorie_these_ou_recherche(a.get("categorie", "")):
             continue
         if a.get("analyse") is not None:
             continue
-        stats["theses_total"] += 1
+        stats["candidats_total"] += 1
 
+        # Legacy arXiv: si le type est présent, on filtre sur "new" uniquement
         announce_type = extraire_type_annonce_arxiv(a)
-        a["pretri_arxiv_announce_type"] = announce_type
+        if announce_type is not None:
+            a["pretri_arxiv_announce_type"] = announce_type
+            if announce_type not in PRETRI_ARXIV_TYPES_AUTORISES:
+                a["pretri_decision"] = "skip_pre_embedding_arxiv_type"
+                a["pretri_reason"] = (
+                    f"Entrée arXiv exclue avant embedding (announce type={announce_type}, "
+                    f"autorisé={','.join(sorted(PRETRI_ARXIV_TYPES_AUTORISES))})"
+                )
+                a["statut"] = "skip_pre_embedding_arxiv_type"
+                stats["ignores_type_arxiv"] += 1
+                continue
 
-        if est_these_arxiv(a) and announce_type not in PRETRI_ARXIV_TYPES_AUTORISES:
-            a["pretri_decision"] = "skip_pre_embedding_arxiv_type"
-            a["pretri_reason"] = (
-                f"Thèse arXiv exclue avant embedding (announce type={announce_type or 'inconnu'}, "
-                f"autorisé={','.join(sorted(PRETRI_ARXIV_TYPES_AUTORISES))})"
-            )
-            a["statut"] = "skip_pre_embedding_arxiv_type"
-            stats["theses_ignorees_type"] += 1
+        candidats.append(a)
+
+    # Plafond global thèses/recherche (les plus récents)
+    candidats.sort(key=lambda x: get_article_date(x), reverse=True)
+    retenus = candidats[:PRETRI_MAX_THESES_AVANT_EMBEDDING]
+    retenus_ids = {a.get("article_id") for a in retenus}
+    stats["retenus"] = len(retenus)
+
+    for a in candidats:
+        if a.get("article_id") in retenus_ids:
+            # Réactiver les anciens skips pretri si désormais retenu
+            if a.get("statut") == "skip_pretri":
+                a["statut"] = "recu"
+                a["pretri_decision"] = None
+                a["pretri_reason"] = None
             continue
-
-        # À ce stade: thèse éligible au pré-embedding (new, ou non-arXiv)
-        stats["theses_new"] += 1
-        theses_candidates.append(a)
-
-    # Plafond de thèses conservées avant embedding (les plus récentes)
-    theses_candidates.sort(key=lambda x: get_article_date(x), reverse=True)
-    for a in theses_candidates[PRETRI_MAX_THESES_AVANT_EMBEDDING:]:
         if a.get("analyse") is not None:
             continue
         a["pretri_decision"] = "skip_pre_embedding_cap"
         a["pretri_reason"] = (
-            f"Thèse exclue avant embedding (plafond {PRETRI_MAX_THESES_AVANT_EMBEDDING} thèses les plus récentes)"
+            f"Exclu avant embedding (plafond {PRETRI_MAX_THESES_AVANT_EMBEDDING} thèses/recherche les plus récentes)"
         )
         a["statut"] = "skip_pre_embedding_cap"
-        stats["theses_ignorees_plafond"] += 1
-
-    # Si une thèse avait été marquée skip_pretri lors d'un run précédent mais devient éligible,
-    # on la remet en flux normal (sans analyse) pour pouvoir l'embeder/sélectionner.
-    ids_eligibles = set()
-    for a in articles:
-        if a.get("categorie") != "Thèse sortie" or a.get("analyse") is not None:
-            continue
-        if str(a.get("statut", "")).startswith("skip_pre_embedding_"):
-            continue
-        # thèse non exclue avant embedding
-        if est_these_arxiv(a):
-            t = a.get("pretri_arxiv_announce_type") or extraire_type_annonce_arxiv(a)
-            if t in PRETRI_ARXIV_TYPES_AUTORISES:
-                ids_eligibles.add(a.get("article_id"))
-        else:
-            ids_eligibles.add(a.get("article_id"))
-    # appliquer le même plafond sur l'ensemble éligible (stabilité)
-    eligibles = [a for a in articles if a.get("article_id") in ids_eligibles]
-    eligibles.sort(key=lambda x: get_article_date(x), reverse=True)
-    ids_eligibles_final = {a.get("article_id") for a in eligibles[:PRETRI_MAX_THESES_AVANT_EMBEDDING]}
-    for a in articles:
-        if a.get("article_id") in ids_eligibles and a.get("article_id") not in ids_eligibles_final and a.get("analyse") is None:
-            a["pretri_decision"] = "skip_pre_embedding_cap"
-            a["pretri_reason"] = (
-                f"Thèse exclue avant embedding (plafond {PRETRI_MAX_THESES_AVANT_EMBEDDING} thèses les plus récentes)"
-            )
-            a["statut"] = "skip_pre_embedding_cap"
-
-    # Réactiver les thèses éligibles qui portaient un ancien skip_pretri (pas pre-embedding)
-    for a in articles:
-        if a.get("categorie") != "Thèse sortie" or a.get("analyse") is not None:
-            continue
-        if a.get("article_id") in ids_eligibles_final and a.get("statut") == "skip_pretri":
-            a["statut"] = "recu" if not a.get("article_id") else a.get("statut", "recu")
-            # sera remis à embedding_ok/recu selon présence embedding plus bas
-            a["statut"] = "recu"
-            a["pretri_decision"] = None
-            a["pretri_reason"] = None
+        stats["ignores_plafond"] += 1
 
     journal["pretri_avant_embedding"] = stats
     return stats
@@ -748,7 +729,7 @@ def appliquer_pretri_selection(
             continue
         aid = a.get("article_id")
         cat = a.get("categorie", "")
-        bucket = "global" if cat == "Les grandes info du jour" else ("info" if cat == "Avancé informatique" else ("these" if cat == "Thèse sortie" else "autre"))
+        bucket = "global" if cat == "Les grandes info du jour" else ("info" if cat == "Avancé informatique" else ("these" if est_categorie_these_ou_recherche(cat) else "autre"))
         a["pretri_bucket"] = bucket
         a["pretri_is_duplicate"] = representants.get(aid) != aid
         a["pretri_representant_id"] = representants.get(aid)
@@ -947,9 +928,9 @@ def extraire_date_locale(entry: dict, fuseau_local: ZoneInfo) -> datetime | None
 
 
 def est_article_exclu(categorie: str, source: str, lien: str, titre: str = "", resume: str = "") -> bool:
-    """Filtre les contenus hors périmètre (ex: thèses bio-informatique/bioRxiv)."""
+    """Filtre les contenus hors périmètre (ex: bioRxiv / contenus non pertinents)."""
     texte_source = f"{source} {lien}".lower()
-    if categorie == "Thèse sortie" and "biorxiv" in texte_source:
+    if categorie in {"Thèse sortie", "Thèses reconnues", "Recherche informatique"} and "biorxiv" in texte_source:
         return True
     return False
 
@@ -1004,6 +985,46 @@ def recuperer_articles_du_jour(
                         resume=resume,
                     )
                 )
+
+    # --- Thèses / recherche (HAL + OpenAlex) via script dédié ---
+    print("\n  [Thèses / Recherche] récupération via script/fetch_theses.py")
+    try:
+        theses = fetch_theses_du_jour(fuseau_str=fuseau_str, fenetre_heures=fenetre_heures)
+    except Exception as e:
+        print(f"  ⚠ Erreur récupération thèses/recherche: {e}")
+        theses = []
+
+    for item in theses:
+        categorie = (item.get("categorie") or "").strip()
+        source_nom = (item.get("source") or "").strip()
+        titre = nettoyer_texte(item.get("titre") or "")
+        lien = (item.get("lien") or "").strip()
+        resume = nettoyer_texte(item.get("resume") or "")
+        date_locale = item.get("date_locale")
+        if isinstance(date_locale, str):
+            date_locale = _parser_date_locale(date_locale)
+
+        if not categorie or not titre or not lien:
+            continue
+        if date_locale is None or date_locale < limite:
+            # garde-fou 24h
+            continue
+        if lien in liens_vus:
+            continue
+        if est_article_exclu(categorie, source_nom, lien, titre, resume):
+            continue
+
+        liens_vus.add(lien)
+        articles_du_jour.append(
+            Article(
+                categorie=categorie,
+                source=source_nom,
+                titre=titre,
+                lien=lien,
+                date_locale=date_locale,
+                resume=resume,
+            )
+        )
 
     print(f"\n  {len(articles_du_jour)} article(s) retenu(s) après filtrage.")
     return articles_du_jour
@@ -1499,16 +1520,16 @@ if __name__ == "__main__":
             exporter_articles_analyses(journal, fuseau_str=FUSEAU)
             sauvegarder_journal(journal, chemin)
 
-        # --- Filtre AVANT embedding (réduit fortement le volume, surtout arXiv) ---
+        # --- Filtre AVANT embedding (réduit fortement le volume thèses/recherche) ---
         stats_preembed = appliquer_filtre_avant_embedding(journal)
-        if stats_preembed.get("theses_total"):
+        if stats_preembed.get("candidats_total"):
             print(
-                "  Filtre pré-embedding thèses: "
-                f"total={stats_preembed['theses_total']} "
-                f"éligibles_new={stats_preembed['theses_new']} "
-                f"ignorées_type={stats_preembed['theses_ignorees_type']} "
-                f"ignorées_plafond={stats_preembed['theses_ignorees_plafond']} "
-                f"(plafond={stats_preembed['plafond_theses_avant_embedding']})"
+                "  Filtre pré-embedding thèses/recherche: "
+                f"total={stats_preembed['candidats_total']} "
+                f"retenus={stats_preembed['retenus']} "
+                f"ignorés_type_arxiv={stats_preembed['ignores_type_arxiv']} "
+                f"ignorés_plafond={stats_preembed['ignores_plafond']} "
+                f"(plafond={stats_preembed['plafond_avant_embedding']})"
             )
             exporter_articles_analyses(journal, fuseau_str=FUSEAU)
             sauvegarder_journal(journal, chemin)

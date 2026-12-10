@@ -1,5 +1,7 @@
 let lastCategorie = null;
 let allArticles = [];
+let currentPage = 1;
+let pageSize = 24;
 
 const FILTER_DEFAULTS = {
     sortBy: "recent",
@@ -40,13 +42,14 @@ function getArxivAnnounceType(article) {
 }
 
 function isBiorxivThesis(article) {
-    if (article?.categorie !== "Thèse sortie") return false;
+    if (!["Thèse sortie", "Thèses reconnues", "Recherche informatique"].includes(article?.categorie)) return false;
     const hay = `${article?.source || ""} ${article?.lien || ""}`.toLowerCase();
     return hay.includes("biorxiv");
 }
 
 function isArxivUpdate(article) {
-    if (article?.categorie !== "Thèse sortie") return false;
+    const cat = article?.categorie;
+    if (!["Thèse sortie", "Thèses reconnues", "Recherche informatique"].includes(cat)) return false;
     const source = (article?.source || "").toLowerCase();
     if (!source.includes("arxiv")) return false;
     const type = getArxivAnnounceType(article);
@@ -83,6 +86,12 @@ function saveFilters(filters) {
     } catch (_) {
         // ignore
     }
+}
+
+function getPageSize() {
+    const raw = document.getElementById("pageSize")?.value || String(pageSize || 24);
+    const n = Number(raw);
+    return [12, 24, 48].includes(n) ? n : 24;
 }
 
 function sortArticles(articles, sortBy) {
@@ -129,11 +138,16 @@ function getVisibleArticles(category, filters) {
 function renderArticles() {
     const cardsDiv = document.getElementById("cards");
     const status = document.getElementById("resultsStatus");
+    const pagination = document.getElementById("pagination");
+    const pageInfo = document.getElementById("pageInfo");
+    const prevBtn = document.getElementById("prevPage");
+    const nextBtn = document.getElementById("nextPage");
     if (!cardsDiv) return;
     cardsDiv.innerHTML = "";
 
     if (!lastCategorie) {
         if (status) status.textContent = "Sélectionne une catégorie pour afficher les articles du jour.";
+        if (pagination) pagination.style.display = "none";
         return;
     }
 
@@ -141,12 +155,27 @@ function renderArticles() {
     saveFilters(filters);
     const visible = getVisibleArticles(lastCategorie, filters);
 
+    pageSize = getPageSize();
+    const totalPages = Math.max(1, Math.ceil(visible.length / pageSize));
+    if (currentPage > totalPages) currentPage = totalPages;
+    if (currentPage < 1) currentPage = 1;
+
+    const start = (currentPage - 1) * pageSize;
+    const pageItems = visible.slice(start, start + pageSize);
+
     if (status) {
         const total = allArticles.filter(a => a.categorie === lastCategorie).length;
-        status.textContent = `${visible.length} article(s) affiché(s) sur ${total} dans "${lastCategorie}".`;
+        const from = visible.length === 0 ? 0 : start + 1;
+        const to = start + pageItems.length;
+        status.textContent = `${from}-${to} sur ${visible.length} article(s) affiché(s) (${total} dans "${lastCategorie}") — page ${currentPage}/${totalPages}.`;
     }
 
-    visible.forEach(element => createCard(element, cardsDiv));
+    pageItems.forEach(element => createCard(element, cardsDiv));
+
+    if (pagination) pagination.style.display = visible.length > 0 ? "flex" : "none";
+    if (pageInfo) pageInfo.textContent = `Page ${currentPage} / ${totalPages}`;
+    if (prevBtn) prevBtn.disabled = currentPage <= 1;
+    if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
 }
 
 function setupFilters() {
@@ -155,8 +184,39 @@ function setupFilters() {
         const el = document.getElementById(id);
         if (!el) continue;
         const eventName = el.tagName === "INPUT" && el.type === "text" ? "input" : "change";
-        el.addEventListener(eventName, () => renderArticles());
+        el.addEventListener(eventName, () => {
+            currentPage = 1;
+            renderArticles();
+        });
     }
+
+    const pageSizeEl = document.getElementById("pageSize");
+    if (pageSizeEl) {
+        const savedPageSize = Number(localStorage.getItem("news_filter_pageSize") || "24");
+        if ([12, 24, 48].includes(savedPageSize)) {
+            pageSizeEl.value = String(savedPageSize);
+            pageSize = savedPageSize;
+        }
+        pageSizeEl.addEventListener("change", () => {
+            pageSize = getPageSize();
+            try { localStorage.setItem("news_filter_pageSize", String(pageSize)); } catch (_) {}
+            currentPage = 1;
+            renderArticles();
+        });
+    }
+
+    const prevBtn = document.getElementById("prevPage");
+    const nextBtn = document.getElementById("nextPage");
+    if (prevBtn) prevBtn.addEventListener("click", () => {
+        if (currentPage > 1) {
+            currentPage -= 1;
+            renderArticles();
+        }
+    });
+    if (nextBtn) nextBtn.addEventListener("click", () => {
+        currentPage += 1;
+        renderArticles();
+    });
 
     // Restore saved values
     try {
@@ -201,11 +261,13 @@ document.addEventListener("DOMContentLoaded", async () => {
         categorie.addEventListener("click", () => {
             if (cat === lastCategorie) {
                 lastCategorie = null;
+                currentPage = 1;
                 renderArticles();
                 return;
             }
 
             lastCategorie = cat;
+            currentPage = 1;
             renderArticles();
         });
 
