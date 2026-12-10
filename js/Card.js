@@ -7,6 +7,8 @@ class Card extends HTMLElement {
         this._showOriginal = false;
         this._translated = null;
         this._translationState = "idle";
+        this._expanded = false;
+        this._cardExpanded = false;
     }
 
     _isThesis(article) {
@@ -20,6 +22,33 @@ class Card extends HTMLElement {
             .replaceAll(">", "&gt;")
             .replaceAll('"', "&quot;")
             .replaceAll("'", "&#39;");
+    }
+
+    _decodeText(value) {
+        if (value === null || value === undefined) return "";
+        let text = String(value);
+        // Décodage des entités HTML mal affichées (ex: &#8230;, &#8217;, &amp;#8230;)
+        for (let i = 0; i < 2; i++) {
+            if (!/[&][#a-zA-Z0-9]+;/.test(text)) break;
+            const ta = document.createElement("textarea");
+            ta.innerHTML = text;
+            const decoded = ta.value;
+            if (decoded === text) break;
+            text = decoded;
+        }
+        return text
+            .replace(/\r\n?/g, "\n")
+            .replace(/[\u00A0\u202F]/g, " ")
+            .replace(/[ \t]+/g, " ")
+            .replace(/\n{3,}/g, "\n\n")
+            .replace(/\s*[…]\s*/g, "…")
+            .replace(/\[\s*…\s*\]/g, "…")
+            .replace(/\s*\.\.\.\s*/g, "…")
+            .trim();
+    }
+
+    _formatDisplayText(value) {
+        return this._escapeHtml(this._decodeText(value));
     }
 
     _buildAnalysisPrompt(article) {
@@ -162,11 +191,19 @@ Retourne exactement ce schéma JSON :
         const level = score === null ? "normal" : (score >= 70 ? "top" : (score >= 40 ? "mid" : "low"));
         const label = score === null ? "" : (score >= 70 ? "À la une" : (score >= 40 ? "À suivre" : "Secondaire"));
         this.dataset.level = level;
+        this.dataset.cardExpanded = this._cardExpanded ? "1" : "0";
 
         const isThesis = this._isThesis(article);
         const showOriginal = !isThesis ? true : this._showOriginal;
         const displayTitle = (isThesis && !showOriginal && this._translated?.titre) ? this._translated.titre : article.titre;
         const displayResume = (isThesis && !showOriginal && this._translated?.resume) ? this._translated.resume : article.resume;
+        const cleanTitle = this._decodeText(displayTitle || "");
+        const cleanResume = this._decodeText(displayResume || "");
+        const isLongTitle = cleanTitle.length > 85;
+        const isLongResume = cleanResume.length > 260 || (cleanResume.match(/\n/g) || []).length >= 4;
+        const showExpandCardBtn = isLongTitle || isLongResume || isThesis;
+        const resumeClass = (isLongResume && !this._expanded && !this._cardExpanded) ? "resume clamped" : "resume expanded";
+        const showResumeToggle = isLongResume && !this._cardExpanded;
 
         const translationStatus = !isThesis ? "" :
             (this._translationState === "loading" ? "Traduction en cours..." :
@@ -174,35 +211,49 @@ Retourne exactement ce schéma JSON :
             (!this._showOriginal && this._translated ? "Traduction FR affichée (termes techniques à préciser via analyse IA)." : "Texte original affiché.")));
 
         const showCopyPrompt = isThesis && (window.APP_FEATURES?.copyThesisPrompt !== false);
-        const announceType = article?.announceType || null;
-        const isArxivUpdate = isThesis && (announceType === "replace" || announceType === "replace-cross");
 
         this.shadowRoot.innerHTML = `
         <style>
-            /* :host cible la balise <news-card> depuis l'intérieur */
+            /* :host = emplacement fixe dans la grille (évite les décalages au hover) */
             :host {
                 display: block;
+                width: 300px;
+                max-width: 100%;
+                min-width: 0;
+                height: 390px;
+                margin: 12px;
+                box-sizing: border-box;
+                position: relative;
+                overflow: visible;
+                z-index: 1;
+            }
+
+            .card {
                 border: 1px solid #e60000ff;
                 border-radius: 8px;
                 padding: 16px;
                 background: white;
-                width: 300px;
-                max-width: 100%;
-                min-width: 0;
-                min-height: 200px;
-                height: fit-content;
-                margin: 12px;
                 box-sizing: border-box;
+                display: flex;
+                flex-direction: column;
+                height: 100%;
+                min-height: 0;
+                overflow: hidden;
+                position: relative;
             }
 
-            :host([data-level="top"]) {
+            :host([data-level="top"]) .card {
                 border-width: 2px;
                 box-shadow: 0 4px 14px rgba(230, 0, 0, 0.15);
                 background: #fffafa;
             }
 
-            :host([data-level="low"]) {
-                opacity: 0.9;
+            :host([data-level="low"]) .card {
+                opacity: 0.96;
+            }
+
+            :host([data-card-expanded="1"]) {
+                z-index: 30;
             }
 
             .meta {
@@ -212,6 +263,22 @@ Retourne exactement ce schéma JSON :
                 flex-wrap: wrap;
                 margin-bottom: 8px;
                 font-size: 12px;
+                flex: 0 0 auto;
+            }
+
+            .meta-main {
+                display: flex;
+                gap: 8px;
+                align-items: center;
+                flex-wrap: wrap;
+                flex: 1 1 auto;
+            }
+
+            .expand-card-btn {
+                margin-left: auto;
+                padding: 4px 8px;
+                font-size: 11px;
+                white-space: nowrap;
             }
 
             .badge {
@@ -234,6 +301,18 @@ Retourne exactement ce schéma JSON :
                 color: #333;
                 margin-top: 0;
                 margin-bottom: 8px;
+                font-size: 18px;
+                line-height: 1.25;
+                display: -webkit-box;
+                -webkit-line-clamp: 3;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+            }
+
+            :host([data-card-expanded="1"]) h2 {
+                display: block;
+                -webkit-line-clamp: unset;
+                overflow: visible;
             }
 
             p {
@@ -246,6 +325,7 @@ Retourne exactement ce schéma JSON :
                 gap: 8px;
                 flex-wrap: wrap;
                 margin: 8px 0;
+                flex: 0 0 auto;
             }
 
             button {
@@ -267,22 +347,110 @@ Retourne exactement ce schéma JSON :
                 font-size: 12px;
                 color: #666;
                 margin: 4px 0 0;
+                flex: 0 0 auto;
+            }
+
+            .resume-wrap {
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                min-height: 0;
+                flex: 1 1 auto;
+                margin-top: 6px;
+            }
+
+            .resume {
+                margin: 0;
+                color: #333;
+                line-height: 1.35;
+                white-space: pre-line;
+            }
+
+            .resume.clamped {
+                display: -webkit-box;
+                -webkit-line-clamp: 6;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+            }
+
+            .resume.expanded {
+                overflow: auto;
+                min-height: 0;
+                padding-right: 4px;
+            }
+
+            .voir-plus {
+                align-self: flex-start;
+                background: #e60000ff;
+                color: #fff;
+                border-color: #e60000ff;
+                font-weight: 600;
+            }
+
+            .voir-plus:hover {
+                background: #c90000;
             }
 
             .source-link {
                 display: inline-block;
-                margin-top: 8px;
+                margin-top: 10px;
                 font-size: 12px;
                 color: #8a0000;
+                flex: 0 0 auto;
+            }
+
+            /* Mode "agrandi" (bouton uniquement) */
+            :host([data-card-expanded="1"]) .card {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: min(420px, calc(100vw - 32px));
+                min-height: 100%;
+                height: auto;
+                max-height: min(80vh, 760px);
+                overflow: auto;
+                box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+                animation: cardOpen 180ms ease-out;
+                transform-origin: top left;
+            }
+
+            :host([data-card-expanded="1"]) .resume.clamped {
+                display: block;
+                -webkit-line-clamp: unset;
+                overflow: visible;
+            }
+
+            @keyframes cardOpen {
+                from {
+                    opacity: 0.92;
+                    transform: translateY(6px) scale(0.985);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0) scale(1);
+                }
+            }
+
+            @media (max-width: 640px) {
+                :host {
+                    width: 100%;
+                    height: 360px;
+                }
+                :host([data-card-expanded="1"]) .card {
+                    width: 100%;
+                    max-height: 75vh;
+                }
             }
         </style>
         <article class="card">
             <div class="meta">
-                ${score !== null ? `<span class="badge label">${label}</span><span class="badge">Score ${score}/100</span>` : `<span class="badge">Non analysé</span>`}
-                ${isThesis ? `<span class="badge">Thèse</span>` : ""}
-                ${isArxivUpdate ? `<span class="badge">Mise à jour arXiv</span>` : ""}
+                <div class="meta-main">
+                    ${score !== null ? `<span class="badge label">${label}</span><span class="badge">Score ${score}/100</span>` : `<span class="badge">Non analysé</span>`}
+                    ${isThesis ? `<span class="badge">Thèse/Recherche</span>` : ""}
+                </div>
+                ${showExpandCardBtn ? `<button type="button" class="expand-card-btn" data-action="toggle-card" aria-pressed="${this._cardExpanded ? "true" : "false"}" aria-label="${this._cardExpanded ? "Réduire la carte" : "Agrandir la carte"}">${this._cardExpanded ? "Réduire" : "Agrandir"}</button>` : ""}
             </div>
-            <h2>${this._escapeHtml(displayTitle || "")}</h2>
+            <h2 title="${this._formatDisplayText(displayTitle || "")}">${this._formatDisplayText(displayTitle || "")}</h2>
             ${isThesis ? `
             <div class="actions">
                 <button type="button" data-action="toggle-lang">${this._showOriginal ? "Voir la traduction" : "Voir l'original"}</button>
@@ -291,8 +459,11 @@ Retourne exactement ce schéma JSON :
             <p class="status">${this._escapeHtml(translationStatus)}</p>
             <p class="status" data-role="copy-status"></p>
             ` : ""}
-            <p>${this._escapeHtml(displayResume || "")}</p>
-            ${article.lien ? `<a class="source-link" href="${this._escapeHtml(article.lien)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}
+            <div class="resume-wrap">
+                <p class="${resumeClass}">${this._formatDisplayText(displayResume || "")}</p>
+                ${showResumeToggle ? `<button type="button" class="voir-plus" data-action="toggle-resume">${this._expanded ? "Voir moins" : "Voir plus"}</button>` : ""}
+            </div>
+            ${article.lien ? `<a class="source-link" href="${this._escapeHtml(this._decodeText(article.lien))}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}
         </article>
         `;
 
@@ -309,6 +480,33 @@ Retourne exactement ce schéma JSON :
         if (copyBtn) {
             copyBtn.addEventListener("click", () => this._copyPrompt());
         }
+
+        const resumeBtn = this.shadowRoot.querySelector('[data-action="toggle-resume"]');
+        if (resumeBtn) {
+            resumeBtn.addEventListener("click", () => {
+                this._expanded = !this._expanded;
+                this._render();
+            });
+        }
+
+        const cardBtn = this.shadowRoot.querySelector('[data-action="toggle-card"]');
+        if (cardBtn) {
+            cardBtn.addEventListener("click", (e) => {
+                e.stopPropagation();
+                this._cardExpanded = !this._cardExpanded;
+                this._render();
+            });
+        }
+
+        const title = this.shadowRoot.querySelector("h2");
+        if (title) {
+            title.style.cursor = showExpandCardBtn ? "pointer" : "default";
+            title.addEventListener("click", () => {
+                if (!showExpandCardBtn) return;
+                this._cardExpanded = !this._cardExpanded;
+                this._render();
+            });
+        }
     }
 
     set data(article) {
@@ -316,6 +514,8 @@ Retourne exactement ce schéma JSON :
         this._showOriginal = false;
         this._translated = null;
         this._translationState = "idle";
+        this._expanded = false;
+        this._cardExpanded = false;
         this._render();
 
         // Par défaut pour les thèses : afficher la traduction

@@ -25,8 +25,8 @@
         <label class="filter-item">
             <span>Trier par</span>
             <select id="sortBy">
+                <option value="score" selected>Score global</option>
                 <option value="recent">Plus récent</option>
-                <option value="score">Score global</option>
                 <option value="impact">Impact actuel</option>
                 <option value="importance">Importance</option>
                 <option value="fiabilite">Fiabilité</option>
@@ -40,10 +40,6 @@
         <label class="filter-check">
             <input id="hideBioinfo" type="checkbox" checked />
             <span>Masquer bio-informatique (bioRxiv)</span>
-        </label>
-        <label class="filter-check">
-            <input id="hideArxivUpdates" type="checkbox" checked />
-            <span>Masquer mises à jour arXiv (replace, legacy)</span>
         </label>
     </div>
     <p id="resultsStatus" class="results-status"></p>

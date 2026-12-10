@@ -4,10 +4,9 @@ let currentPage = 1;
 let pageSize = 24;
 
 const FILTER_DEFAULTS = {
-    sortBy: "recent",
+    sortBy: "score",
     hideNoAnalysis: false,
-    hideBioinfo: true,
-    hideArxivUpdates: true
+    hideBioinfo: true
 };
 
 function scoreArticle(article) {
@@ -35,25 +34,10 @@ function getArticleDate(article) {
     return Number.isFinite(t) ? t : 0;
 }
 
-function getArxivAnnounceType(article) {
-    const text = `${article?.resume || ""} ${article?.titre || ""}`;
-    const match = text.match(/Announce Type:\s*([a-z-]+)/i);
-    return match ? match[1].toLowerCase() : null;
-}
-
 function isBiorxivThesis(article) {
     if (!["Thèse sortie", "Thèses reconnues", "Recherche informatique"].includes(article?.categorie)) return false;
     const hay = `${article?.source || ""} ${article?.lien || ""}`.toLowerCase();
     return hay.includes("biorxiv");
-}
-
-function isArxivUpdate(article) {
-    const cat = article?.categorie;
-    if (!["Thèse sortie", "Thèses reconnues", "Recherche informatique"].includes(cat)) return false;
-    const source = (article?.source || "").toLowerCase();
-    if (!source.includes("arxiv")) return false;
-    const type = getArxivAnnounceType(article);
-    return type === "replace" || type === "replace-cross";
 }
 
 function readFilters() {
@@ -72,8 +56,7 @@ function readFilters() {
         sortBy: document.getElementById("sortBy")?.value || saved.sortBy || FILTER_DEFAULTS.sortBy,
         search: (document.getElementById("searchInput")?.value || "").trim().toLowerCase(),
         hideNoAnalysis: document.getElementById("hideNoAnalysis")?.checked ?? saved.hideNoAnalysis ?? FILTER_DEFAULTS.hideNoAnalysis,
-        hideBioinfo: document.getElementById("hideBioinfo")?.checked ?? saved.hideBioinfo ?? FILTER_DEFAULTS.hideBioinfo,
-        hideArxivUpdates: document.getElementById("hideArxivUpdates")?.checked ?? saved.hideArxivUpdates ?? FILTER_DEFAULTS.hideArxivUpdates
+        hideBioinfo: document.getElementById("hideBioinfo")?.checked ?? saved.hideBioinfo ?? FILTER_DEFAULTS.hideBioinfo
     };
 }
 
@@ -82,7 +65,6 @@ function saveFilters(filters) {
         localStorage.setItem("news_filter_sortBy", filters.sortBy);
         localStorage.setItem("news_filter_hideNoAnalysis", filters.hideNoAnalysis ? "1" : "0");
         localStorage.setItem("news_filter_hideBioinfo", filters.hideBioinfo ? "1" : "0");
-        localStorage.setItem("news_filter_hideArxivUpdates", filters.hideArxivUpdates ? "1" : "0");
     } catch (_) {
         // ignore
     }
@@ -123,14 +105,12 @@ function getVisibleArticles(category, filters) {
         allArticles
             .filter(article => article.categorie === category)
             .filter(article => !filters.hideBioinfo || !isBiorxivThesis(article))
-            .filter(article => !filters.hideArxivUpdates || !isArxivUpdate(article))
             .filter(article => !filters.hideNoAnalysis || article.scoreGlobal !== null)
             .filter(article => {
                 if (!filters.search) return true;
                 const hay = `${article.titre || ""} ${article.resume || ""} ${article.source || ""}`.toLowerCase();
                 return hay.includes(filters.search);
-            })
-            .map(article => ({ ...article, announceType: getArxivAnnounceType(article) })),
+            }),
         filters.sortBy
     );
 }
@@ -179,11 +159,11 @@ function renderArticles() {
 }
 
 function setupFilters() {
-    const controls = ["sortBy", "searchInput", "hideNoAnalysis", "hideBioinfo", "hideArxivUpdates"];
+    const controls = ["sortBy", "searchInput", "hideNoAnalysis", "hideBioinfo"];
     for (const id of controls) {
         const el = document.getElementById(id);
         if (!el) continue;
-        const eventName = el.tagName === "INPUT" && el.type === "text" ? "input" : "change";
+        const eventName = el.tagName === "INPUT" && el.type === "search" ? "input" : "change";
         el.addEventListener(eventName, () => {
             currentPage = 1;
             renderArticles();
@@ -222,7 +202,7 @@ function setupFilters() {
     try {
         const sort = localStorage.getItem("news_filter_sortBy");
         if (sort && document.getElementById("sortBy")) document.getElementById("sortBy").value = sort;
-        for (const key of ["hideNoAnalysis", "hideBioinfo", "hideArxivUpdates"]) {
+        for (const key of ["hideNoAnalysis", "hideBioinfo"]) {
             const raw = localStorage.getItem("news_filter_" + key);
             const el = document.getElementById(key);
             if (raw !== null && el) el.checked = raw === "1";
