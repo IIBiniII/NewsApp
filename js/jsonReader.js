@@ -1,11 +1,15 @@
 async function lireJson() {
+  const prefix = (typeof URL_PREFIX !== "undefined" && URL_PREFIX) ? URL_PREFIX : "../";
+  const analyseUrl = prefix + "data/article_jour_analyse.json";
+  const jourUrl = prefix + "data/articles_jour.json";
+
   const [analyseData, jourData] = await Promise.all([
-    lireSource('../data/article_jour_analyse.json'),
-    lireSource('../data/articles_jour.json')
+    lireSource(analyseUrl),
+    lireSource(jourUrl)
   ]);
 
-  const analyse = normaliserDonnees(analyseData, '../data/article_jour_analyse.json');
-  const jour = normaliserDonnees(jourData, '../data/articles_jour.json');
+  const analyse = normaliserDonnees(analyseData, analyseUrl);
+  const jour = normaliserDonnees(jourData, jourUrl);
 
   // Priorité aux articles du jour (frais), même sans analyse.
   if (jour.articles.length > 0) {
