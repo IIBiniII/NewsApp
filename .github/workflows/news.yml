@@ -40,6 +40,9 @@ jobs:
         timeout-minutes: 5
         env:
           GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          GEMINI_KEY_NEWS: ${{ secrets.GEMINI_KEY_NEWS }}
+          GEMINI_KEY_THESES: ${{ secrets.GEMINI_KEY_THESES }}
+          PIPELINE_SCOPE: ${{ vars.PIPELINE_SCOPE || 'all' }}
           RUN_IA: "${{ vars.RUN_IA || 'true' }}"
           RUN_RSS: "${{ (github.event_name == 'workflow_dispatch' || (github.event.schedule != '10-59/10 6 * * *' && github.event.schedule != '0 7 * * *')) && 'true' || 'false' }}"
         run: python script/fetch_news.py

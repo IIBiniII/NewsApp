@@ -3,7 +3,6 @@ import re
 import time
 from datetime import datetime, timedelta, timezone
 from typing import Any
-from urllib.parse import quote
 
 import requests
 
@@ -63,6 +62,28 @@ def _request_json(url: str, params: dict[str, Any], timeout: int = 30) -> dict[s
     return resp.json()
 
 
+def _normalize_lang_code(value: Any) -> str | None:
+    raw = _clean_text(value).lower()
+    if not raw:
+        return None
+    # HAL/OpenAlex peuvent retourner "en", "fr", "English", etc.
+    aliases = {
+        "english": "en",
+        "eng": "en",
+        "french": "fr",
+        "fra": "fr",
+        "fre": "fr",
+    }
+    code = aliases.get(raw, raw)
+    # HAL peut renvoyer plusieurs langues ("fr en") : on garde la première.
+    code = re.split(r"[\s,;]+", code)[0] if code else code
+    # Garde un code court type ISO 639-1/2 quand possible
+    match = re.match(r"^[a-z]{2,3}(?:[-_][a-z0-9]+)?$", code)
+    if not match:
+        return None
+    return code.split("-")[0].split("_")[0]
+
+
 def _normalize_hal_doc(doc: dict[str, Any], fuseau_local) -> dict[str, Any] | None:
     titre = _clean_text(doc.get("title_s"))
     lien = _clean_text(doc.get("uri_s"))
@@ -84,6 +105,8 @@ def _normalize_hal_doc(doc: dict[str, Any], fuseau_local) -> dict[str, Any] | No
     elif auteurs_txt and not resume:
         resume = f"Auteurs: {auteurs_txt}."
 
+    langue = _normalize_lang_code(doc.get("language_s"))
+
     return {
         "categorie": "Thèses reconnues",
         "source": "HAL (Thèses doctorat informatique)",
@@ -91,6 +114,7 @@ def _normalize_hal_doc(doc: dict[str, Any], fuseau_local) -> dict[str, Any] | No
         "lien": lien,
         "date_locale": dt_local,
         "resume": resume,
+        "langue": langue,
     }
 
 
@@ -114,7 +138,7 @@ def fetch_hal_phd_last_24h(
         ],
         "sort": "submittedDate_s desc",
         "rows": rows,
-        "fl": "title_s,abstract_s,authFullName_s,uri_s,submittedDate_s,defenseDate_s",
+        "fl": "title_s,abstract_s,authFullName_s,uri_s,submittedDate_s,defenseDate_s,language_s",
         "wt": "json",
     }
 
@@ -190,6 +214,8 @@ def _normalize_openalex_work(work: dict[str, Any], fuseau_local) -> dict[str, An
     elif source_name:
         resume = f"Source: {source_name}."
 
+    langue = _normalize_lang_code(work.get("language"))
+
     return {
         "categorie": "Recherche informatique",
         "source": "OpenAlex (Informatique, publié)",
@@ -197,6 +223,7 @@ def _normalize_openalex_work(work: dict[str, Any], fuseau_local) -> dict[str, An
         "lien": lien,
         "date_locale": dt_local,
         "resume": resume,
+        "langue": langue,
     }
 
 

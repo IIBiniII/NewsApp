@@ -27,9 +27,89 @@ from fetch_theses import fetch_theses_du_jour
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-api_key = os.environ.get("GEMINI_KEY")
-if not api_key:
-    raise ValueError("La variable GEMINI_KEY est absente ou vide dans l'environnement")
+
+def _env_bool(name: str, default: bool) -> bool:
+    raw = os.getenv(name)
+    if raw is None:
+        return default
+    return raw.strip().lower() in {"1", "true", "yes", "on"}
+
+
+def _env_csv(name: str, default: list[str]) -> list[str]:
+    raw = os.getenv(name)
+    if raw is None:
+        return list(default)
+    items = [x.strip().lower() for x in raw.split(",") if x.strip()]
+    return items or list(default)
+
+
+def _normaliser_scope(scope: str | None) -> str:
+    val = (scope or "all").strip().lower()
+    if val not in {"all", "news", "theses"}:
+        raise ValueError("PIPELINE_SCOPE/--scope invalide (attendu: all|news|theses)")
+    return val
+
+
+def _arg_scope() -> str | None:
+    args = sys.argv[1:]
+    for i, arg in enumerate(args):
+        if arg.startswith("--scope="):
+            return arg.split("=", 1)[1]
+        if arg == "--scope" and i + 1 < len(args):
+            return args[i + 1]
+    return None
+
+
+PIPELINE_SCOPE = _normaliser_scope(_arg_scope() or os.getenv("PIPELINE_SCOPE", "all"))
+
+# Clés API Gemini (séparation possible news/thèses).
+# Règle: si une clé spécifique manque, fallback sur GEMINI_KEY.
+# Si GEMINI_KEY manque mais qu'une seule clé spécifique est définie, on l'utilise pour les deux.
+GEMINI_KEY_GLOBAL = (os.getenv("GEMINI_KEY") or "").strip()
+GEMINI_KEY_NEWS = (os.getenv("GEMINI_KEY_NEWS") or "").strip() or GEMINI_KEY_GLOBAL
+GEMINI_KEY_THESES = (os.getenv("GEMINI_KEY_THESES") or "").strip() or GEMINI_KEY_GLOBAL
+if not GEMINI_KEY_NEWS and GEMINI_KEY_THESES:
+    GEMINI_KEY_NEWS = GEMINI_KEY_THESES
+if not GEMINI_KEY_THESES and GEMINI_KEY_NEWS:
+    GEMINI_KEY_THESES = GEMINI_KEY_NEWS
+
+
+def get_api_key_for_category(categorie: str) -> str:
+    if est_categorie_these_ou_recherche(categorie):
+        return GEMINI_KEY_THESES
+    return GEMINI_KEY_NEWS
+
+
+def has_required_api_keys_for_scope(scope: str) -> bool:
+    if scope == "news":
+        return bool(GEMINI_KEY_NEWS)
+    if scope == "theses":
+        return bool(GEMINI_KEY_THESES)
+    # all: au moins une clé exploitable (la résolution ci-dessus réplique déjà la clé unique)
+    return bool(GEMINI_KEY_NEWS or GEMINI_KEY_THESES or GEMINI_KEY_GLOBAL)
+
+
+def get_modele_analyse_for_category(categorie: str) -> str:
+    """Modèle LLM associé à la catégorie (news vs thèses/recherche)."""
+    if est_categorie_these_ou_recherche(categorie):
+        return MODELE_ANALYSE_THESES
+    return MODELE_ANALYSE_NEWS
+
+
+def _libelle_cle(cle: str) -> str:
+    """Libellé de journalisation d'une clé API (sans exposer son contenu)."""
+    if not cle:
+        return "absente"
+    if cle == GEMINI_KEY_NEWS and cle == GEMINI_KEY_THESES:
+        return "commune"
+    if cle == GEMINI_KEY_NEWS:
+        return "news"
+    if cle == GEMINI_KEY_THESES:
+        return "thèses"
+    if cle == GEMINI_KEY_GLOBAL:
+        return "globale"
+    return "autre"
+
 
 DATA_PATH = BASE_DIR / "data" / "articles_jour.json"
 ANALYSE_PATH = BASE_DIR / "data" / "article_jour_analyse.json"
@@ -45,7 +125,10 @@ PROMPT_VERSION = 1
 RETENTION_JOURS = 7
 
 MODELE_EMBEDDING = "gemini-embedding-001"
-MODELE_ANALYSE = "gemini-3.5-flash-lite"
+MODELE_ANALYSE = (os.getenv("MODELE_ANALYSE") or "").strip() or "gemini-3.5-flash-lite"
+# Modèles d'analyse séparables par groupe (valeurs par défaut = MODELE_ANALYSE).
+MODELE_ANALYSE_NEWS = (os.getenv("MODELE_ANALYSE_NEWS") or "").strip() or MODELE_ANALYSE
+MODELE_ANALYSE_THESES = (os.getenv("MODELE_ANALYSE_THESES") or "").strip() or MODELE_ANALYSE
 SEUIL_DOUBLON = 0.85
 TAILLE_LOT_ANALYSE = 20
 TAILLE_LOT_EMBEDDING = 100
@@ -63,6 +146,26 @@ PRETRI_MAX_THESES_TOKENS = int(os.getenv("PRETRI_MAX_THESES_TOKENS", "2500"))
 PRETRI_ARXIV_TYPES_AUTORISES = {"new"}
 # Filtre AVANT embedding (thèses arXiv) : limite le volume envoyé au calcul d'embeddings.
 PRETRI_MAX_THESES_AVANT_EMBEDDING = int(os.getenv("PRETRI_MAX_THESES_AVANT_EMBEDDING", "200"))
+
+# Plafonds de fiches LLM par catégorie de thèses/recherche (le cap global reste PRETRI_MAX_THESES).
+PRETRI_CAP_THESES_PAR_CATEGORIE = {
+    "Thèses reconnues": int(os.getenv("PRETRI_MAX_THESES_HAL", "4")),
+    "Recherche informatique": int(os.getenv("PRETRI_MAX_THESES_RECHERCHE", "2")),
+}
+
+# Filtre langue (THÈSES/RECHERCHE uniquement, avant embedding/pré-tri)
+THESES_LANG_ALLOWED = set(_env_csv("THESES_LANG_ALLOWED", ["fr", "en"]))
+THESES_LANG_UNKNOWN_POLICY = (os.getenv("THESES_LANG_UNKNOWN_POLICY", "exclude").strip().lower() or "exclude")
+if THESES_LANG_UNKNOWN_POLICY not in {"exclude", "keep"}:
+    THESES_LANG_UNKNOWN_POLICY = "exclude"
+
+# Texte utilisé pour les embeddings (économie de tokens sur les thèses)
+THESES_EMBEDDING_TEXT_MODE = (os.getenv("THESES_EMBEDDING_TEXT_MODE", "title").strip().lower() or "title")
+if THESES_EMBEDDING_TEXT_MODE not in {"title", "title_resume"}:
+    THESES_EMBEDDING_TEXT_MODE = "title"
+NEWS_EMBEDDING_TEXT_MODE = (os.getenv("NEWS_EMBEDDING_TEXT_MODE", "title_resume").strip().lower() or "title_resume")
+if NEWS_EMBEDDING_TEXT_MODE not in {"title", "title_resume"}:
+    NEWS_EMBEDDING_TEXT_MODE = "title_resume"
 
 THEMES_PRETRI: dict[str, list[str]] = {
     "Avancé informatique": [
@@ -90,8 +193,8 @@ THEMES_PRETRI: dict[str, list[str]] = {
     ],
 }
 
-RSS = os.getenv("RUN_RSS", "true").strip().lower() in {"1", "true", "yes", "on"}
-IA = os.getenv("RUN_IA", "true").strip().lower() in {"1", "true", "yes", "on"}
+RSS = _env_bool("RUN_RSS", True)
+IA = _env_bool("RUN_IA", True)
 
 FLUX_PAR_CATEGORIE: dict[str, list[str]] = {
     "Avancé informatique": [
@@ -127,6 +230,7 @@ class Article:
     date_locale: datetime | None
     resume: str
     article_id: str = ""
+    langue: str | None = None
 
 
 class ArticleResume(BaseModel):
@@ -405,11 +509,68 @@ def similarite_cosinus(v1: list[float], v2: list[float]) -> float:
     return float(np.dot(a, b) / denom)
 
 
-def construire_texte_embedding(article: Article) -> str:
-    # Combine titre et résumé pour éviter les chaînes vides et améliorer la précision
-    if article.resume:
-        return f"{article.titre}. {article.resume[:400]}"
-    return article.titre
+def construire_texte_embedding(article: Article | dict) -> str:
+    """Construit le texte envoyé à l'embedding.
+
+    - Thèses/recherche: titre seul par défaut (économie de tokens).
+    - News: titre + début de résumé (comportement historique).
+    """
+    if isinstance(article, dict):
+        categorie = str(article.get("categorie") or "")
+        titre = str(article.get("titre") or "").strip()
+        resume = str(article.get("resume") or "").strip()
+    else:
+        categorie = article.categorie
+        titre = (article.titre or "").strip()
+        resume = (article.resume or "").strip()
+
+    if est_categorie_these_ou_recherche(categorie):
+        if THESES_EMBEDDING_TEXT_MODE == "title_resume" and resume:
+            return f"{titre}. {resume[:250]}" if titre else resume[:250]
+        # Mode "title" (défaut): fallback minimal si titre vide
+        return titre or resume[:140]
+
+    # News
+    if NEWS_EMBEDDING_TEXT_MODE == "title":
+        return titre or resume[:200]
+    if resume:
+        return f"{titre}. {resume[:400]}" if titre else resume[:400]
+    return titre
+
+
+def _normaliser_langue_article(value: str | None) -> str | None:
+    if not value:
+        return None
+    raw = str(value).strip().lower()
+    if not raw:
+        return None
+    aliases = {"english": "en", "eng": "en", "french": "fr", "fra": "fr", "fre": "fr"}
+    code = aliases.get(raw, raw)
+    m = re.match(r"^[a-z]{2,3}(?:[-_][a-z0-9]+)?$", code)
+    if not m:
+        return None
+    return code.split("-")[0].split("_")[0]
+
+
+def langue_autorisee_pour_these(article: Article | dict) -> tuple[bool, str | None, str]:
+    """Retourne (autorisé, langue_norm, raison).
+
+    Le filtre ne s'applique qu'aux catégories HAL/OpenAlex (`Thèses reconnues`,
+    `Recherche informatique`) ; les news et le legacy `Thèse sortie` ne sont pas filtrés.
+    """
+    cat = article.get("categorie") if isinstance(article, dict) else article.categorie
+    if cat not in {"Thèses reconnues", "Recherche informatique"}:
+        return True, None, ""
+
+    raw_lang = article.get("langue") if isinstance(article, dict) else getattr(article, "langue", None)
+    lang = _normaliser_langue_article(raw_lang)
+    if lang in THESES_LANG_ALLOWED:
+        return True, lang, ""
+    if lang is None:
+        if THESES_LANG_UNKNOWN_POLICY == "keep":
+            return True, None, ""
+        return False, None, "Langue inconnue (thèse/recherche) exclue avant embedding"
+    return False, lang, f"Langue non autorisée pour thèse/recherche ({lang})"
 
 
 def estimer_tokens_texte(texte: str | None) -> int:
@@ -463,6 +624,7 @@ def enrichir_articles_tokens(journal: dict) -> int:
             date_locale=_parser_date_locale(entree.get("date_locale")),
             resume=entree.get("resume", ""),
             article_id=entree.get("article_id", ""),
+            langue=entree.get("langue"),
         )
         tokens = calculer_tokens_article(art)
         changed = False
@@ -484,14 +646,17 @@ def _slug_theme(texte: str) -> str:
     return base or "theme"
 
 
-def charger_embeddings_themes(modele_embedding) -> dict[str, np.ndarray]:
-    """Calcule (ou récupère du cache disque) les embeddings des thèmes de pré-tri."""
+def charger_embeddings_themes() -> dict[str, np.ndarray]:
+    """Calcule (ou récupère du cache disque) les embeddings des thèmes de pré-tri.
+
+    Chaque catégorie utilise la clé API qui lui est associée (news vs thèses).
+    """
     cache_path = EMBEDDINGS_DIR / f"themes_{MODELE_EMBEDDING.replace('/', '_')}.npz"
-    attendu: dict[str, str] = {}
+    attendu: dict[str, tuple[str, str]] = {}
     for categorie, themes in THEMES_PRETRI.items():
         for idx, theme in enumerate(themes):
             cle = f"{_normaliser_texte(categorie)[:20]}__{idx}__{_slug_theme(theme)}"
-            attendu[cle] = theme
+            attendu[cle] = (categorie, theme)
 
     embeddings = charger_embeddings(cache_path)
     manquants = {k: v for k, v in attendu.items() if k not in embeddings}
@@ -499,11 +664,31 @@ def charger_embeddings_themes(modele_embedding) -> dict[str, np.ndarray]:
         return {k: embeddings[k] for k in attendu if k in embeddings}
 
     print(f"→ Calcul de {len(manquants)} embedding(s) de thème(s) (pré-tri)...")
-    cles = list(manquants.keys())
-    textes = [manquants[k] for k in cles]
-    vecteurs = appeler_avec_reessai(modele_embedding.embed_documents, textes)
-    for cle, vecteur in zip(cles, vecteurs):
-        embeddings[cle] = np.asarray(vecteur, dtype=np.float32)
+
+    par_cle: dict[str, list[tuple[str, str]]] = {}
+    for cle_theme, (categorie, theme) in manquants.items():
+        par_cle.setdefault(get_api_key_for_category(categorie), []).append((cle_theme, theme))
+
+    for cle, elements in par_cle.items():
+        if not cle:
+            categories = ", ".join(sorted({attendu[k][0] for k, _ in elements}))
+            raise RuntimeError(
+                "Aucune clé API Gemini disponible pour les embeddings de thèmes "
+                f"(catégories: {categories}). "
+                "Définir GEMINI_KEY_NEWS, GEMINI_KEY_THESES ou GEMINI_KEY."
+            )
+        modele = GoogleGenerativeAIEmbeddings(
+            model=MODELE_EMBEDDING,
+            api_key=cle,
+            output_dimensionality=768,
+        )
+        cles = [k for k, _ in elements]
+        textes = [t for _, t in elements]
+        print(f"  Clé {_libelle_cle(cle)} : {len(textes)} thème(s).")
+        vecteurs = appeler_avec_reessai(modele.embed_documents, textes)
+        for cle_theme, vecteur in zip(cles, vecteurs):
+            embeddings[cle_theme] = np.asarray(vecteur, dtype=np.float32)
+
     sauvegarder_embeddings(cache_path, embeddings)
     return {k: embeddings[k] for k in attendu if k in embeddings}
 
@@ -597,27 +782,50 @@ def choisir_representant_cluster(ids_cluster: list[str], articles_par_id: dict[s
 def appliquer_filtre_avant_embedding(journal: dict) -> dict:
     """Filtre déterministe AVANT embeddings pour réduire le volume des thèses/recherche.
 
+    - Filtre langue (thèses/recherche uniquement, FR/EN par défaut).
     - Pour les thèses arXiv (legacy), conserve seulement les types autorisés.
-    - Pour les catégories thèses/recherche (HAL/OpenAlex), applique un plafond global
-      des articles les plus récents avant embedding.
+    - Plafond global des articles thèses/recherche les plus récents avant embedding.
     """
     articles = journal.get("articles", [])
     stats = {
         "candidats_total": 0,
         "retenus": 0,
+        "ignores_langue": 0,
         "ignores_type_arxiv": 0,
         "ignores_plafond": 0,
         "plafond_avant_embedding": PRETRI_MAX_THESES_AVANT_EMBEDDING,
         "types_arxiv_autorises": sorted(PRETRI_ARXIV_TYPES_AUTORISES),
+        "langues_autorisees": sorted(THESES_LANG_ALLOWED),
+        "langue_inconnue": THESES_LANG_UNKNOWN_POLICY,
     }
 
     candidats: list[dict] = []
     for a in articles:
         if not est_categorie_these_ou_recherche(a.get("categorie", "")):
             continue
+        if not article_dans_scope(a.get("categorie", "")):
+            # Hors scope (ex: run news) : ne pas marquer ni plafonner ces articles.
+            continue
         if a.get("analyse") is not None:
             continue
         stats["candidats_total"] += 1
+
+        # Réinitialiser un éventuel skip d'un run précédent : le filtre est recalculé
+        # à chaque run (la langue ou les plafonds peuvent avoir changé).
+        if str(a.get("statut", "")).startswith("skip_pre_embedding_"):
+            a["statut"] = "recu"
+            a["pretri_decision"] = None
+            a["pretri_reason"] = None
+
+        # Langue (thèses/recherche uniquement)
+        ok_lang, lang_norm, raison_lang = langue_autorisee_pour_these(a)
+        a["langue_detectee"] = lang_norm or a.get("langue")
+        if not ok_lang:
+            a["pretri_decision"] = "skip_lang"
+            a["pretri_reason"] = raison_lang
+            a["statut"] = "skip_pre_embedding_lang"
+            stats["ignores_langue"] += 1
+            continue
 
         # Legacy arXiv: si le type est présent, on filtre sur "new" uniquement
         announce_type = extraire_type_annonce_arxiv(a)
@@ -708,6 +916,7 @@ def appliquer_pretri_selection(
         "these": budget_theses,
     }
     compte_bucket = {"info": 0, "global": 0, "these": 0}
+    compte_categorie_these: dict[str, int] = {cat: 0 for cat in PRETRI_CAP_THESES_PAR_CATEGORIE}
 
     # Réinitialiser décisions des articles non analysés
     for a in articles:
@@ -733,6 +942,12 @@ def appliquer_pretri_selection(
         a["pretri_bucket"] = bucket
         a["pretri_is_duplicate"] = representants.get(aid) != aid
         a["pretri_representant_id"] = representants.get(aid)
+
+        # Hors scope du run (ex: scope=news -> thèses/recherche non traitées)
+        if not article_dans_scope(cat):
+            a["pretri_decision"] = "hors_scope"
+            a["pretri_reason"] = f"Hors scope du run ({PIPELINE_SCOPE})"
+            continue
 
         # Règles dures
         if str(a.get("statut", "")).startswith("skip_pre_embedding_"):
@@ -785,12 +1000,22 @@ def appliquer_pretri_selection(
             a["statut"] = "skip_pretri"
             continue
 
-        # Cap spécifique thèses
-        if bucket == "these" and compte_bucket["these"] >= PRETRI_MAX_THESES:
-            a["pretri_decision"] = "skip_budget"
-            a["pretri_reason"] = f"Plafond thèses atteint ({PRETRI_MAX_THESES} articles max)"
-            a["statut"] = "skip_pretri"
-            continue
+        # Cap spécifique thèses (global + par catégorie de source)
+        if bucket == "these":
+            cat_article = a.get("categorie", "")
+            cap_cat = PRETRI_CAP_THESES_PAR_CATEGORIE.get(cat_article)
+            if compte_bucket["these"] >= PRETRI_MAX_THESES:
+                a["pretri_decision"] = "skip_budget"
+                a["pretri_reason"] = f"Plafond thèses atteint ({PRETRI_MAX_THESES} articles max)"
+                a["statut"] = "skip_pretri"
+                continue
+            if cap_cat is not None and compte_categorie_these.get(cat_article, 0) >= cap_cat:
+                a["pretri_decision"] = "skip_budget"
+                a["pretri_reason"] = (
+                    f"Plafond {cat_article} atteint ({cap_cat} fiches max)"
+                )
+                a["statut"] = "skip_pretri"
+                continue
 
         if cout > budgets_restants[bucket]:
             a["pretri_decision"] = "skip_budget"
@@ -804,6 +1029,9 @@ def appliquer_pretri_selection(
         a["statut"] = "a_analyser"
         budgets_restants[bucket] -= cout
         compte_bucket[bucket] += 1
+        cat_article = a.get("categorie", "")
+        if cat_article in compte_categorie_these:
+            compte_categorie_these[cat_article] += 1
 
     resume = {
         "budget_total_tokens_est": total_budget,
@@ -814,6 +1042,8 @@ def appliquer_pretri_selection(
         },
         "budgets_restants": budgets_restants,
         "selectionnes": compte_bucket,
+        "selectionnes_par_categorie_these": compte_categorie_these,
+        "caps_categorie_these": dict(PRETRI_CAP_THESES_PAR_CATEGORIE),
         "skips": {},
     }
     for a in articles:
@@ -850,32 +1080,58 @@ def completer_embeddings(
     chemin: Path,
     taille_lot: int = TAILLE_LOT_EMBEDDING,
 ) -> int:
-    """Calcule uniquement les embeddings manquants, lot par lot, avec sauvegarde."""
+    """Calcule uniquement les embeddings manquants, lot par lot, avec sauvegarde.
+
+    Les articles sont regroupés par clé API (news vs thèses) afin de respecter
+    la séparation des quotas et des clés.
+    """
     manquants = [a for a in articles if a.article_id and a.article_id not in embeddings]
     if not manquants:
         print(f"  Embeddings déjà en cache : {len(embeddings)} vecteur(s) disponible(s).")
         return 0
 
+    lots_par_cle: dict[str, list[Article]] = {}
+    for article in manquants:
+        cle = get_api_key_for_category(article.categorie)
+        lots_par_cle.setdefault(cle, []).append(article)
+
     print(
         f"→ Calcul de {len(manquants)} embedding(s) manquant(s) "
         f"(taille de lot : {taille_lot})..."
     )
-    embeddings_model = GoogleGenerativeAIEmbeddings(
-        model=MODELE_EMBEDDING,
-        api_key=api_key,
-        output_dimensionality=768,
-    )
 
     total = 0
-    for debut in range(0, len(manquants), taille_lot):
-        lot = manquants[debut:debut + taille_lot]
-        textes = [construire_texte_embedding(a) for a in lot]
-        vecteurs = appeler_avec_reessai(embeddings_model.embed_documents, textes)
-        for article, vecteur in zip(lot, vecteurs):
-            embeddings[article.article_id] = np.asarray(vecteur, dtype=np.float32)
-        total += len(vecteurs)
-        sauvegarder_embeddings(chemin, embeddings)
-        print(f"  {total}/{len(manquants)} embedding(s) généré(s) et sauvegardé(s).")
+    for cle, articles_cle in lots_par_cle.items():
+        if not cle:
+            categories = ", ".join(sorted({a.categorie for a in articles_cle}))
+            raise RuntimeError(
+                "Aucune clé API Gemini disponible pour les embeddings "
+                f"(catégories: {categories}). "
+                "Définir GEMINI_KEY_NEWS, GEMINI_KEY_THESES ou GEMINI_KEY."
+            )
+        print(
+            f"  Clé {_libelle_cle(cle)} : {len(articles_cle)} embedding(s) à calculer."
+        )
+        embeddings_model = GoogleGenerativeAIEmbeddings(
+            model=MODELE_EMBEDDING,
+            api_key=cle,
+            output_dimensionality=768,
+        )
+
+        total_cle = 0
+        for debut in range(0, len(articles_cle), taille_lot):
+            lot = articles_cle[debut:debut + taille_lot]
+            textes = [construire_texte_embedding(a) for a in lot]
+            vecteurs = appeler_avec_reessai(embeddings_model.embed_documents, textes)
+            for article, vecteur in zip(lot, vecteurs):
+                embeddings[article.article_id] = np.asarray(vecteur, dtype=np.float32)
+            total_cle += len(vecteurs)
+            total += len(vecteurs)
+            sauvegarder_embeddings(chemin, embeddings)
+            print(
+                f"  [{_libelle_cle(cle)}] {total_cle}/{len(articles_cle)} "
+                "embedding(s) généré(s) et sauvegardé(s)."
+            )
 
     return total
 
@@ -935,10 +1191,20 @@ def est_article_exclu(categorie: str, source: str, lien: str, titre: str = "", r
     return False
 
 
+def article_dans_scope(categorie: str, scope: str | None = None) -> bool:
+    scope = _normaliser_scope(scope or PIPELINE_SCOPE)
+    if scope == "all":
+        return True
+    is_these = est_categorie_these_ou_recherche(categorie)
+    return is_these if scope == "theses" else (not is_these)
+
+
 def recuperer_articles_du_jour(
     fuseau_str: str = "Europe/Paris",
     fenetre_heures: float = 24.0,
+    scope: str | None = None,
 ) -> list[Article]:
+    scope = _normaliser_scope(scope or PIPELINE_SCOPE)
     fuseau_local = ZoneInfo(fuseau_str)
     limite = datetime.now(fuseau_local) - timedelta(hours=fenetre_heures)
     articles_du_jour: list[Article] = []
@@ -946,110 +1212,96 @@ def recuperer_articles_du_jour(
 
     print(
         f"→ Récupération des articles publiés dans les dernières "
-        f"{fenetre_heures:.0f} h ({fuseau_str})..."
+        f"{fenetre_heures:.0f} h ({fuseau_str})... [scope={scope}]"
     )
 
-    for categorie, urls in FLUX_PAR_CATEGORIE.items():
-        print(f"\n  [{categorie}] {len(urls)} flux")
-        for url in urls:
-            print(f"    → {url}")
-            flux = feedparser.parse(
-                url,
-                agent="NewsApp/1.0 (+https://localhost)",
-            )
-            source_nom = flux.feed.get("title", url).strip()
-
-            for entry in flux.entries:
-                date_locale = extraire_date_locale(entry, fuseau_local)
-                if date_locale is None or date_locale < limite:
-                    continue
-
-                lien = (entry.get("link") or "").strip()
-                if lien and lien in liens_vus:
-                    continue
-                if lien:
-                    liens_vus.add(lien)
-
-                titre = nettoyer_texte(entry.get("title", "Sans titre"))
-                resume = nettoyer_texte(entry.get("summary") or entry.get("description") or "")
-                if est_article_exclu(categorie, source_nom, lien, titre, resume):
-                    continue
-
-                articles_du_jour.append(
-                    Article(
-                        categorie=categorie,
-                        source=source_nom,
-                        titre=titre,
-                        lien=lien,
-                        date_locale=date_locale,
-                        resume=resume,
-                    )
+    if scope in {"all", "news"}:
+        for categorie, urls in FLUX_PAR_CATEGORIE.items():
+            print(f"\n  [{categorie}] {len(urls)} flux")
+            for url in urls:
+                print(f"    → {url}")
+                flux = feedparser.parse(
+                    url,
+                    agent="NewsApp/1.0 (+https://localhost)",
                 )
+                source_nom = flux.feed.get("title", url).strip()
+
+                for entry in flux.entries:
+                    date_locale = extraire_date_locale(entry, fuseau_local)
+                    if date_locale is None or date_locale < limite:
+                        continue
+
+                    lien = (entry.get("link") or "").strip()
+                    if lien and lien in liens_vus:
+                        continue
+                    if lien:
+                        liens_vus.add(lien)
+
+                    titre = nettoyer_texte(entry.get("title", "Sans titre"))
+                    resume = nettoyer_texte(entry.get("summary") or entry.get("description") or "")
+                    if est_article_exclu(categorie, source_nom, lien, titre, resume):
+                        continue
+
+                    articles_du_jour.append(
+                        Article(
+                            categorie=categorie,
+                            source=source_nom,
+                            titre=titre,
+                            lien=lien,
+                            date_locale=date_locale,
+                            resume=resume,
+                        )
+                    )
+    else:
+        print("  (RSS news ignorées: scope=theses)")
 
     # --- Thèses / recherche (HAL + OpenAlex) via script dédié ---
-    print("\n  [Thèses / Recherche] récupération via script/fetch_theses.py")
-    try:
-        theses = fetch_theses_du_jour(fuseau_str=fuseau_str, fenetre_heures=fenetre_heures)
-    except Exception as e:
-        print(f"  ⚠ Erreur récupération thèses/recherche: {e}")
-        theses = []
+    if scope in {"all", "theses"}:
+        print("\n  [Thèses / Recherche] récupération via script/fetch_theses.py")
+        try:
+            theses = fetch_theses_du_jour(fuseau_str=fuseau_str, fenetre_heures=fenetre_heures)
+        except Exception as e:
+            print(f"  ⚠ Erreur récupération thèses/recherche: {e}")
+            theses = []
 
-    for item in theses:
-        categorie = (item.get("categorie") or "").strip()
-        source_nom = (item.get("source") or "").strip()
-        titre = nettoyer_texte(item.get("titre") or "")
-        lien = (item.get("lien") or "").strip()
-        resume = nettoyer_texte(item.get("resume") or "")
-        date_locale = item.get("date_locale")
-        if isinstance(date_locale, str):
-            date_locale = _parser_date_locale(date_locale)
+        for item in theses:
+            categorie = (item.get("categorie") or "").strip()
+            source_nom = (item.get("source") or "").strip()
+            titre = nettoyer_texte(item.get("titre") or "")
+            lien = (item.get("lien") or "").strip()
+            resume = nettoyer_texte(item.get("resume") or "")
+            langue = (item.get("langue") or "").strip().lower() or None
+            date_locale = item.get("date_locale")
+            if isinstance(date_locale, str):
+                date_locale = _parser_date_locale(date_locale)
 
-        if not categorie or not titre or not lien:
-            continue
-        if date_locale is None or date_locale < limite:
-            # garde-fou 24h
-            continue
-        if lien in liens_vus:
-            continue
-        if est_article_exclu(categorie, source_nom, lien, titre, resume):
-            continue
+            if not categorie or not titre or not lien:
+                continue
+            if date_locale is None or date_locale < limite:
+                # garde-fou 24h
+                continue
+            if lien in liens_vus:
+                continue
+            if est_article_exclu(categorie, source_nom, lien, titre, resume):
+                continue
 
-        liens_vus.add(lien)
-        articles_du_jour.append(
-            Article(
-                categorie=categorie,
-                source=source_nom,
-                titre=titre,
-                lien=lien,
-                date_locale=date_locale,
-                resume=resume,
+            liens_vus.add(lien)
+            articles_du_jour.append(
+                Article(
+                    categorie=categorie,
+                    source=source_nom,
+                    titre=titre,
+                    lien=lien,
+                    date_locale=date_locale,
+                    resume=resume,
+                    langue=langue,
+                )
             )
-        )
+    else:
+        print("  (Thèses/recherche ignorées: scope=news)")
 
     print(f"\n  {len(articles_du_jour)} article(s) retenu(s) après filtrage.")
     return articles_du_jour
-
-
-def afficher_articles_du_jour(articles: list[Article], fuseau_str: str = "Europe/Paris") -> None:
-    aujourd_hui = datetime.now(ZoneInfo(fuseau_str)).strftime("%d/%m/%Y")
-    print(f"=== Articles du jour ({aujourd_hui}) : {len(articles)} trouvé(s) ===\n")
-
-    for categorie in FLUX_PAR_CATEGORIE:
-        items_cat = [a for a in articles if a.categorie == categorie]
-        print(f"## {categorie} ({len(items_cat)})")
-        if not items_cat:
-            print("  Aucun article publié aujourd'hui pour le moment.\n")
-            continue
-
-        for art in items_cat:
-            heure = art.date_locale.strftime("%H:%M") if art.date_locale else "--:--"
-            print(f"  - [{heure}] ({art.source}) {art.titre}")
-            if art.lien:
-                print(f"    Lien : {art.lien}")
-            if art.resume:
-                extrait = art.resume[:220] + ("..." if len(art.resume) > 220 else "")
-                print(f"    Résumé : {extrait}")
-        print()
 
 
 # ---------------------------------------------------------------------------
@@ -1203,11 +1455,15 @@ def journal_vide(date_jour: str, fuseau_str: str) -> dict:
         "maj_le": maintenant,
         "modeles": {
             "embedding": MODELE_EMBEDDING,
+            "embedding_texte": f"theses={THESES_EMBEDDING_TEXT_MODE};news={NEWS_EMBEDDING_TEXT_MODE}",
             "analyse": MODELE_ANALYSE,
+            "analyse_news": MODELE_ANALYSE_NEWS,
+            "analyse_theses": MODELE_ANALYSE_THESES,
             "version_prompt": PROMPT_VERSION,
         },
         "articles": [],
         "paires": [],
+        "scopes_traites": [],
         "quota": {"bloque_jusqua": None, "derniere_erreur": None},
         "actions": [],
     }
@@ -1299,6 +1555,10 @@ def fusionner_articles_journal(journal: dict, nouveaux: list[Article]) -> int:
 
     for art in nouveaux:
         if art.lien and art.lien in liens:
+            existant = liens[art.lien]
+            # Complète la langue si elle arrive plus tard (sans écraser une valeur existante utile)
+            if not existant.get("langue") and art.langue:
+                existant["langue"] = art.langue
             continue
 
         entree = {
@@ -1309,6 +1569,7 @@ def fusionner_articles_journal(journal: dict, nouveaux: list[Article]) -> int:
             "lien": art.lien,
             "date_locale": _serialiser_valeur(art.date_locale),
             "resume": art.resume,
+            "langue": art.langue,
             "statut": "recu",
             "analyse": None,
             "tentatives": 0,
@@ -1332,6 +1593,7 @@ def articles_depuis_journal(journal: dict) -> list[Article]:
             date_locale=_parser_date_locale(article.get("date_locale")),
             resume=article.get("resume", ""),
             article_id=article["article_id"],
+            langue=article.get("langue"),
         )
         for article in journal["articles"]
     ]
@@ -1403,6 +1665,8 @@ def exporter_articles_analyses(
                 "lien": article.get("lien", ""),
                 "date_locale": article.get("date_locale"),
                 "resume": article.get("resume", ""),
+                "langue": article.get("langue"),
+                "langue_detectee": article.get("langue_detectee"),
                 "analyse": article.get("analyse"),
                 "statut_traitement": article.get("statut"),
                 "tokens_est_titre_resume": article.get("tokens_est_titre_resume"),
@@ -1452,6 +1716,10 @@ def exporter_articles_analyses(
 if __name__ == "__main__":
     FUSEAU = "Europe/Paris"
     print("=== DÉMARRAGE ===")
+    print(
+        f"  Scope : {PIPELINE_SCOPE} | clés : news={_libelle_cle(GEMINI_KEY_NEWS)} "
+        f"thèses={_libelle_cle(GEMINI_KEY_THESES)}"
+    )
 
     verrou = acquerir_verrou()
     if verrou is None:
@@ -1500,8 +1768,10 @@ if __name__ == "__main__":
         sys.exit(0)
 
     if journal.get("statut") == "termine" and not RSS and ANALYSE_PATH.exists():
-        print("  Journée déjà terminée : rien à faire.")
-        sys.exit(0)
+        scopes_traites = set(journal.get("scopes_traites") or [])
+        if PIPELINE_SCOPE in scopes_traites or "all" in scopes_traites:
+            print("  Journée déjà terminée pour ce scope : rien à faire.")
+            sys.exit(0)
 
     articles = articles_depuis_journal(journal)
 
@@ -1509,6 +1779,14 @@ if __name__ == "__main__":
         print("\nAnalyse IA désactivée (RUN_IA=false).")
         sauvegarder_journal(journal, chemin)
         sys.exit(0)
+
+    if not has_required_api_keys_for_scope(PIPELINE_SCOPE):
+        print(
+            "\n⚠ Aucune clé API Gemini disponible pour l'analyse IA "
+            f"(scope={PIPELINE_SCOPE}). Définir GEMINI_KEY_NEWS, "
+            "GEMINI_KEY_THESES ou GEMINI_KEY."
+        )
+        sys.exit(1)
 
     print("\n=== ÉTAPE : ANALYSE IA ===")
 
@@ -1540,27 +1818,46 @@ if __name__ == "__main__":
         paires_tuple: list[tuple[str, str, float]] = []
         if len(articles) >= 1:
             print("\n=== ÉTAPE : EMBEDDINGS / DOUBLONS / PRÉ-TRI THÈMES ===")
-            modele_embedding_change = (
-                (journal.get("modeles") or {}).get("embedding") != MODELE_EMBEDDING
+            version_texte_embedding = (
+                f"theses={THESES_EMBEDDING_TEXT_MODE};news={NEWS_EMBEDDING_TEXT_MODE}"
             )
-            if modele_embedding_change:
-                print(
-                    "  Modèle d'embedding modifié : embeddings et analyses invalidés."
-                )
+            modeles_journal = journal.setdefault("modeles", {})
+            modele_embedding_change = modeles_journal.get("embedding") != MODELE_EMBEDDING
+            texte_embedding_change = (
+                modeles_journal.get("embedding_texte") != version_texte_embedding
+            )
+            if modele_embedding_change or texte_embedding_change:
+                if modele_embedding_change:
+                    print(
+                        "  Modèle d'embedding modifié : embeddings et analyses invalidés."
+                    )
+                else:
+                    print(
+                        "  Mode de texte d'embedding modifié : cache embeddings invalidé "
+                        f"({version_texte_embedding})."
+                    )
                 embeddings = {}
-                for article in journal["articles"]:
-                    if article.get("analyse") is not None:
-                        article["analyse"] = None
-                    if article.get("statut") == "analyse_ok":
-                        article["statut"] = "embedding_ok"
-                journal.setdefault("modeles", {})["embedding"] = MODELE_EMBEDDING
+                if modele_embedding_change:
+                    for article in journal["articles"]:
+                        if article.get("analyse") is not None:
+                            article["analyse"] = None
+                        if article.get("statut") == "analyse_ok":
+                            article["statut"] = "embedding_ok"
+                modeles_journal["embedding"] = MODELE_EMBEDDING
+                modeles_journal["embedding_texte"] = version_texte_embedding
             else:
                 embeddings = charger_embeddings(embeddings_chemin)
 
-            # N'embarque que les articles non exclus avant embedding
+            # N'embarque que les articles du scope courant et non exclus avant embedding
+            statuts_par_id = {
+                a["article_id"]: a.get("statut", "")
+                for a in journal["articles"]
+                if a.get("article_id")
+            }
             articles_a_embedder = [
                 a for a in articles
-                if not str((next((j for j in journal["articles"] if j.get("article_id") == a.article_id), {}) or {}).get("statut", "")).startswith("skip_pre_embedding_")
+                if article_dans_scope(a.categorie)
+                and not statuts_par_id.get(a.article_id, "").startswith("skip_pre_embedding_")
             ]
             generes = completer_embeddings(articles_a_embedder, embeddings, embeddings_chemin)
             for article in journal["articles"]:
@@ -1587,13 +1884,8 @@ if __name__ == "__main__":
             ]
 
             # Pré-tri thèmes (pas de mots-clés) pour limiter les appels LLM
-            embeddings_model = GoogleGenerativeAIEmbeddings(
-                model=MODELE_EMBEDDING,
-                api_key=api_key,
-                output_dimensionality=768,
-            )
             try:
-                theme_embeddings = charger_embeddings_themes(embeddings_model)
+                theme_embeddings = charger_embeddings_themes()
             except Exception as e:
                 print(f"  ⚠ Impossible de calculer les embeddings de thèmes: {e}")
                 theme_embeddings = {}
@@ -1604,6 +1896,7 @@ if __name__ == "__main__":
             print(
                 "  Pré-tri: "
                 f"sélectionnés={resume_pretri['selectionnes']} "
+                f"(thèses par catégorie={resume_pretri.get('selectionnes_par_categorie_these')}) "
                 f"budgets_restants={resume_pretri['budgets_restants']} "
                 f"skips={resume_pretri['skips']}"
             )
@@ -1638,12 +1931,6 @@ if __name__ == "__main__":
         )
 
         if indices_a_traiter:
-            llm = ChatGoogleGenerativeAI(
-                model=MODELE_ANALYSE,
-                api_key=api_key,
-                temperature=0.2,
-            )
-
             def _persister_lot(analyses_lot, ids_lot):
                 analyses_par_id = {item.article_id: item for item in analyses_lot}
                 ids_lot_set = set(ids_lot)
@@ -1673,16 +1960,71 @@ if __name__ == "__main__":
                 exporter_articles_analyses(journal, fuseau_str=FUSEAU)
                 sauvegarder_journal(journal, chemin)
 
+            # Deux LLM / deux clés : on regroupe les articles par (clé, modèle).
+            groupes_indices: dict[tuple[str, str], list[int]] = {}
+            for index in indices_a_traiter:
+                categorie = journal["articles"][index].get("categorie", "")
+                cle = get_api_key_for_category(categorie)
+                modele = get_modele_analyse_for_category(categorie)
+                groupes_indices.setdefault((cle, modele), []).append(index)
+
             print("\n=== ÉTAPE : ANALYSE LLM ===")
-            traiter_par_lots(
-                articles=articles,
-                llm=llm,
-                paires=paires_tuple,
-                taille_lot=TAILLE_LOT_ANALYSE,
-                pause_secondes=PAUSE_ENTRE_LOTS,
-                indices_a_traiter=indices_a_traiter,
-                on_lot_termine=_persister_lot,
-            )
+            for (cle, modele), indices_groupe in groupes_indices.items():
+                if not cle:
+                    categories = ", ".join(
+                        sorted({
+                            journal["articles"][i].get("categorie", "")
+                            for i in indices_groupe
+                        })
+                    )
+                    print(
+                        f"  ⚠ Aucune clé API pour ce groupe ({categories}) : "
+                        f"{len(indices_groupe)} article(s) non analysé(s)."
+                    )
+                    continue
+                print(
+                    f"  Groupe clé {_libelle_cle(cle)} | modèle {modele} : "
+                    f"{len(indices_groupe)} article(s) à analyser."
+                )
+                llm = ChatGoogleGenerativeAI(
+                    model=modele,
+                    api_key=cle,
+                    temperature=0.2,
+                )
+                try:
+                    traiter_par_lots(
+                        articles=articles,
+                        llm=llm,
+                        paires=paires_tuple,
+                        taille_lot=TAILLE_LOT_ANALYSE,
+                        pause_secondes=PAUSE_ENTRE_LOTS,
+                        indices_a_traiter=indices_groupe,
+                        on_lot_termine=_persister_lot,
+                    )
+                except (QuotaMinuteError, QuotaEpuiseError) as erreur_quota:
+                    # Une clé épuisée ne doit pas bloquer l'autre groupe (news vs thèses).
+                    libelle = _libelle_cle(cle)
+                    print(
+                        f"  ⚠ Quota ({libelle}) : {erreur_quota}. "
+                        "Passage au groupe suivant ; reprise au prochain run."
+                    )
+                    journaliser(
+                        journal,
+                        "quota_groupe",
+                        f"{libelle} : {str(erreur_quota)[:300]}",
+                    )
+                    journal.setdefault("quota_par_cle", {})[libelle] = {
+                        "type": (
+                            "journalier"
+                            if isinstance(erreur_quota, QuotaEpuiseError)
+                            else "minute"
+                        ),
+                        "detail": str(erreur_quota)[:300],
+                        "ts": datetime.now(timezone.utc).isoformat(),
+                    }
+                    exporter_articles_analyses(journal, fuseau_str=FUSEAU)
+                    sauvegarder_journal(journal, chemin)
+                    continue
         else:
             print("  Aucun article restant à analyser.")
 
@@ -1758,8 +2100,13 @@ if __name__ == "__main__":
         if article.get("analyse") is None
         and article.get("statut") not in {"echec"}
         and not str(article.get("statut", "")).startswith("skip_")
+        and article.get("pretri_decision") != "hors_scope"
     )
     journal["statut"] = "termine" if restants == 0 else "en_cours"
+    if restants == 0:
+        scopes_traites = set(journal.get("scopes_traites") or [])
+        scopes_traites.add(PIPELINE_SCOPE)
+        journal["scopes_traites"] = sorted(scopes_traites)
     journaliser(
         journal,
         "export",
