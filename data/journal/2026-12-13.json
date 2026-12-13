@@ -4,7 +4,7 @@
   "fuseau": "Europe/Paris",
   "statut": "erreur",
   "cree_le": "2026-12-12T23:59:19.241112+00:00",
-  "maj_le": "2026-12-13T21:16:35.652530+00:00",
+  "maj_le": "2026-12-13T21:20:52.475536+00:00",
   "modeles": {
     "embedding": "gemini-embedding-001",
     "analyse": "gemini-3.5-flash-lite",
@@ -10797,6 +10797,11 @@
     },
     {
       "ts": "2026-12-13T21:16:35.641965+00:00",
+      "type": "erreur",
+      "detail": "Error embedding content (INVALID_ARGUMENT): 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid A"
+    },
+    {
+      "ts": "2026-12-13T21:20:52.465574+00:00",
       "type": "erreur",
       "detail": "Error embedding content (INVALID_ARGUMENT): 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid A"
     }
