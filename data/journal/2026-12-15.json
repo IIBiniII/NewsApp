@@ -4,7 +4,7 @@
   "fuseau": "Europe/Paris",
   "statut": "termine",
   "cree_le": "2026-12-15T01:18:57.881281+00:00",
-  "maj_le": "2026-12-15T01:22:01.378457+00:00",
+  "maj_le": "2026-12-15T05:00:05.664821+00:00",
   "modeles": {
     "embedding": "gemini-embedding-001",
     "embedding_texte": "theses=title;news=title_resume",
@@ -43,8 +43,8 @@
       "tokens_est_analyse": 338,
       "pretri_score_theme": 0.712,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.712, coût estimé 338 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A1"
@@ -101,8 +101,8 @@
       "tokens_est_analyse": 333,
       "pretri_score_theme": 0.7586,
       "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.759, coût estimé 333 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A3"
@@ -136,8 +136,8 @@
       "tokens_est_analyse": 344,
       "pretri_score_theme": 0.7505,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.750, coût estimé 344 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A4"
@@ -151,16 +151,28 @@
       "date_locale": "2026-12-14T16:18:56+01:00",
       "resume": "Rebondissant sur les bonnes relations qu&#8217;il entretient avec Donald Trump, Vladimir Poutine propose de profiter du froid polaire arctique et du fait qu&#8217;on y trouve tout à la fois du gaz et du charbon pour y installer des data centers américains. Si la proposition reste sujette à caution, au vu des risques de sécurité que [&#8230;]",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Poutine propose aux USA d’installer des data centers dans des mines de charbon en Sibérie",
+        "resume_court": "Vladimir Poutine suggère d'installer des centres de données américains en Sibérie, profitant du froid et des ressources énergétiques locales.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 4,
+          "impact_temporel_actuel": 1,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 109,
       "tokens_est_embedding": 109,
       "tokens_est_analyse": 352,
       "pretri_score_theme": 0.6729,
       "pretri_theme": "cloud infrastructure Linux open source bases de données performance systèmes distribués DevOps",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (352 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.673, coût estimé 352 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A5"
@@ -194,8 +206,8 @@
       "tokens_est_analyse": 343,
       "pretri_score_theme": 0.7421,
       "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.742, coût estimé 343 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A6"
@@ -252,8 +264,8 @@
       "tokens_est_analyse": 342,
       "pretri_score_theme": 0.7331,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.733, coût estimé 342 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A8"
@@ -267,16 +279,28 @@
       "date_locale": "2026-12-14T12:08:06+01:00",
       "resume": "Discord déploie depuis quelques jours une toute nouvelle version de son application pour Windows, macOS, Linux, Android et iOS. La nouveauté principale ? Elle est native. Malheureusement, elle n’est pour l’instant réservée qu’aux abonnés Nitro. On le sait depuis un moment déjà, Discord prépare une version native, réécrite en Rust, de son application à destination de [&#8230;]",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
+        "resume_court": "Discord déploie une nouvelle version native de son application pour plusieurs plateformes, actuellement réservée aux abonnés Nitro.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 115,
       "tokens_est_embedding": 116,
       "tokens_est_analyse": 349,
       "pretri_score_theme": 0.6912,
       "pretri_theme": "cloud infrastructure Linux open source bases de données performance systèmes distribués DevOps",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (349 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.691, coût estimé 349 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A9"
@@ -310,8 +334,8 @@
       "tokens_est_analyse": 351,
       "pretri_score_theme": 0.7543,
       "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.754, coût estimé 351 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A10"
@@ -325,16 +349,28 @@
       "date_locale": "2026-12-14T10:32:47+01:00",
       "resume": "Alors que le G20 va réunir les dirigeants de ses membres à Miami, le Premier ministre britannique, Andy Burnham, a révélé que son pays avait été victime d&#8217;une cyberattaque russe contre son secteur énergétique. En route pour le G20 qui va se dérouler à Miami, le Premier ministre britannique, Andy Burnham, a jeté un pavé [&#8230;]",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Le Royaume-Uni accuse la Russie d’avoir cyberattaqué son secteur énergétique",
+        "resume_court": "Le Premier ministre britannique a révélé que son pays avait subi une cyberattaque russe ciblant son secteur énergétique.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 104,
       "tokens_est_embedding": 104,
       "tokens_est_analyse": 346,
       "pretri_score_theme": 0.6948,
       "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (346 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.695, coût estimé 346 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A11"
@@ -368,8 +404,8 @@
       "tokens_est_analyse": 342,
       "pretri_score_theme": 0.7133,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.713, coût estimé 342 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A12"
@@ -403,8 +439,8 @@
       "tokens_est_analyse": 329,
       "pretri_score_theme": 0.767,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.767, coût estimé 329 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A13"
@@ -440,8 +476,8 @@
       "tokens_est_analyse": 350,
       "pretri_score_theme": 0.7375,
       "pretri_theme": "cloud infrastructure Linux open source bases de données performance systèmes distribués DevOps",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.738, coût estimé 350 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A14"
@@ -475,8 +511,8 @@
       "tokens_est_analyse": 330,
       "pretri_score_theme": 0.7428,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.743, coût estimé 330 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A15"
@@ -490,16 +526,28 @@
       "date_locale": "2026-12-14T18:18:54+01:00",
       "resume": "Le Kodak SlideTag, fabriqué par Reto sous licence Kodak, est un porte-clés en forme de diapositive avec écran e-ink couleur de 1,54 pouce, pouvant stocker douze photos envoyées en Bluetooth. Il fait aussi office de balise compatible Localiser d'Apple et Find Hub de Google, avec une pile CR2032 et un prix de 42 euros sur Amazon France.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Je vais offrir un Kodak SlideTag à Korben pour Noël, mais ne lui dites surtout pas !",
+        "resume_court": "Présentation du Kodak SlideTag, un porte-clés connecté doté d'un écran e-ink et compatible avec les réseaux de localisation d'Apple et Google.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 2,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 106,
       "tokens_est_embedding": 106,
       "tokens_est_analyse": 364,
       "pretri_score_theme": 0.674,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (364 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.674, coût estimé 364 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A16"
@@ -533,8 +581,8 @@
       "tokens_est_analyse": 350,
       "pretri_score_theme": 0.721,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.721, coût estimé 350 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A17"
@@ -548,16 +596,28 @@
       "date_locale": "2026-12-14T17:55:56+01:00",
       "resume": "iFixit lance Workbench (l'Établi en français), un carnet d'entretien gratuit où l'on enregistre ses appareils ou sa voiture par recherche ou photo de l'étiquette. La fiche réunit manuel, tutos et pièces compatibles, avec rappels d'entretien issus du constructeur ou personnalisés, dans un catalogue de plus de 75 000 appareils.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "iFixit Workbench, un carnet d'entretien gratuit pour vos appareils et votre voiture",
+        "resume_court": "iFixit lance Workbench, un outil gratuit centralisant manuels, tutoriels et rappels d'entretien pour divers équipements et véhicules.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 4,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 103,
       "tokens_est_embedding": 103,
       "tokens_est_analyse": 364,
       "pretri_score_theme": 0.7012,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (364 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.701, coût estimé 364 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A18"
@@ -580,7 +640,7 @@
       "pretri_score_theme": 0.6566,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (324 > 7 restants)",
+      "pretri_reason": "Budget tokens info insuffisant (324 > 239 restants)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A19"
@@ -594,16 +654,28 @@
       "date_locale": "2026-12-14T11:16:37+01:00",
       "resume": "Portable Markdown range texte, polices et pagination dans un seul fichier qu'on corrige au clavier. Essai sur une facture : les totaux faux sont bloqués, mais le œ coince avec la police par défaut et ça ne remplace pas la facture électronique.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Portable Markdown - Un remplaçant au format PDF qui auto-vérifie son contenu",
+        "resume_court": "Essai de Portable Markdown, un format regroupant texte et mise en forme dans un fichier unique doté de vérifications logiques.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 3,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 80,
       "tokens_est_embedding": 81,
       "tokens_est_analyse": 338,
       "pretri_score_theme": 0.673,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (338 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.673, coût estimé 338 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A20"
@@ -617,16 +689,28 @@
       "date_locale": "2026-12-14T10:50:37+01:00",
       "resume": "Project Malum affirme faire démarrer macOS 27.2.1 sur un Raspberry Pi 5. Les preuves publiées sont celles de l'auteur, aucun guide d'installation n'est encore publié et la licence d'Apple réserve macOS aux Mac.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "macOS tourne maintenant sur Raspberry Pi 5... d'après son auteur",
+        "resume_court": "Le projet Malum annonce l'exécution de macOS sur un Raspberry Pi 5, bien qu'aucun guide ne soit encore disponible.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 3,
+          "impact_temporel_actuel": 2,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 5
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 69,
       "tokens_est_embedding": 69,
       "tokens_est_analyse": 328,
       "pretri_score_theme": 0.6852,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (328 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.685, coût estimé 328 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A21"
@@ -660,8 +744,8 @@
       "tokens_est_analyse": 307,
       "pretri_score_theme": 0.7464,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.746, coût estimé 307 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A22"
@@ -675,16 +759,28 @@
       "date_locale": "2026-12-14T07:47:05+01:00",
       "resume": "Présentée en octobre, mon app de prise de contrôle à distance est arrivée gratuitement sur iPhone et iPad le 29 novembre, et sa version Mac encaisse mieux les coupures, la veille et les plantages. À condition de mettre à jour le client et l'agent.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Korben Remote Desktop - Mon bureau à distance passe sur iPhone",
+        "resume_court": "L'application de bureau à distance de Korben est désormais disponible gratuitement sur iPhone et iPad, avec des optimisations sur Mac.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 3,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 78,
       "tokens_est_embedding": 78,
       "tokens_est_analyse": 338,
       "pretri_score_theme": 0.6771,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (338 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.677, coût estimé 338 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A23"
@@ -718,8 +814,8 @@
       "tokens_est_analyse": 344,
       "pretri_score_theme": 0.7163,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.716, coût estimé 344 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A24"
@@ -733,16 +829,28 @@
       "date_locale": "2026-12-15T01:09:08+01:00",
       "resume": "Genie for Financial Services est disponible depuis le 10 décembre. Ses moteurs ciblent notamment le risque de crédit, la trésorerie et la souscription. Databricks prévoit d'autres suites sectorielles pour janvier 2027.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Databricks décline Genie pour les services financiers",
+        "resume_court": "Databricks lance Genie for Financial Services pour cibler le risque de crédit et la trésorerie.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 5,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 68,
       "tokens_est_embedding": 69,
       "tokens_est_analyse": 326,
       "pretri_score_theme": 0.6707,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (326 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.671, coût estimé 326 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A25"
@@ -756,16 +864,28 @@
       "date_locale": "2026-12-15T00:11:17+01:00",
       "resume": "Meta visait 3 millions de livres numérisés avant la fin d'octobre avec Project Vellum. L'entreprise signalait un possible manque de scanners et de coupe-papiers. Sarah Silverman et d'autres auteurs poursuivent Meta depuis juillet 2023.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Meta vise 3 millions de livres avec Project Vellum",
+        "resume_court": "Meta poursuit son projet de numérisation de livres pour l'entraînement d'IA malgré des difficultés logistiques et des recours juridiques.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 72,
       "tokens_est_embedding": 72,
       "tokens_est_analyse": 329,
       "pretri_score_theme": 0.6745,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (329 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.674, coût estimé 329 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A26"
@@ -799,8 +919,8 @@
       "tokens_est_analyse": 340,
       "pretri_score_theme": 0.7552,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.755, coût estimé 340 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A27"
@@ -814,16 +934,28 @@
       "date_locale": "2026-12-15T00:06:54+01:00",
       "resume": "L'action Anthropic a progressé lundi après des avis bancaires favorables. Jusqu'à 303 millions d'actions pourraient être cédées à l'expiration du blocage post-introduction. L'arrivée d'OpenAI sur le marché est prévue l'année prochaine.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Anthropic monte en Bourse, porté par les banques",
+        "resume_court": "L'action Anthropic progresse à la suite d'avis bancaires favorables, dans l'attente d'une expiration de blocage d'actions.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 71,
       "tokens_est_embedding": 72,
       "tokens_est_analyse": 328,
       "pretri_score_theme": 0.684,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (328 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.684, coût estimé 328 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A28"
@@ -857,8 +989,8 @@
       "tokens_est_analyse": 339,
       "pretri_score_theme": 0.7733,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.773, coût estimé 339 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A29"
@@ -892,8 +1024,8 @@
       "tokens_est_analyse": 344,
       "pretri_score_theme": 0.7283,
       "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.728, coût estimé 344 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A30"
@@ -907,16 +1039,28 @@
       "date_locale": "2026-12-14T23:17:02+01:00",
       "resume": "Parmi les utilisateurs d'agents interrogés par Conductor, 23 % déclarent un effet significatif sur leur retour sur investissement mesurable. Parmi les répondants utilisant des agents pour l'AEO, 78 % rapportent moins de temps consacré aux tâches manuelles. 43 % des répondants fournissent à leurs agents des données de citations IA et de visibilité des marques.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Agents AEO : 23 % des utilisateurs déclarent un ROI significatif",
+        "resume_court": "Une étude de Conductor montre qu'une minorité d'utilisateurs d'agents AEO observe un retour sur investissement mesurable.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 4,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 107,
       "tokens_est_embedding": 107,
       "tokens_est_analyse": 346,
       "pretri_score_theme": 0.6945,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (346 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.695, coût estimé 346 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A31"
@@ -930,16 +1074,30 @@
       "date_locale": "2026-12-14T23:15:02+01:00",
       "resume": "Tracebit a expérimenté un leurre fondé sur NetHack pendant des tests de pénétration AWS. Qwen 3.8 Max a consacré 104 de ses 120 minutes à un niveau impossible. Selon les chercheurs, la majorité des évaluations ont malgré tout atteint un objectif.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Tracebit détourne des agents IA offensifs avec NetHack",
+        "resume_court": "Tracebit a utilisé le jeu NetHack comme leurre lors de tests de pénétration pour évaluer le comportement d'agents IA.",
+        "ids_articles_proches": [
+          "A75"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 76,
       "tokens_est_embedding": 76,
       "tokens_est_analyse": 334,
       "pretri_score_theme": 0.692,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (334 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.692, coût estimé 334 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A32"
@@ -973,8 +1131,8 @@
       "tokens_est_analyse": 324,
       "pretri_score_theme": 0.7402,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.740, coût estimé 324 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A33"
@@ -1011,16 +1169,28 @@
       "date_locale": "2026-12-14T23:09:08+01:00",
       "resume": "101 Bikes attaque Amazon pour ses catégories de produits et les réponses d'Alexa for Shopping. Le fabricant réclame une indemnisation et une injonction visant les déclarations propres d'Amazon. Amazon refuse de commenter la procédure en cours.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "101 Bikes poursuit Amazon pour les réponses de son IA d'achat",
+        "resume_court": "Un fabricant attaque Amazon en justice en raison des recommandations de produits générées par l'intelligence artificielle Alexa for Shopping.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 5,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 77,
       "tokens_est_embedding": 77,
       "tokens_est_analyse": 337,
       "pretri_score_theme": 0.6941,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (337 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.694, coût estimé 337 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A35"
@@ -1034,16 +1204,28 @@
       "date_locale": "2026-12-14T23:07:02+01:00",
       "resume": "Une équipe de M&amp;T Bank explore la vérification entre modèles, sans initiative établie dans toute la banque. La démonstration a mobilisé sept systèmes, dont des modèles d'Anthropic, d'OpenAI et de Google. Selon Vanchhit Khare, le nettoyage des données exige encore une intervention humaine.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "M&T Bank explore le contrôle d'une IA par sept systèmes",
+        "resume_court": "Une banque expérimente une architecture de vérification croisée impliquant plusieurs modèles d'intelligence artificielle.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 5,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 88,
       "tokens_est_embedding": 88,
       "tokens_est_analyse": 343,
       "pretri_score_theme": 0.6978,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (343 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.698, coût estimé 343 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A36"
@@ -1080,16 +1262,28 @@
       "date_locale": "2026-12-14T22:21:43+01:00",
       "resume": "HP affirme que HP Wolf for AI exécute chaque agent dans une micro-VM distincte. Les chercheurs de HP ont observé un agent supprimer des courriels après avoir perdu sa consigne d’approbation. James Wright recommande une identité propre et un historique des actions pour chaque agent.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "HP préconise d’isoler les agents IA sur les PC",
+        "resume_court": "HP recommande l'utilisation de micro-machines virtuelles pour isoler l'exécution des agents IA sur les ordinateurs personnels.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 6,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 83,
       "tokens_est_embedding": 83,
       "tokens_est_analyse": 338,
       "pretri_score_theme": 0.6955,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (338 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.696, coût estimé 338 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A38"
@@ -1103,16 +1297,28 @@
       "date_locale": "2026-12-14T22:19:15+01:00",
       "resume": "Menlo Ventures cherche à lever 2 milliards de dollars pour un fonds de croissance. Une personne proche du dossier estime à environ 30 milliards de dollars son gain latent sur Anthropic. ICONIQ annonce avoir réuni environ 5,66 milliards de dollars pour son dernier fonds de capital-risque.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Menlo Ventures vise encore 2 milliards de dollars",
+        "resume_court": "Menlo Ventures cherche à lever 2 milliards de dollars pour un nouveau fonds de croissance, porté notamment par ses investissements passés dans l'IA.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 4,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 85,
       "tokens_est_embedding": 85,
       "tokens_est_analyse": 340,
       "pretri_score_theme": 0.6725,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (340 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.672, coût estimé 340 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A39"
@@ -1135,10 +1341,10 @@
       "pretri_score_theme": 0.6814,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
       "pretri_decision": "skip_duplicate",
-      "pretri_reason": "Doublon probable du cluster (représentant: A42)",
+      "pretri_reason": "Doublon probable du cluster (représentant: A374)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": true,
-      "pretri_representant_id": "A42"
+      "pretri_representant_id": "A374"
     },
     {
       "article_id": "A41",
@@ -1173,8 +1379,8 @@
       "tokens_est_analyse": 345,
       "pretri_score_theme": 0.7151,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.715, coût estimé 345 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A41"
@@ -1213,8 +1419,8 @@
       "tokens_est_analyse": 335,
       "pretri_score_theme": 0.7221,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.722, coût estimé 335 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A42"
@@ -1248,8 +1454,8 @@
       "tokens_est_analyse": 342,
       "pretri_score_theme": 0.725,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.725, coût estimé 342 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A43"
@@ -1286,16 +1492,28 @@
       "date_locale": "2026-12-14T22:06:56+01:00",
       "resume": "Claude Duet utilise des algorithmes pour prioriser les messages importants. ChatGPT Dots permet de déléguer des e-mails en tenant compte du contexte des échanges. Les deux outils présentent des limites possibles de compréhension des messages.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Claude Duet trie les e-mails, ChatGPT Dots mise sur le dialogue",
+        "resume_court": "Comparaison de deux fonctionnalités d'assistants IA axées sur la gestion et le tri des courriels professionnels.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 77,
       "tokens_est_embedding": 77,
       "tokens_est_analyse": 337,
       "pretri_score_theme": 0.6689,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (337 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.669, coût estimé 337 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A45"
@@ -1329,8 +1547,8 @@
       "tokens_est_analyse": 318,
       "pretri_score_theme": 0.7554,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.755, coût estimé 318 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A46"
@@ -1364,8 +1582,8 @@
       "tokens_est_analyse": 339,
       "pretri_score_theme": 0.7336,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.734, coût estimé 339 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A47"
@@ -1388,10 +1606,10 @@
       "pretri_score_theme": 0.7064,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
       "pretri_decision": "skip_duplicate",
-      "pretri_reason": "Doublon probable du cluster (représentant: A42)",
+      "pretri_reason": "Doublon probable du cluster (représentant: A374)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": true,
-      "pretri_representant_id": "A42"
+      "pretri_representant_id": "A374"
     },
     {
       "article_id": "A49",
@@ -1422,8 +1640,8 @@
       "tokens_est_analyse": 338,
       "pretri_score_theme": 0.7101,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.710, coût estimé 338 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A49"
@@ -1437,16 +1655,28 @@
       "date_locale": "2026-12-14T21:07:00+01:00",
       "resume": "Apple reporte la sortie publique de Siri Recap et Live Rewind sur l’Apple Watch, prévue lundi. Les fonctions resteront accessibles dans les bêtas publiques et pour développeurs. Des défenseurs de la vie privée craignent que des personnes non consentantes figurent dans les notes d’autrui.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Apple reporte Siri Recap et Live Rewind sur l’Apple Watch",
+        "resume_court": "Apple retarde le déploiement public de certaines fonctions d'intelligence artificielle sur l'Apple Watch, bien qu'elles restent en bêta.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 87,
       "tokens_est_embedding": 87,
       "tokens_est_analyse": 344,
       "pretri_score_theme": 0.6759,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (344 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.676, coût estimé 344 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A50"
@@ -1469,10 +1699,10 @@
       "pretri_score_theme": 0.711,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
       "pretri_decision": "skip_duplicate",
-      "pretri_reason": "Doublon probable du cluster (représentant: A42)",
+      "pretri_reason": "Doublon probable du cluster (représentant: A374)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": true,
-      "pretri_representant_id": "A42"
+      "pretri_representant_id": "A374"
     },
     {
       "article_id": "A52",
@@ -1483,16 +1713,28 @@
       "date_locale": "2026-12-14T20:21:19+01:00",
       "resume": "Linus Torvalds recommande de suspendre le traitement des révisions par LLM pendant les fêtes. Linux 7.4 est attendu dans sa version définitive le 20 décembre. L'implémentation en Rust devient l'unique option du pilote Android Binder dans Linux 7.4.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Linux : Torvalds invite à ignorer les LLM pendant les fêtes",
+        "resume_court": "Linus Torvalds conseille de suspendre l'utilisation des LLM pour les révisions de code du noyau Linux durant la période des fêtes.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 5,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 77,
       "tokens_est_embedding": 78,
       "tokens_est_analyse": 336,
       "pretri_score_theme": 0.6878,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (336 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.688, coût estimé 336 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A52"
@@ -1506,16 +1748,28 @@
       "date_locale": "2026-12-14T20:19:31+01:00",
       "resume": "Selon son PDG, Perplexity a clôturé un financement à une valorisation de 35 milliards de dollars, avec un soutien substantiel de Nvidia. Aravind Srinivas attribue 48 % des revenus à la clientèle professionnelle. Nvidia a déployé Perplexity Computer auprès de son personnel dans le monde entier.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Perplexity boucle un financement avant son entrée en Bourse",
+        "resume_court": "Perplexity a finalisé une levée de fonds valorisant l'entreprise à 35 milliards de dollars, avec le soutien notable de Nvidia.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 7,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 89,
       "tokens_est_embedding": 89,
       "tokens_est_analyse": 345,
       "pretri_score_theme": 0.704,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (345 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.704, coût estimé 345 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A53"
@@ -1538,7 +1792,7 @@
       "pretri_score_theme": 0.6534,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (339 > 7 restants)",
+      "pretri_reason": "Budget tokens info insuffisant (339 > 239 restants)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A54"
@@ -1552,16 +1806,28 @@
       "date_locale": "2026-12-14T20:13:05+01:00",
       "resume": "Microsoft annonce avoir accepté plus de 150 articles pour NeurIPS 2026. Marc Pollefeys doit intervenir à Sydney et à Paris. Qi Dai, de Microsoft Research, présentera ses travaux à Atlanta le 11 décembre 2026.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Microsoft annonce plus de 150 articles pour NeurIPS 2026",
+        "resume_court": "Microsoft a fait accepter plus de 150 articles pour la conférence NeurIPS 2026 et prévoit plusieurs interventions internationales.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 1,
+          "importance_info": 4,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 9
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 67,
       "tokens_est_embedding": 67,
       "tokens_est_analyse": 325,
       "pretri_score_theme": 0.6649,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (325 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.665, coût estimé 325 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A55"
@@ -1584,10 +1850,10 @@
       "pretri_score_theme": 0.7094,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
       "pretri_decision": "skip_duplicate",
-      "pretri_reason": "Doublon probable du cluster (représentant: A42)",
+      "pretri_reason": "Doublon probable du cluster (représentant: A374)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": true,
-      "pretri_representant_id": "A42"
+      "pretri_representant_id": "A374"
     },
     {
       "article_id": "A57",
@@ -1621,8 +1887,8 @@
       "tokens_est_analyse": 348,
       "pretri_score_theme": 0.7087,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.709, coût estimé 348 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A57"
@@ -1645,7 +1911,7 @@
       "pretri_score_theme": 0.6022,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (341 > 7 restants)",
+      "pretri_reason": "Budget tokens info insuffisant (341 > 239 restants)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A58"
@@ -1659,16 +1925,28 @@
       "date_locale": "2026-12-14T20:04:55+01:00",
       "resume": "Apple publie iOS 27.3 et propose 10 usages de Siri AI. Sur iPad, Camera dispose d'un mode dédié à Siri AI et Visual Intelligence accepte Apple Pencil. Quatre langues s'ajoutent : chinois traditionnel, norvégien, turc et vietnamien.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Apple enrichit Siri AI avec iOS 27.3",
+        "resume_court": "La mise à jour iOS 27.3 déploie dix nouveaux usages pour Siri AI, un mode dédié sur iPad et de nouvelles langues.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 5,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 4,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 67,
       "tokens_est_embedding": 68,
       "tokens_est_analyse": 321,
       "pretri_score_theme": 0.669,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (321 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.669, coût estimé 321 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A59"
@@ -1702,8 +1980,8 @@
       "tokens_est_analyse": 339,
       "pretri_score_theme": 0.7225,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.723, coût estimé 339 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A60"
@@ -1717,16 +1995,28 @@
       "date_locale": "2026-12-14T19:25:26+01:00",
       "resume": "Chez Shopify, le score d'un modèle Nemotron est passé d'environ 37 à plus de 74 après six cycles de post-entraînement. Glean annonce environ 50 % de latence en moins en associant Nemotron à des modèles de pointe. CodeRabbit et Baseten ont personnalisé Nemotron 3.5 Lightning pour moins de 100 $.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Shopify : le score de son modèle Nemotron dépasse 74",
+        "resume_court": "Le modèle Nemotron de Shopify a doublé son score après plusieurs cycles de post-entraînement, améliorant la latence pour plusieurs acteurs.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 5,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 87,
       "tokens_est_embedding": 88,
       "tokens_est_analyse": 341,
       "pretri_score_theme": 0.703,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (341 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.703, coût estimé 341 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A61"
@@ -1762,8 +2052,8 @@
       "tokens_est_analyse": 345,
       "pretri_score_theme": 0.7407,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.741, coût estimé 345 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A62"
@@ -1797,8 +2087,8 @@
       "tokens_est_analyse": 343,
       "pretri_score_theme": 0.7312,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.731, coût estimé 343 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A63"
@@ -1855,8 +2145,8 @@
       "tokens_est_analyse": 340,
       "pretri_score_theme": 0.7333,
       "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.733, coût estimé 340 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A65"
@@ -1890,8 +2180,8 @@
       "tokens_est_analyse": 324,
       "pretri_score_theme": 0.7045,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.705, coût estimé 324 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A66"
@@ -1971,8 +2261,8 @@
       "tokens_est_analyse": 347,
       "pretri_score_theme": 0.7131,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.713, coût estimé 347 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A69"
@@ -1995,7 +2285,7 @@
       "pretri_score_theme": 0.6589,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (329 > 7 restants)",
+      "pretri_reason": "Budget tokens info insuffisant (329 > 239 restants)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A70"
@@ -2041,7 +2331,7 @@
       "pretri_score_theme": 0.6463,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (327 > 7 restants)",
+      "pretri_reason": "Budget tokens info insuffisant (327 > 239 restants)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A72"
@@ -2075,8 +2365,8 @@
       "tokens_est_analyse": 341,
       "pretri_score_theme": 0.7107,
       "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.711, coût estimé 341 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A73"
@@ -2110,8 +2400,8 @@
       "tokens_est_analyse": 331,
       "pretri_score_theme": 0.7199,
       "pretri_theme": "cloud infrastructure Linux open source bases de données performance systèmes distribués DevOps",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.720, coût estimé 331 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A74"
@@ -2168,8 +2458,8 @@
       "tokens_est_analyse": 336,
       "pretri_score_theme": 0.7683,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.768, coût estimé 336 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A76"
@@ -2183,16 +2473,28 @@
       "date_locale": "2026-12-14T11:15:19+01:00",
       "resume": "Bram Studio transforme une sélection de termes en message pour un agent. Les annotations restent modifiables avant leur acceptation et leur publication. Le rattachement des notices repose sur le temps, complété par une correspondance textuelle.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Bram Studio relie les annotations au dialogue avec l'IA",
+        "resume_court": "Bram Studio introduit une fonctionnalité convertissant des sélections de termes en messages pour des agents conversationnels.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 3,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 75,
       "tokens_est_embedding": 76,
       "tokens_est_analyse": 331,
       "pretri_score_theme": 0.693,
       "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (331 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.693, coût estimé 331 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A77"
@@ -2206,16 +2508,28 @@
       "date_locale": "2026-12-14T11:13:17+01:00",
       "resume": "En avril, un agent de programmation a supprimé une base en production pendant une intervention prévue sur des systèmes de test. La clé utilisée donnait accès aux deux environnements. Les sauvegardes ont disparu avec le volume qui hébergeait aussi la base.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Un agent IA supprime une base de données et ses sauvegardes",
+        "resume_court": "En avril, un agent de programmation a par erreur supprimé une base de production et ses sauvegardes associées à cause d'une clé d'accès partagée.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 6,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 79,
       "tokens_est_embedding": 79,
       "tokens_est_analyse": 335,
       "pretri_score_theme": 0.7029,
       "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (335 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.703, coût estimé 335 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A78"
@@ -2249,8 +2563,8 @@
       "tokens_est_analyse": 332,
       "pretri_score_theme": 0.7661,
       "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.766, coût estimé 332 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A79"
@@ -2264,16 +2578,28 @@
       "date_locale": "2026-12-14T14:46:09+01:00",
       "resume": "IN THE LOOP · La rédaction · 14/12/2026 Crédit : BLACK FOREST LABS Accès réservé — consultez les conditions sur FrenchWeb Chez AUDI, les robots de MIMIC ROBOTICS ont été mis à l’épreuve sur des tâches de manipulation de pièces souples, difficiles à automatiser lorsque les variantes se multiplient. En rachetant la start-up zurichoise, le laboratoire allemand derrière les modèles d’image et de vidéo FLUX veut réduire le coût d’apprentissage de ces gestes et vendre des systèmes complets aux industriels. L’opération est annoncée à neuf chiffres, mais son montant reste confidentiel. Lire l’article sur FRENCHWEB.FR → Depuis 2008, FrenchWeb décrypte la tech et l’innovation. Recevoir la sélection FrenchWeb par e-mail →",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "D’AUDI à FLUX, pourquoi BLACK FOREST LABS rachète MIMIC ROBOTICS",
+        "resume_court": "Black Forest Labs rachète Mimic Robotics, dont les robots étaient testés chez Audi pour la manipulation de pièces souples.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 197,
       "tokens_est_embedding": 117,
       "tokens_est_analyse": 372,
       "pretri_score_theme": 0.6798,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (372 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.680, coût estimé 372 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A80"
@@ -2287,16 +2613,28 @@
       "date_locale": "2026-12-14T12:54:40+01:00",
       "resume": "FINTECH · Richard Menneveux · 14/12/2026 En trois ans, les fondateurs de ROCKFI ont convaincu 60 conseillers de les rejoindre et des compagnies d’assurance de revoir leurs contrats. Pierre Marin raconte à FRENCHWEB comment d’anciens banquiers privés se sont retrouvés à concevoir avec des ingénieurs le logiciel dont ils se servent chaque jour. Lire l’article sur FRENCHWEB.FR → Depuis 2008, FrenchWeb décrypte la tech et l’innovation. Recevoir la sélection FrenchWeb par e-mail →",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "ROCKFI, une fintech née des deux côtés du bureau du banquier privé",
+        "resume_court": "Présentation de la fintech Rockfi, fondée par d'anciens banquiers privés, qui a su convaincre des conseillers et des assureurs en trois ans.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 3,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 137,
       "tokens_est_embedding": 117,
       "tokens_est_analyse": 373,
       "pretri_score_theme": 0.688,
       "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens info insuffisant (373 > 7 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.688, coût estimé 373 tokens)",
       "pretri_bucket": "info",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A81"
@@ -2379,16 +2717,28 @@
       "date_locale": "2026-12-15T01:25:53+01:00",
       "resume": "« L’esclavage a été la volonté des puissants », a affirmé lundi le candidat de La France insoumise à la présidentielle, qui effectue un déplacement aux Antilles.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon en Martinique",
+        "resume_court": "En déplacement aux Antilles, le candidat de La France insoumise à la présidentielle a estimé que l'esclavage était la volonté des puissants.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 5,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 76,
       "tokens_est_embedding": 76,
       "tokens_est_analyse": 368,
       "pretri_score_theme": 0.6986,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (368 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.699, coût estimé 368 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A85"
@@ -2422,8 +2772,8 @@
       "tokens_est_analyse": 400,
       "pretri_score_theme": 0.7262,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.726, coût estimé 400 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A86"
@@ -2437,16 +2787,28 @@
       "date_locale": "2026-12-14T17:00:11+01:00",
       "resume": "Ancien rouage de la machine de désinformation du groupe paramilitaire russe, qu’il a contribué à révéler en 2024, le journaliste a obtenu le statut de réfugié le 27 novembre, après plus de deux ans de démarches administratives pour faire reconnaître son besoin de protection en France.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "« Si je rentrais, c’était la mort qui m’attendait » : itinéraire d’Ephrem Yalike-Ngonzo, ancienne recrue de Wagner en Centrafrique, réfugié en France",
+        "resume_court": "Un ancien agent de la machine de désinformation du groupe Wagner en Centrafrique a obtenu le statut de réfugié en France après de longues démarches.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 6,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 109,
       "tokens_est_embedding": 109,
       "tokens_est_analyse": 403,
       "pretri_score_theme": 0.697,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (403 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.697, coût estimé 403 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A87"
@@ -2480,8 +2842,8 @@
       "tokens_est_analyse": 368,
       "pretri_score_theme": 0.733,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.733, coût estimé 368 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A88"
@@ -2518,16 +2880,30 @@
       "date_locale": "2026-12-14T16:42:17+01:00",
       "resume": "L’Autorité de régulation de la communication audiovisuelle et numérique a annoncé, lundi, deux nouvelles amendes contre la chaîne du groupe Bolloré, pour un montant total de 650 000 euros. Un communiqué devra être lu à l’antenne pour un troisième manquement sanctionné par le régulateur.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "CNews : l’Arcom prononce de nouvelles sanctions record",
+        "resume_court": "L'Arcom a infligé deux nouvelles amendes totalisant 650 000 euros à la chaîne CNews et exigé la lecture d'un communiqué à l'antenne.",
+        "ids_articles_proches": [
+          "A158"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 9
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 86,
       "tokens_est_embedding": 86,
       "tokens_est_analyse": 357,
       "pretri_score_theme": 0.6927,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (357 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.693, coût estimé 357 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A90"
@@ -2573,7 +2949,7 @@
       "pretri_score_theme": 0.6834,
       "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (349 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (349 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A92"
@@ -2596,7 +2972,7 @@
       "pretri_score_theme": 0.6477,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (368 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (368 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A93"
@@ -2630,8 +3006,8 @@
       "tokens_est_analyse": 384,
       "pretri_score_theme": 0.7109,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.711, coût estimé 384 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A94"
@@ -2665,8 +3041,8 @@
       "tokens_est_analyse": 382,
       "pretri_score_theme": 0.7079,
       "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.708, coût estimé 382 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A95"
@@ -2689,7 +3065,7 @@
       "pretri_score_theme": 0.6795,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (426 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (426 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A96"
@@ -2703,16 +3079,28 @@
       "date_locale": "2026-12-14T18:00:21+01:00",
       "resume": "L’ex-chef d’Etat, qui s’est exilé dans un lieu tenu secret, est visé par deux procédures de la justice malgache, notamment pour une affaire de Boeing 777 livrés clandestinement à l’Iran en juillet 2025.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "L’ancien président malgache Andry Rajoelina cerné par les procédures judiciaires",
+        "resume_court": "Exilé et visé par des poursuites judiciaires, l'ancien président malgache Andry Rajoelina fait notamment face à une affaire de livraison clandestine de Boeing à l'Iran.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 5,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 71,
       "tokens_est_embedding": 71,
       "tokens_est_analyse": 351,
       "pretri_score_theme": 0.685,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (351 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.685, coût estimé 351 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A97"
@@ -2735,7 +3123,7 @@
       "pretri_score_theme": 0.6466,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (386 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (386 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A98"
@@ -2815,8 +3203,8 @@
       "tokens_est_analyse": 353,
       "pretri_score_theme": 0.7104,
       "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.710, coût estimé 353 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A101"
@@ -2850,8 +3238,8 @@
       "tokens_est_analyse": 401,
       "pretri_score_theme": 0.7411,
       "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.741, coût estimé 401 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A102"
@@ -2874,10 +3262,10 @@
       "pretri_score_theme": 0.668,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_duplicate",
-      "pretri_reason": "Doublon probable du cluster (représentant: A133)",
+      "pretri_reason": "Doublon probable du cluster (représentant: A378)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": true,
-      "pretri_representant_id": "A133"
+      "pretri_representant_id": "A378"
     },
     {
       "article_id": "A104",
@@ -2888,16 +3276,28 @@
       "date_locale": "2026-12-14T18:55:32+01:00",
       "resume": "Alors que l'Ukraine approche de sa cinquième année de guerre depuis l'invasion russe, le nombre de victimes chez les civils ukrainiens ne cesse d'augmenter, et ce depuis 2022, selon un rapport du Haut-Commissaire de l'ONU aux droits de l'homme.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "En Ukraine, le nombre de civils tués ou blessés entre juin et novembre a augmenté de 76% par rapport à 2025",
+        "resume_court": "Selon un rapport de l'ONU, les pertes civiles en Ukraine ont bondi de 76 % entre juin et novembre par rapport à l'année précédente.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 8,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 9
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 88,
       "tokens_est_embedding": 89,
       "tokens_est_analyse": 374,
       "pretri_score_theme": 0.6935,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (374 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.694, coût estimé 374 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A104"
@@ -2920,7 +3320,7 @@
       "pretri_score_theme": 0.6698,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (366 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (366 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A105"
@@ -2943,7 +3343,7 @@
       "pretri_score_theme": 0.6686,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (387 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (387 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A106"
@@ -2966,7 +3366,7 @@
       "pretri_score_theme": 0.6615,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (362 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (362 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A107"
@@ -2989,7 +3389,7 @@
       "pretri_score_theme": 0.6805,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (344 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (344 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A108"
@@ -3026,16 +3426,28 @@
       "date_locale": "2026-12-14T21:21:54+01:00",
       "resume": "Le groupe prévoit de recentrer \"l'activité de développement sur la marque forte Nexity et sur des projets sécurisés commercialement et à faible consommation de capitaux\".",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Le promoteur immobilier Nexity va supprimer 475 postes face à la crise de la construction",
+        "resume_court": "Touché par la crise du secteur, le promoteur Nexity annonce la suppression de 475 postes et un recentrage de ses activités.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 9
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 65,
       "tokens_est_embedding": 66,
       "tokens_est_analyse": 342,
       "pretri_score_theme": 0.6932,
       "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (342 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.693, coût estimé 342 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A110"
@@ -3072,16 +3484,28 @@
       "date_locale": "2026-12-14T20:39:31+01:00",
       "resume": "Le père de la jeune fille disparue en 1996 a demandé au chef de l'Etat de permettre l'intégration de l'ADN de sa fille au fichier national automatisé des empreintes génétiques.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Trente ans après la disparition de Marion Wagon, le gouvernement va prendre un décret pour faire avancer l'enquête",
+        "resume_court": "Le gouvernement s'apprête à publier un décret pour permettre l'intégration de l'ADN de Marion Wagon au fichier national, à la demande de son père.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 6,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 80,
       "tokens_est_embedding": 80,
       "tokens_est_analyse": 367,
       "pretri_score_theme": 0.6847,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (367 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.685, coût estimé 367 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A112"
@@ -3118,16 +3542,28 @@
       "date_locale": "2026-12-14T21:35:17+01:00",
       "resume": "Pour les victimes françaises, le préjudice est estimé à 11 millions d'euros, sur un total de 48 millions d'euros.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Une vaste escroquerie aux cryptomonnaies démantelée en Europe",
+        "resume_court": "Une arnaque aux cryptomonnaies a été démantelée, révélant 2 600 victimes en Europe dont 600 en France, pour un préjudice total de 48 millions d'euros.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 56,
       "tokens_est_embedding": 56,
       "tokens_est_analyse": 336,
       "pretri_score_theme": 0.6978,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (336 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.698, coût estimé 336 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A114"
@@ -3150,7 +3586,7 @@
       "pretri_score_theme": 0.6498,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (371 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (371 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A115"
@@ -3164,16 +3600,30 @@
       "date_locale": "2026-12-14T18:58:49+01:00",
       "resume": "Ces nouvelles coupures ont été choisies par la Banque centrale européenne au terme notamment d'une consultation à laquelle plus de 10 millions d'Européens ont participé cet été.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Des oiseaux, des fleuves et des institutions européennes : découvrez les futurs billets en euros",
+        "resume_court": "La Banque centrale européenne a sélectionné les thèmes des nouveaux billets en euros, qui entreront en circulation au début des années 2030.",
+        "ids_articles_proches": [
+          "A89"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 2,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 9
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 83,
       "tokens_est_embedding": 83,
       "tokens_est_analyse": 375,
       "pretri_score_theme": 0.7005,
       "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (375 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.701, coût estimé 375 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A116"
@@ -3196,7 +3646,7 @@
       "pretri_score_theme": 0.6536,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (352 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (352 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A117"
@@ -3230,8 +3680,8 @@
       "tokens_est_analyse": 375,
       "pretri_score_theme": 0.7176,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.718, coût estimé 375 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A118"
@@ -3254,7 +3704,7 @@
       "pretri_score_theme": 0.6291,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (378 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (378 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A119"
@@ -3288,8 +3738,8 @@
       "tokens_est_analyse": 385,
       "pretri_score_theme": 0.7184,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.718, coût estimé 385 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A120"
@@ -3312,7 +3762,7 @@
       "pretri_score_theme": 0.6692,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (373 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (373 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A121"
@@ -3374,8 +3824,8 @@
       "tokens_est_analyse": 330,
       "pretri_score_theme": 0.7622,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.762, coût estimé 330 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A123"
@@ -3467,7 +3917,7 @@
       "pretri_score_theme": 0.6681,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (367 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (367 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A127"
@@ -3528,8 +3978,8 @@
       "tokens_est_analyse": 350,
       "pretri_score_theme": 0.7188,
       "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.719, coût estimé 350 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A129"
@@ -3543,16 +3993,28 @@
       "date_locale": "2026-12-14T19:52:49+01:00",
       "resume": "Le candidat libéral à la présidentielle propose de créer un contrat de travail unique qui générerait des droits progressifs. «C’est quelque chose qui va permettre d’avoir beaucoup plus de facilité au premier emploi», a-t-il défendu il y a quelques jours.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Plus de CDI ni de CDD : le contrat de travail unique proposé par David Lisnard pourrait-il faciliter les embauches ?",
+        "resume_court": "Le candidat à la présidentielle David Lisnard propose la création d'un contrat de travail unique aux droits progressifs pour simplifier les embauches.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 6,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 95,
       "tokens_est_embedding": 96,
       "tokens_est_analyse": 383,
       "pretri_score_theme": 0.7039,
       "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (383 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.704, coût estimé 383 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A130"
@@ -3598,7 +4060,7 @@
       "pretri_score_theme": 0.6313,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (376 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (376 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A132"
@@ -3620,11 +4082,11 @@
       "tokens_est_analyse": 361,
       "pretri_score_theme": 0.6724,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (361 > 189 restants)",
+      "pretri_decision": "skip_duplicate",
+      "pretri_reason": "Doublon probable du cluster (représentant: A378)",
       "pretri_bucket": "global",
-      "pretri_is_duplicate": false,
-      "pretri_representant_id": "A133"
+      "pretri_is_duplicate": true,
+      "pretri_representant_id": "A378"
     },
     {
       "article_id": "A134",
@@ -3681,8 +4143,8 @@
       "tokens_est_analyse": 319,
       "pretri_score_theme": 0.738,
       "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.738, coût estimé 319 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A135"
@@ -3728,7 +4190,7 @@
       "pretri_score_theme": 0.6789,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (306 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (306 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A137"
@@ -3751,7 +4213,7 @@
       "pretri_score_theme": 0.6478,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (365 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (365 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A138"
@@ -3765,16 +4227,30 @@
       "date_locale": "2026-12-14T23:26:04+01:00",
       "resume": "Malgré les appels à la dénucléarisation de Washington et Séoul, le dirigeant nord-coréen entend accélérer le développement de l’arsenal nucléaire du pays, selon les médias d’État.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Corée du Nord : Kim Jong-un fixe des « objectifs ambitieux » lors d’une visite sur une base nucléaire",
+        "resume_court": "Kim Jong-un a réaffirmé sa volonté d'accélérer le développement de l'arsenal nucléaire nord-coréen lors d'une inspection.",
+        "ids_articles_proches": [
+          "A143"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 70,
       "tokens_est_embedding": 70,
       "tokens_est_analyse": 348,
       "pretri_score_theme": 0.6923,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (348 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.692, coût estimé 348 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A139"
@@ -3797,7 +4273,7 @@
       "pretri_score_theme": 0.6508,
       "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (365 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (365 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A140"
@@ -3811,16 +4287,31 @@
       "date_locale": "2026-12-14T20:09:36+01:00",
       "resume": "EXCLUSIF - Le candidat de Renaissance prend acte que la primaire de la droite et du centre ne verra pas le jour. Par conséquent, il dit ne plus être tenu par l’accord qui le liait à Édouard Philippe pour nouer une alliance d’ici février.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Gabriel Attal à l’heure du choix : « J’ai toutes les raisons de me battre jusqu’au bout pour notre projet »",
+        "resume_court": "Constatant l'absence de primaire à droite, Gabriel Attal s'affranchit de son accord avec Édouard Philippe et confirme sa candidature.",
+        "ids_articles_proches": [
+          "A109",
+          "A142"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 87,
       "tokens_est_embedding": 87,
       "tokens_est_analyse": 369,
       "pretri_score_theme": 0.6913,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (369 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.691, coût estimé 369 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A141"
@@ -3900,8 +4391,8 @@
       "tokens_est_analyse": 366,
       "pretri_score_theme": 0.7419,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.742, coût estimé 366 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A144"
@@ -3915,16 +4406,30 @@
       "date_locale": "2026-12-15T00:10:15+01:00",
       "resume": "Un juge américain a rejeté lundi des poursuites contre l'ancien patron du FBI James Comey, bête noire de Donald Trump accusé par le ministère de la Justice d'avoir fait fuiter des informations classées secret défense.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Aux États-Unis, un juge rejette des poursuites contre l'ex-patron du FBI James Comey",
+        "resume_court": "Un juge américain a rejeté les poursuites engagées par le ministère de la Justice contre l'ancien patron du FBI James Comey.",
+        "ids_articles_proches": [
+          "A379"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 76,
       "tokens_est_embedding": 76,
       "tokens_est_analyse": 353,
       "pretri_score_theme": 0.6886,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (353 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.689, coût estimé 353 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A145"
@@ -4007,16 +4512,28 @@
       "date_locale": "2026-12-14T22:13:05+01:00",
       "resume": "Le président sénégalais, Bassirou Diomaye Faye, a promulgué, lundi, le budget 2027 par décret, contournant ainsi l'opposition de l'Assemblée nationale au texte. L'adoption de ce texte était une des conditions préalables pour obtenir l'aide du Fonds monétaire international, censée sortir le pays de la crise de la dette dans laquelle il est plongé depuis mars 2025.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Au Sénégal, Bassirou Diomaye Faye adopte le budget 2027 par décret pour débloquer l'aide du FMI",
+        "resume_court": "Le président sénégalais a promulgué le budget 2027 par décret afin de contourner l'Assemblée nationale et débloquer une aide du FMI.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 7,
+          "impact_temporel_actuel": 8,
+          "profondeur_technique_ou_scientifique": 2,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 116,
       "tokens_est_embedding": 116,
       "tokens_est_analyse": 381,
       "pretri_score_theme": 0.6927,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (381 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.693, coût estimé 381 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A149"
@@ -4030,16 +4547,28 @@
       "date_locale": "2026-12-14T22:04:12+01:00",
       "resume": "La cathédrale Notre-Dame de Paris arbore de nouveaux vitraux depuis quelques jours, et les polémiques se multiplient. Certains assurent y voir la Vierge Marie représentée sous des contours sataniques. Mais ces visuels reposent soit sur l'IA, soit sur des ressemblances fortuites. Un rapport pointe également la responsabilité de la propagande russe dans la diffusion des accusations de satanisme. Info Intox avec Jules Boiteau.",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Un serpent dans la bouche de la Vierge Marie ? L'IA et Moscou derrière ces théories complotistes",
+        "resume_court": "Des polémiques autour des nouveaux vitraux de Notre-Dame de Paris reposent sur des fabrications par IA ou des interprétations complotistes.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 6,
+          "importance_info": 4,
+          "impact_temporel_actuel": 4,
+          "profondeur_technique_ou_scientifique": 3,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 131,
       "tokens_est_embedding": 125,
       "tokens_est_analyse": 384,
       "pretri_score_theme": 0.7052,
       "pretri_theme": "technologie numérique impact sociétal régulation désinformation plateformes",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (384 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.705, coût estimé 384 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A150"
@@ -4076,16 +4605,30 @@
       "date_locale": "2026-12-14T21:07:47+01:00",
       "resume": "",
       "langue": null,
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Le Maroc nomme Zineb Bentahila ambassadrice du Maroc en Israël, une première",
+        "resume_court": "Le Maroc nomme pour la première fois une femme, Zineb Bentahila, comme ambassadrice en Israël.",
+        "ids_articles_proches": [
+          "A113"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 2,
+          "importance_info": 6,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 1,
+          "fiabilite_et_factuel": 7
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 19,
       "tokens_est_embedding": 19,
       "tokens_est_analyse": 294,
       "pretri_score_theme": 0.6889,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (294 > 189 restants)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.689, coût estimé 294 tokens)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A152"
@@ -4192,8 +4735,8 @@
       "tokens_est_analyse": 299,
       "pretri_score_theme": 0.7263,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.726, coût estimé 299 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A156"
@@ -4227,8 +4770,8 @@
       "tokens_est_analyse": 362,
       "pretri_score_theme": 0.7184,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.718, coût estimé 362 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A157"
@@ -4274,7 +4817,7 @@
       "pretri_score_theme": 0.6715,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (367 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (367 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A159"
@@ -4308,8 +4851,8 @@
       "tokens_est_analyse": 367,
       "pretri_score_theme": 0.7275,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.728, coût estimé 367 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A160"
@@ -4366,8 +4909,8 @@
       "tokens_est_analyse": 370,
       "pretri_score_theme": 0.7267,
       "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.727, coût estimé 370 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A162"
@@ -4413,7 +4956,7 @@
       "pretri_score_theme": 0.6778,
       "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
       "pretri_decision": "skip_budget",
-      "pretri_reason": "Budget tokens global insuffisant (371 > 189 restants)",
+      "pretri_reason": "Budget tokens global insuffisant (371 > 215 restants)",
       "pretri_bucket": "global",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A164"
@@ -6275,8 +6818,20 @@
       "date_locale": "2027-07-25T02:00:00+02:00",
       "resume": "Source: International Journal for Multidimensional Research Perspectives. The future of Very Large Scale Integration (VLSI) architectures is being fundamentally reshaped by the intersecting demands of Neuromorphic computing, edge artificial intelligence (AI), and sustainable electronic systems. As traditional CMOS scaling nears its physical limitations, researchers are exploring bio-inspired Neuromorphic designs that mimic the brain's energy-efficient computing mechanisms using spiking neural networks (SNNs), as demonstrated by platforms like Intel’s Loihi and IBM’s True North (Davies et al., 2018; Merolla et al., 2014). In parallel, edge AI is driving the need for VLSI systems capable of performing high-speed, low-latency inference directly on-device, thus reducing reliance on cloud infrastructure. Hardware accelerators such as Eyeriss and Google’s EdgeTPU offer promising solutions through energy-aware architecture and domain-specific design (Chen et al., 2019; Jouppi et al., 2017). These innovations are increasingly evaluated not just on performance, but also on ecological impact. Emerging sustainable VLSI solutions include non-volatile memory technologies like ReRAM and PCM, in memory computing approaches that reduce data movement, and eco-friendly materials like carbon nanotubes and organic semiconductors (Sebastian et al., 2020; Rajendran et al., 2020). However, despite significant advancements, challenges persist in fabrication scalability, algorithm-hardware co-design, and lifecycle sustainability assessment. This paper explores the synergetic evolution of these domains and highlights the critical need for interdisciplinary collaboration to develop future VLSI architectures that are intelligent, efficient, and environmentally responsible. The convergence of Neuromorphic computing, edge AI, and green hardware marks a paradigm shift, positioning VLSI not only as a medium for computation but as a cornerstone of sustainable technological progress.",
       "langue": "en",
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Future VLSI Architectures for Neuromorphic Computing, Edge AI and Sustainable Systems",
+        "resume_court": "Cet article aborde la redéfinition des architectures VLSI face aux exigences du neuromorphique, de l'IA en périphérie et des systèmes durables.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 1,
+          "importance_info": 6,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 8,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 518,
       "tokens_est_embedding": 22,
@@ -6284,8 +6839,8 @@
       "langue_detectee": "en",
       "pretri_score_theme": 0.7622,
       "pretri_theme": "machine learning applied methods optimization robustness security privacy computer vision NLP",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Plafond Recherche informatique atteint (2 fiches max)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.762, coût estimé 337 tokens)",
       "pretri_bucket": "these",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A242"
@@ -7448,8 +8003,8 @@
       "langue_detectee": "en",
       "pretri_score_theme": 0.8004,
       "pretri_theme": "machine learning applied methods optimization robustness security privacy computer vision NLP",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.800, coût estimé 351 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "these",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A290"
@@ -7484,8 +8039,8 @@
       "langue_detectee": "en",
       "pretri_score_theme": 0.7887,
       "pretri_theme": "machine learning applied methods optimization robustness security privacy computer vision NLP",
-      "pretri_decision": "select",
-      "pretri_reason": "Sélectionné (score thème 0.789, coût estimé 339 tokens)",
+      "pretri_decision": "deja_analyse",
+      "pretri_reason": "Analyse déjà présente",
       "pretri_bucket": "these",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A291"
@@ -9227,8 +9782,20 @@
       "date_locale": "2027-04-01T02:00:00+02:00",
       "resume": "Source: Journal of Soft Computing in Civil Engineering. Continuous monitoring of Personal Protective Equipment (PPE) compliance is critical for construction safety. While deep learning models offer automated oversight, their real-world deployment is severely hindered by domain shift; models trained on idealized datasets frequently fail in the visually complex environments of active construction sites. Resolving this discrepancy typically requires economically prohibitive manual annotation of site-specific target data. To address this limitation, this study proposes a label-efficient Semi-Supervised Object Detection (SSOD) framework designed to adapt pre-trained models to unconstrained environments using strictly unlabeled data. Built upon the computationally efficient YOLOv12s architecture, the framework adopts a Teacher-Student learning paradigm updated via an Exponential Moving Average (EMA). The core contribution is a novel context-aware pseudo-label filtering mechanism that enforces geometric spatial association between detected workers and PPE, combined with a dynamic high-confidence bypass. This dual-rule logic effectively suppresses the background artifact false positives that typical standard self-training methods suffer from. The framework was evaluated on a newly introduced dataset of unconstrained smartphone imagery capturing severe operational domain shifts. The proposed model achieved a mean Average Precision (mAP@0.5) of 0.716 on the isolated target domain, delivering an absolute improvement of 20.8% over the model trained on the source data only. These results confirm that the proposed context-aware pipeline successfully mitigates domain shift, providing a deployable solution for site-specific safety monitoring that bypasses the financial and temporal costs of manual target-domain training data annotation.",
       "langue": "en",
-      "statut": "skip_pretri",
-      "analyse": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Label-Efficient PPE Detection in Construction Sites via Context-Aware Semi-Supervised Learning",
+        "resume_court": "Une méthode d'apprentissage semi-supervisé tenant compte du contexte est proposée pour détecter efficacement les équipements de protection individuelle sur les chantiers.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 1,
+          "importance_info": 5,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 8,
+          "fiabilite_et_factuel": 8
+        }
+      },
       "tentatives": 0,
       "tokens_est_titre_resume": 487,
       "tokens_est_embedding": 24,
@@ -9236,11 +9803,714 @@
       "langue_detectee": "en",
       "pretri_score_theme": 0.7757,
       "pretri_theme": "machine learning applied methods optimization robustness security privacy computer vision NLP",
-      "pretri_decision": "skip_budget",
-      "pretri_reason": "Plafond Recherche informatique atteint (2 fiches max)",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.776, coût estimé 339 tokens)",
       "pretri_bucket": "these",
       "pretri_is_duplicate": false,
       "pretri_representant_id": "A364"
+    },
+    {
+      "article_id": "A365",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Apple prévoirait de nouveaux serveurs IA pour 2027",
+      "lien": "https://www.briefia.fr/article/apple-prevoirait-de-nouveaux-serveurs-ia-pour-2027",
+      "date_locale": "2026-12-15T04:05:02+01:00",
+      "resume": "Selon Mark Gurman, Apple prévoit de renouveler les serveurs de Private Cloud Compute en 2027. Les puces destinées à ces serveurs ne sont pas précisées. Apple a annoncé une extension de son infrastructure à des GPU NVIDIA hébergés sur Google Cloud.",
+      "langue": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Apple prévoirait de nouveaux serveurs IA pour 2027",
+        "resume_court": "Selon des indiscrétions, Apple prévoit de renouveler son infrastructure de serveurs dédiés au cloud pour l'IA en 2027.",
+        "ids_articles_proches": [
+          "A17"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 5,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 5,
+          "fiabilite_et_factuel": 6
+        }
+      },
+      "tentatives": 0,
+      "tokens_est_titre_resume": 75,
+      "tokens_est_embedding": 75,
+      "tokens_est_analyse": 332,
+      "pretri_score_theme": 0.7296,
+      "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.730, coût estimé 332 tokens)",
+      "pretri_bucket": "info",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A365"
+    },
+    {
+      "article_id": "A366",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "GitLab travaille à désactiver ses instructions invisibles",
+      "lien": "https://www.briefia.fr/article/gitlab-travaille-a-desactiver-ses-instructions-invisibles",
+      "date_locale": "2026-12-15T03:09:15+01:00",
+      "resume": "GitLab travaille à désactiver par défaut les consignes invisibles destinées aux agents IA. Ces consignes présentaient GitLab CLI comme obligatoire et demandaient de consulter README.md et AGENTS.md. Selon Krishnavamsi Gujju, le README ciblé a changé 12 fois entre octobre et mi-novembre.",
+      "langue": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "GitLab travaille à désactiver ses instructions invisibles",
+        "resume_court": "GitLab envisage de désactiver par défaut des consignes invisibles adressées aux agents IA pour éviter des comportements induits.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 3,
+          "importance_info": 5,
+          "impact_temporel_actuel": 5,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0,
+      "tokens_est_titre_resume": 87,
+      "tokens_est_embedding": 87,
+      "tokens_est_analyse": 344,
+      "pretri_score_theme": 0.7425,
+      "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.743, coût estimé 344 tokens)",
+      "pretri_bucket": "info",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A366"
+    },
+    {
+      "article_id": "A367",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Cloudflare avance de deux ans ses protections face à l'IA",
+      "lien": "https://www.briefia.fr/article/cloudflare-avance-de-deux-ans-ses-protections-face-a-l-ia",
+      "date_locale": "2026-12-15T03:07:03+01:00",
+      "resume": "Cloudflare a avancé de deux ans son calendrier de renforcement des protections après un avertissement de la National Security Agency. Un accord annoncé lundi dépasse 8,6 milliards de dollars sur sept ans avec une entreprise américaine d'IA non identifiée. Matthew Prince prévoit deux années de perturbations en cybersécurité.",
+      "langue": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Cloudflare avance de deux ans ses protections face à l'IA",
+        "resume_court": "Cloudflare accélère son calendrier de sécurité après des alertes de la NSA et annonce un accord majeur de plusieurs milliards de dollars.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 4,
+          "importance_info": 7,
+          "impact_temporel_actuel": 6,
+          "profondeur_technique_ou_scientifique": 6,
+          "fiabilite_et_factuel": 7
+        }
+      },
+      "tentatives": 0,
+      "tokens_est_titre_resume": 96,
+      "tokens_est_embedding": 96,
+      "tokens_est_analyse": 344,
+      "pretri_score_theme": 0.7192,
+      "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.719, coût estimé 344 tokens)",
+      "pretri_bucket": "info",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A367"
+    },
+    {
+      "article_id": "A368",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Surge AI réduit ses ventes de données en Chine",
+      "lien": "https://www.briefia.fr/article/surge-ai-reduit-ses-ventes-de-donnees-en-chine",
+      "date_locale": "2026-12-15T03:05:21+01:00",
+      "resume": "Surge AI confirme une réduction de ses ventes aux entreprises chinoises. Des élus américains demandent des explications à Surge AI, Mercor, AfterQuery et Turing. Mercor affirme que les laboratoires chinois représentent moins de 1% de ses revenus.",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 74,
+      "tokens_est_embedding": 74,
+      "tokens_est_analyse": 330,
+      "pretri_score_theme": 0.6878,
+      "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
+      "pretri_decision": "skip_duplicate",
+      "pretri_reason": "Doublon probable du cluster (représentant: A69)",
+      "pretri_bucket": "info",
+      "pretri_is_duplicate": true,
+      "pretri_representant_id": "A69"
+    },
+    {
+      "article_id": "A369",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Lovesac : l'IA conseillerait d'attendre des remises de 40 %",
+      "lien": "https://www.briefia.fr/article/lovesac-l-ia-conseillerait-d-attendre-des-remises-de-40",
+      "date_locale": "2026-12-15T02:19:11+01:00",
+      "resume": "Lovesac affirme que des assistants IA recommandaient d'attendre des remises de 40 %. Les ventes nettes Internet atteignent 29,0 millions de dollars, en baisse de 22,2 % sur un an selon l'entreprise. Lovesac a rétabli ses anciens tarifs catalogue, selon sa présidente Mary Fox.",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 84,
+      "tokens_est_embedding": 85,
+      "tokens_est_analyse": 343,
+      "pretri_score_theme": 0.6341,
+      "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Budget tokens info insuffisant (343 > 239 restants)",
+      "pretri_bucket": "info",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A369"
+    },
+    {
+      "article_id": "A370",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Meta : jusqu'à 80 millions de dollars prévus pour des livres",
+      "lien": "https://www.briefia.fr/article/meta-jusqu-a-80-millions-de-dollars-prevus-pour-des-livres",
+      "date_locale": "2026-12-15T02:15:06+01:00",
+      "resume": "Meta avait prévu jusqu'à 80 millions de dollars pour acheter des livres destinés à ses IA. Des salariés ont proposé de porter la numérisation à 20 millions d'ouvrages. Meta invoque une décision de juin 2025 concernant Anthropic pour défendre sa pratique.",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 79,
+      "tokens_est_embedding": 79,
+      "tokens_est_analyse": 339,
+      "pretri_score_theme": 0.7249,
+      "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
+      "pretri_decision": "skip_duplicate",
+      "pretri_reason": "Doublon probable du cluster (représentant: A4)",
+      "pretri_bucket": "info",
+      "pretri_is_duplicate": true,
+      "pretri_representant_id": "A4"
+    },
+    {
+      "article_id": "A371",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "SpaceX obtient un accord foncier pour Colossus 3, prévu à 6GW",
+      "lien": "https://www.briefia.fr/article/spacex-obtient-un-accord-foncier-pour-colossus-3-prevu-a-6gw",
+      "date_locale": "2026-12-15T02:13:31+01:00",
+      "resume": "La commission de zonage du comté de Cochise a validé l'implantation de Colossus 3 par 7 voix contre 2. Selon le bureau de la procureure générale de l'Arizona, le campus nécessiterait près de 20% de la capacité actuelle de production électrique de l'État. SpaceX souhaite commencer le chantier en avril 2027, mais doit encore obtenir un permis de construire.",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 105,
+      "tokens_est_embedding": 105,
+      "tokens_est_analyse": 346,
+      "pretri_score_theme": 0.6541,
+      "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Budget tokens info insuffisant (346 > 239 restants)",
+      "pretri_bucket": "info",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A371"
+    },
+    {
+      "article_id": "A372",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "Cyberattaques par IA : plus de 80 agences américaines ciblées",
+      "lien": "https://www.briefia.fr/article/cyberattaques-par-ia-plus-de-80-agences-americaines-ciblees",
+      "date_locale": "2026-12-15T02:09:07+01:00",
+      "resume": "Plus de 80 organismes publics américains ont été ciblés en 13 heures entre le 9 et le 10 décembre. Des identifiants du personnel et des fichiers de messagerie ont été exposés, notamment à la NASA. Microsoft demande l'installation immédiate des correctifs et une recherche de traces d'intrusion.",
+      "langue": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Cyberattaques par IA : plus de 80 agences américaines ciblées",
+        "resume_court": "Plus de 80 organismes publics américains ont été ciblés par des cyberattaques, incitant Microsoft à recommander l'installation urgente de correctifs.",
+        "ids_articles_proches": [
+          "A65"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 8,
+          "impact_temporel_actuel": 9,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0,
+      "tokens_est_titre_resume": 89,
+      "tokens_est_embedding": 90,
+      "tokens_est_analyse": 346,
+      "pretri_score_theme": 0.7568,
+      "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.757, coût estimé 346 tokens)",
+      "pretri_bucket": "info",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A372"
+    },
+    {
+      "article_id": "A373",
+      "categorie": "Avancé informatique",
+      "source": "Brief IA — L'actualité de l'IA en français",
+      "titre": "OpenAI dévoile Skydive, annoncé plus de 10× plus rapide",
+      "lien": "https://www.briefia.fr/article/openai-devoile-skydive-annonce-plus-de-10-plus-rapide",
+      "date_locale": "2026-12-15T02:07:04+01:00",
+      "resume": "OpenAI annonce Skydive plus de 10× plus rapide que les capacités actuelles de ChatGPT pour commander un ordinateur. L'accès passe par la ChatGPT Desktop App sur macOS, avec des restrictions territoriales pour Pro. OpenAI assure ne conserver ni images, ni vidéos, ni sons transmis par Skydive.",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 87,
+      "tokens_est_embedding": 88,
+      "tokens_est_analyse": 343,
+      "pretri_score_theme": 0.71,
+      "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
+      "pretri_decision": "skip_duplicate",
+      "pretri_reason": "Doublon probable du cluster (représentant: A374)",
+      "pretri_bucket": "info",
+      "pretri_is_duplicate": true,
+      "pretri_representant_id": "A374"
+    },
+    {
+      "article_id": "A374",
+      "categorie": "Avancé informatique",
+      "source": "FRENCHWEB.FR — Tech, innovation et économie numérique",
+      "titre": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
+      "lien": "https://www.frenchweb.fr/breaking-news/avec-skydive-openai-permet-de-piloter-son-mac-a-la-voix-depuis-chatgpt/674a23d1-29a0-42ba-9727-771e0d9b32c0?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "date_locale": "2026-12-15T05:59:05+01:00",
+      "resume": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
+      "langue": null,
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
+        "resume_court": "OpenAI introduit Skydive, une fonctionnalité permettant de contrôler un Mac vocalement via ChatGPT.",
+        "ids_articles_proches": [
+          "A51",
+          "A373",
+          "A42",
+          "A48",
+          "A40",
+          "A56"
+        ],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 5,
+          "importance_info": 7,
+          "impact_temporel_actuel": 7,
+          "profondeur_technique_ou_scientifique": 7,
+          "fiabilite_et_factuel": 8
+        }
+      },
+      "tentatives": 0,
+      "tokens_est_titre_resume": 36,
+      "tokens_est_embedding": 36,
+      "tokens_est_analyse": 335,
+      "pretri_score_theme": 0.7308,
+      "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.731, coût estimé 335 tokens)",
+      "pretri_bucket": "info",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A374"
+    },
+    {
+      "article_id": "A375",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Au G20, les Européens opposent à Vladimir Poutine un bloc uni en soutien à l’Ukraine",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html",
+      "date_locale": "2026-12-15T05:31:17+01:00",
+      "resume": "Réunis à Miami sous la houlette de Donald Trump, les dirigeants des puissances européennes ont réfuté à tour de rôle, lundi, le discours prononcé en visioconférence par le président russe, dans lequel il a tenté de faire porter sur ses voisins la responsabilité de la guerre en Ukraine.",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 93,
+      "tokens_est_embedding": 93,
+      "tokens_est_analyse": 374,
+      "pretri_score_theme": 0.7331,
+      "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+      "pretri_decision": "skip_duplicate",
+      "pretri_reason": "Doublon probable du cluster (représentant: A123)",
+      "pretri_bucket": "global",
+      "pretri_is_duplicate": true,
+      "pretri_representant_id": "A123"
+    },
+    {
+      "article_id": "A376",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Le réseau 2G disparaît définitivement en France, mardi",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/15/le-reseau-2g-disparait-definitivement-en-france-mardi_6821731_3234.html",
+      "date_locale": "2026-12-15T04:15:16+01:00",
+      "resume": "Après Orange en octobre, les opérateurs Bouygues Telecom et SFR vont éteindre leurs réseaux 2G. Plusieurs appareils sont concernés comme certains systèmes d’alarme d’ascenseurs, qui fonctionnent comme des téléphones pour joindre un centre d’assistance.",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 77,
+      "tokens_est_embedding": 77,
+      "tokens_est_analyse": 351,
+      "pretri_score_theme": 0.6776,
+      "pretri_theme": "technologie numérique impact sociétal régulation désinformation plateformes",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Budget tokens global insuffisant (351 > 215 restants)",
+      "pretri_bucket": "global",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A376"
+    },
+    {
+      "article_id": "A377",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Affaire Claude Jean-Pierre en Guadeloupe : deux gendarmes jugés en 2027 pour homicide involontaire après la mort d’un retraité à la suite d’un contrôle routier",
+      "lien": "https://www.lemonde.fr/outre-mer/article/2026/12/15/affaire-claude-jean-pierre-en-guadeloupe-deux-gendarmes-juges-en-2027-pour-homicide-involontaire-apres-la-mort-d-un-retraite-a-la-suite-d-un-controle-routier_6821665_1840826.html",
+      "date_locale": "2026-12-15T02:59:22+01:00",
+      "resume": "Claude Jean-Pierre est tombé inanimé après avoir été extrait de son véhicule lors d’un contrôle routier en 2020. Il est mort plusieurs jours plus tard au CHU de Pointe-à-Pitre, une affaire qui a connu un grand retentissement dans l’archipel.",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 101,
+      "tokens_est_embedding": 101,
+      "tokens_est_analyse": 401,
+      "pretri_score_theme": 0.6632,
+      "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Budget tokens global insuffisant (401 > 215 restants)",
+      "pretri_bucket": "global",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A377"
+    },
+    {
+      "article_id": "A378",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Un policier blessé par balles à Paris, le tireur s’est suicidé",
+      "lien": "https://www.lemonde.fr/societe/article/2026/12/14/policier-blesse-par-balles-a-paris-le-tireur-presume-retourne-l-arme-contre-lui_6821631_3224.html",
+      "date_locale": "2026-12-14T23:45:57+01:00",
+      "resume": "L’enquête privilégie la piste d’un différend conjugal, écartant pour l’instant toute motivation terroriste.",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 43,
+      "tokens_est_embedding": 43,
+      "tokens_est_analyse": 323,
+      "pretri_score_theme": 0.6794,
+      "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Budget tokens global insuffisant (323 > 215 restants)",
+      "pretri_bucket": "global",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A378"
+    },
+    {
+      "article_id": "A379",
+      "categorie": "Les grandes info du jour",
+      "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+      "titre": "Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur du FBI et bête noire de Donald Trump",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/15/etats-unis-la-justice-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi-et-bete-noire-de-donald-trump_6821634_3210.html",
+      "date_locale": "2026-12-15T02:22:06+01:00",
+      "resume": "Un juge nommé par Donald Trump a estimé que les procureurs n’avaient pas réussi à faire inculper l’ancien fonctionnaire devant un « grand jury » avant l’expiration du délai de dix ans et que l’exécutif ne pouvait pas « sanctionner à sa guise ».",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 91,
+      "tokens_est_embedding": 91,
+      "tokens_est_analyse": 380,
+      "pretri_score_theme": 0.6748,
+      "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+      "pretri_decision": "skip_duplicate",
+      "pretri_reason": "Doublon probable du cluster (représentant: A145)",
+      "pretri_bucket": "global",
+      "pretri_is_duplicate": true,
+      "pretri_representant_id": "A145"
+    },
+    {
+      "article_id": "A380",
+      "categorie": "Les grandes info du jour",
+      "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "titre": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez",
+      "date_locale": "2026-12-15T03:05:07+01:00",
+      "resume": "Près d'un an après la capture de Nicolas Maduro, la présidente par intérim du Venezuela, Delcy Rodriguez, a annoncé lundi la grâce de 1 200 personnes poursuivies ou condamnées pour des actes de violence et de déstabilisation politique.",
+      "langue": null,
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 76,
+      "tokens_est_embedding": 77,
+      "tokens_est_analyse": 354,
+      "pretri_score_theme": 0.6846,
+      "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Budget tokens global insuffisant (354 > 215 restants)",
+      "pretri_bucket": "global",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A380"
+    },
+    {
+      "article_id": "A381",
+      "categorie": "Thèses reconnues",
+      "source": "HAL (Thèses doctorat informatique)",
+      "titre": "Profils d'accès mémoire et analyse pire-cas d'interférences dans les systèmes temps réel multicœurs Memory access profiles and worst-case interference analysis for multi-core real timesystems.",
+      "lien": "https://theses.hal.science/tel-05908895v1",
+      "date_locale": "2026-12-14T18:25:06+01:00",
+      "resume": "Auteurs: Hector Chabot. Les systèmes temps réel stricts doivent garantir le respect des échéances de leurs tâches, ce qui nécessite d’estimer leur pire temps d’exécution. Dans un contexte multicœurs, cette estimation doit intégrer les délais liés aux conflits d’accès à la mémoire partagée, dénommés contentions, dans une étape d’analyse d’interférences. Nous considérons les méthodes d’analyse d’interférences estimant les contentions à partir de profils d’accès mémoire extraits par analyse statique, caractérisant une borne supérieure sûre du nombre d’accès à la mémoire partagée WCMA réalisés par le programme. Les profils de l’état de l’art couramment utilisés en analyse d’interférences prennent la forme de fonctions de WCMA constantes, qui n’expriment aucune information sur la date de réalisation des accès, induisant un excès de pessimisme lors de l’estimation des contentions. Notre première contribution introduit les fonctions de WCMA non constantes, qui expriment la distribution temporelle des accès mémoire en fonction du temps écoulé depuis le début de l’exécution du code analysé. Notre seconde contribution propose un algorithme d’analyse d’interférences exploitant ces fonctions de WCMA non constantes, réduisant le pessimisme de l’estimation des contentions en exploitant la localité temporelle des accès. Hard real-time systems must guarantee that the deadlines of their tasks are met, which requires estimating their worst-case timing behavior. In a multicore context, this estimation must account for the delays caused by conflicting accesses to shared memory, referred to as contentions, during an interference analysis step. We consider interference analysis methods that estimate contentions from memory access profiles extracted through static analysis, characterizing a safe upper bound on the Worst-Case number of shared Memory Accesses WCMA performed by the code under analysis. State-of-the-art profiles commonly used in interference analysis take the form of constant WCMA functions, which do not express any information about when accesses occur during execution, inducing an excess of pessimism during contention estimation. Our first contribution introduces non-constant WCMA functions, which express the temporal distribution of memory accesses as a function of the time elapsed since the beginning of the execution of the code under analysis. Our second contribution proposes an interference analysis algorithm exploiting these non-constant WCMA functions, reducing the pessimism of contention estimation by exploiting the temporal locality of accesses.",
+      "langue": "fr",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Profils d'accès mémoire et analyse pire-cas d'interférences dans les systèmes temps réel multicœurs",
+        "resume_court": "Cette thèse d'Hector Chabot s'intéresse à l'estimation du pire temps d'exécution dans les systèmes temps réel stricts sur architectures multicœurs.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 0,
+          "importance_info": 6,
+          "impact_temporel_actuel": 2,
+          "profondeur_technique_ou_scientifique": 9,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0,
+      "tokens_est_titre_resume": 696,
+      "tokens_est_embedding": 48,
+      "tokens_est_analyse": 363,
+      "langue_detectee": "fr",
+      "pretri_score_theme": 0.8027,
+      "pretri_theme": "thèse doctorat informatique systèmes logiciels vérification formelle sécurité méthodes formelles",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.803, coût estimé 363 tokens)",
+      "pretri_bucket": "these",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A381"
+    },
+    {
+      "article_id": "A382",
+      "categorie": "Thèses reconnues",
+      "source": "HAL (Thèses doctorat informatique)",
+      "titre": "Comprendre et concevoir l'expérience utilisateur des démarches low-tech : pratiques, usages et esthétique de l’interaction Understanding and designing low-tech user experience : practices, uses and aesthetics of interaction",
+      "lien": "https://theses.hal.science/tel-05908889v1",
+      "date_locale": "2026-12-14T18:21:06+01:00",
+      "resume": "Auteurs: Rémi Duhamel. Les initiatives de bifurcation écologique restent souvent ancrées dans un optimisme technologique, privilégiant l'efficacité et l'innovation incrémentale. À l'inverse, les démarches low-tech proposent une voie alternative et radicale pour redéfinir les modalités et objectifs de la conception soutenable. Néanmoins, si les initiatives low-tech sont nombreuses, leur diffusion reste limitée. Ce travail de thèse examine comment les théories et méthodes de l'expérience utilisateur peuvent contribuer à une plus large diffusion des pratiques low-tech.Une première étude empirique, fondée sur 14 entretiens avec des concepteurs low-tech, propose une caractérisation des démarches low-tech par une analyse des pratiques de conception. Après avoir cadré le concept de low-tech, nous identifions certaines particularités de la conception low-tech, ainsi que trois perspectives (Durabilité, Sobriété, Autonomie), qui coexistent et s'articulent au sein des pratiques de nos participants. Les résultats mettent en évidence une esthétique de l'interaction qui s'écarte du paradigme de la commodité, de la satisfaction et de l'efficience, privilégiant l'implication de l'utilisateur et révélant un décalage entre les pratiques de conception low-tech et les théories de l'expérience utilisateur.Pour aborder ce décalage, une seconde étude s'appuie sur le programme de recherche citoyenne Biosphère Urbaine, dans lequel 235 participants ont construit et utilisé, pendant quatre mois, cinq systèmes low-tech domestiques. Les données sur l'expérience utilisateur, recueillies par des questionnaires et entretiens UX Curve, révèlent des expériences eudémoniques, associées à des valeurs d'écologie et d'autonomie. Elles distinguent la friction négative, liée à un manque d'utilisabilité, de la friction constructive, porteuse de sens lorsqu'elle s'inscrit dans une esthétique cohérente. Les analyses mettent également en évidence le rôle central de la construction des systèmes dans le développement de l'autonomie technique et l'attachement aux objets, et invitent à considérer la fabrication comme une étape à part entière de l'expérience utilisateur low-tech.Nos résultats empiriques sont ensuite traduits en ressources pour la conception d'expérience utilisateur. Onze principes sont formulés autour de quatre registres clés des démarches low-tech : l'espace de conception, la pratique du design, la friction et l'ancrage axiologique. Les principes autour de la friction et de l'espace de conception font l'objet d'une exploration plus poussée. Nous précisons l'esthétique de la friction constructive à travers la critique interactionnelle d'un ensemble d'artefacts low-tech. Nous la décrivons comme ancrée dans une dialogie entre effort choisi et structures de satisfactions eudémoniques, avant de proposer une série de principes pour en guider la conception. Finalement, nous positionnons le format du tutoriel Do It Yourself comme une situation de conception susceptible de constituer un levier d’intervention privilégié pour une conception centrée utilisateur low-tech. Nous proposons de déplacer le centre de gravité de la conception de l'expérience, d'un artefact figé vers la proposition de ressources pour l'action future, favorisant la montée en compétence et l'agentivité des utilisateurs.Plus largement, ce travail de thèse positionne la conception de l'expérience utilisateur comme une opportunité pour la diffusion élargie des pratiques low-tech. Il ouvre des pistes concrètes pour faire évoluer les finalités du design, de la commodité, de l'hédonisme et de la performance vers la sobriété et l'autonomie, et invite à penser la conception soutenable en dehors d'un cadrage technocratique de la bifurcation écologique. Sustainability discourse often remains framed by techno‑optimism, prioritizing seamless efficiency and incremental green innovation. Conversely, low-tech approaches propose an alternative and radical pathway for redefining the modalities and objectives of sustainable design. Nevertheless, while low-tech initiatives are numerous, their diffusion remains limited. This thesis examines how user experience theories and methods can contribute to broader dissemination of low-tech approaches.A first empirical study, based on 14 interviews with low-tech designers, characterizes low-tech approaches through an analysis of design practices. After framing the concept of low-tech, we identify distinctive features of low-tech design, as well as three perspectives (Sustainability, Sufficiency, Autonomy) that coexist and intertwine within participants' practices. The findings reveal an aesthetic of interaction that departs from the paradigm of convenience, satisfaction, and efficiency, instead foregrounding user involvement and exposing a gap between low-tech and user experience design practices.To address this gap, a second study draws on the Biosphère Urbaine citizen research program, in which 235 participants built and used five domestic low-tech systems over four months. Data on user experience, collected through questionnaires and UX Curve interviews, reveal eudaimonic experiences associated with values of sustainability and autonomy. We also distinguish negative friction, linked to a lack of usability, from meaningful friction, which carries meaning when embedded in the correct aesthetic. The analyses also highlight the central role of system construction in developing technical autonomy and object attachment, emphasizing fabrication as a distinct stage of the low-tech user experience.Our empirical findings are then translated into resources for user experience design. Eleven principles are formulated and organized around four stakes of low-tech approaches: design space, design practice, friction, and axiological grounding. The principles concerning friction and the design space are further explored. We refine the aesthetics of meaningful friction through the interactional critique of a set of low-tech artifacts, describing it as grounded in a dialogic relationship between chosen effort and eudaimonic satisfaction, before proposing a set of principles to guide its design. Finally, through a research-through-design process, we position the tutorial format as a sustainable design space for user-centered design. We advocate shifting the center of gravity of experience design away from a fixed artifact and toward providing resources for future action, fostering user skill development and agency.More broadly, this thesis positions user experience design as a lever for the broader dissemination of low-tech practices. It contributes to the movement that aims to shift the goal of design away from convenience, hedonism, and performance, toward sufficiency and autonomy, while calling for sustainable design to be considered beyond a technocratic framing of sustainability.",
+      "langue": "fr",
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 1769,
+      "tokens_est_embedding": 56,
+      "tokens_est_analyse": 371,
+      "langue_detectee": "fr",
+      "pretri_score_theme": 0.7649,
+      "pretri_theme": "apprentissage automatique intelligence artificielle traitement automatique du langage vision robotique",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Plafond Thèses reconnues atteint (4 fiches max)",
+      "pretri_bucket": "these",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A382"
+    },
+    {
+      "article_id": "A383",
+      "categorie": "Thèses reconnues",
+      "source": "HAL (Thèses doctorat informatique)",
+      "titre": "Apprentissage auto-supervisé pour les problèmes inverses, avec applications au declipping et à la reconstruction de phase Self-supervised learning for inverse problems, with application to declipping and phase retrieval",
+      "lien": "https://theses.hal.science/tel-05908791v1",
+      "date_locale": "2026-12-14T17:36:13+01:00",
+      "resume": "Auteurs: Victor Sechaud. Cette thèse se place dans le cadre des problèmes inverses dont l'objectif est de reconstruire des signaux à partir de mesures bruitées et incomplètes obtenues par un processus d'observation physique. Les problèmes inverses apparaissent dans diverses applications scientifiques et industrielles telles que l'imagerie médicale, la microscopie, la photographie, la télédétection ou encore en astronomique. La résolution de ces problèmes inverses soulève plusieurs défis majeurs : (i) la réduction du nombre de mesures requises, pour optimiser les temps d'acquisition (souvent liés au coût); (ii) l'efficacité algorithmique, afin de minimiser le coût computationnel et permettre un traitement en temps réel ; (iii) la quantification de la variance et des incertitudes liées aux reconstructions.Divers familles de reconstructions sont développées au fil du temps, notamment les méthodes linéaires, l'optimisation variationnelle et les approches basées sur l'apprentissage. Ces dernières années, les méthodes d'apprentissage profond ont permis d'obtenir des résultats à l'état de l'art dans diverses applications, en s'appuyant sur un ensemble de données d'entraînement pour identifier les structures sous-jacentes des signaux.Cependant, l'approche conventionnelle de l'apprentissage profond repose sur la disponibilité de données dites « vérité terrain » des signaux parfaits appariés aux mesures. Dans de nombreux contextes, comme l'imagerie spatiale ou médicale, l'obtention de ces données « propres » est soit extrêmement coûteuse, soit tout simplement impossible. Un des enjeux actuels réside donc dans la capacité d'entraîner des modèles performants en l'absence de références. Ce travail de thèse s'inscrit dans cette dynamique en proposant des solutions fondées sur l'apprentissage auto-supervisé. L'objectif est de développer des méthodes capables d'apprendre les mécanismes de reconstruction à partir de mesures brutes uniquement, en exploitant les redondances de l'information intrinsèques aux données pour s'affranchir de la dépendance aux vérités terrain. La plupart des méthodes d'apprentissage auto-supervisé se limitent aux problèmes inverses linéaires, excluant ainsi de nombreuses configurations d'imagerie réelles telles que la ptychographie ou l'imagerie à grande dynamique. Dans cette thèse nous étendons les méthodes d'apprentissage auto-supervisé en différents points : (i) Nous proposons une nouvelle méthode, appelée « equivariant splitting », valable pour une grande famille de problèmes inverses. Nous montrons que dans le cadre linéaire et sous des propriétés d'invariance des signaux par rapport à des groupes de transformations, notre méthode est un estimateur sans biais de la méthode supervisée. (ii) Nous proposons à partir de travaux faits pour les problèmes linéaires, des méthodes pour les problèmes non linéaires de declipping et de reconstruction de phase. Dans ce cadre, nous donnons des conditions suffisantes permettant d'apprendre à partir des mesures uniquement, ainsi qu'une fonction de perte auto-supervisée pouvant être utilisée pour entraîner des réseaux de reconstruction. Les expériences sur des données variées montrent que les approches proposées sont presque aussi efficaces que les approches entièrement supervisées, bien qu'elles reposent uniquement sur des mesures pour l'apprentissage. This thesis focuses on inverse problems, which aim to reconstruct signals from noisy and incomplete measurements obtained via a physical observation process. Inverse problems arise in various scientific and industrial applications, such as medical imaging, photography, microscopy, remote sensing, and astronomy. Solving these inverse problems presents several major challenges: (i) reducing the required number of measurements to optimize acquisition time (often linked to cost); (ii) algorithmic efficiency to minimize computational cost and enable real-time processing; and (iii) quantifying the variance and uncertainties associated with the reconstructions.Various reconstruction frameworks have evolved over time, including linear methods, variational optimisation and learning based approaches. In recent years, deep learning methods have obtain state-of-the-art results in various applications, by relying on a training dataset to identify underlying signal structures.However, conventional deep learning requires \"ground truth\" data, comprising perfect signals paired with measurements. In the context of astronomical or medical imaging, acquiring such clean data is highly expensive or impossible. A current challenge therefore lies in the ability to train effective models without reference data. This thesis addresses this issue by proposing solutions based on self-supervised learning. The objective is to develop methods capable of learning reconstruction mechanisms solely from raw measurements, exploiting intrinsic data redundancies to eliminate the dependence on ground truth.Most self-supervised learning methods are limited to linear inverse problems, thereby excluding many real-world imaging scenarios such as ptychography or high-dynamic-range imaging. In this thesis, we extend self-supervised learning methods in several ways: (i) We propose a novel method, called \"equivariant splitting\", applicable to a broad class of inverse problems. We demonstrate that, in the linear setting and assuming signal invariance properties to transformation groups, our method provides an unbiased estimator of the supervised method. (ii) Building on work conducted for linear problems, we propose methods for the nonlinear problems of declipping and phase retrieval. In this context, we provide sufficient conditions for learning from solely measurements, alongside a self-supervised loss function to train reconstruction networks. Experiments on diverse datasets demonstrate that the proposed approach is nearly as effective as fully supervised approaches, despite relying exclusively on measurements for training.",
+      "langue": "fr",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Apprentissage auto-supervisé pour les problèmes inverses, avec applications au declipping et à la reconstruction de phase",
+        "resume_court": "Thèse de Victor Sechaud sur l'utilisation de l'apprentissage auto-supervisé pour résoudre des problèmes inverses de reconstruction de signaux.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 0,
+          "importance_info": 6,
+          "impact_temporel_actuel": 2,
+          "profondeur_technique_ou_scientifique": 9,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0,
+      "tokens_est_titre_resume": 1552,
+      "tokens_est_embedding": 55,
+      "tokens_est_analyse": 370,
+      "langue_detectee": "fr",
+      "pretri_score_theme": 0.8291,
+      "pretri_theme": "apprentissage automatique intelligence artificielle traitement automatique du langage vision robotique",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.829, coût estimé 370 tokens)",
+      "pretri_bucket": "these",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A383"
+    },
+    {
+      "article_id": "A384",
+      "categorie": "Thèses reconnues",
+      "source": "HAL (Thèses doctorat informatique)",
+      "titre": "Analyser la circulation des concepts dans des corpus patrimoniaux bruités : le cas du fonds Jean-Martin Charcot Analyzing the circulation of concepts in noisy heritage corpora: the case of the Jean-Martin Charcot collection",
+      "lien": "https://theses.hal.science/tel-05908687v1",
+      "date_locale": "2026-12-14T17:07:24+01:00",
+      "resume": "Auteurs: Ljudmila Petkovic. Les études computationnelles des circulations culturelles et intellectuelles occupent une place croissante dans les humanités numériques (HN). Cette thèse propose une étude interdisciplinaire, à la croisée des HN et du traitement automatique des langues (TAL), valorisant le fonds patrimonial de Jean-Martin Charcot, fondateur de la neurologie moderne. Elle quantifie l'impact scientifique de Charcot au moyen de l'extraction automatique de la terminologie (Automatic Term Extraction, ATE), appliquée à un corpus issu de ses archives, afin de suivre la circulation de ses concepts médicaux dans les écrits de son réseau (Bourneville, de la Tourette, Babinski). L'objectif est double : (i) formaliser une approche numérique pour retracer l'évolution des concepts médicaux, puis (ii) l'appliquer au cas de Charcot. Dans l'ATE, ces concepts sont abordés comme des termes candidats ou des entités nommées (EN) propres à un domaine, détectables par des patrons morpho-syntaxiques et pondérés selon diverses métriques. Deux hypothèses guident ce travail : certains termes médicaux liés à Charcot ont été repris de manière significative dans les écrits de son réseau (H1), et ces termes sont détectables automatiquement (H2). Cette thèse apporte trois contributions. La première est conceptuelle : nous proposons une définition opératoire du concept et de sa circulation, à l'échelle d'un corpus. La deuxième est la construction d'un corpus numérique interrogeable, structuré en XML-TEI à partir d'archives numérisées et OCRisées, donc bruitées. Ce volet évalue aussi l'apport limité de la correction post-OCR en aval. La troisième est un cadre d'évaluation de l'impact à trois niveaux complémentaires : (a) l'exploration outillée des corpus, (b) l'ATE et (c) l'analyse relationnelle de Charcot comme entité du graphe de connaissances Wikidata. En nous appuyant sur une liste de référence de concepts charcotiens, nous comparons plusieurs familles de méthodes d'extraction (linguistiques, statistiques, neuronales et une extraction guidée par un grand modèle de langue, LLM). L'extraction guidée par un LLM se révèle la plus fiable, sans qu'aucune mesure isolée n'y parvienne complètement. Nos résultats confirment H2 et valident inégalement H1 : quelques concepts emblématiques, l'hystérie et l'épilepsie en tête, sont largement repris, tandis qu'une longue traîne n'émerge que par les méthodes les plus fines. Les méthodes automatiques valent ainsi comme des dispositifs d'orientation, produisant des indices de circulation à interpréter plutôt qu'une vérité historique, dans un cadre reproductible et généralisable à d'autres fonds patrimoniaux. Computational studies of cultural and intellectual circulation play an increasingly important role in the Digital Humanities (DH). This thesis offers an interdisciplinary study, at the intersection of DH and Natural Language Processing (NLP), valorizing the patrimonial collection of Jean-Martin Charcot, the founder of modern neurology. It quantifies Charcot’s scientific impact through Automatic Term Extraction (ATE), applied to a corpus derived from his archives, in order to trace the circulation of his medical concepts in the writings of his network (Bourneville, de la Tourette, Babinski). Its objective is twofold: (i) to formalize a computational approach for tracking the evolution of medical concepts, and (ii) to apply it to the case of Charcot. In ATE, these concepts are treated as candidate terms or named entities (NE) specific to a domain, detectable through morpho-syntactic patterns and weighted according to various metrics. Two hypotheses guide this work: certain medical terms linked to Charcot were significantly echoed in his network’s writings (H1), and these terms are automatically detectable (H2). This thesis makes three contributions. The first is conceptual: we propose an operational definition of the concept and its circulation, at the scale of a corpus. The second is a searchable digital corpus, structured in XML-TEI, built from digitized and OCR-processed (and therefore noisy) archives. This component also assesses the limited benefit of post-OCR correction downstream. The third is a multi-level framework for evaluating impact, at three complementary levels: (a) tool-based corpus exploration, (b) ATE, and (c) the relational analysis of Charcot as an entity in the Wikidata knowledge graph. Based on a reference list of Charcotian concepts, we compare several families of extraction methods (linguistic, statistical, neural, and an extraction guided by a large language model, LLM). The LLM-guided extraction proves the most reliable, though no single measure achieves this fully. Our results confirm H2 and partially validate H1: a few emblematic concepts, hysteria and epilepsy foremost, are widely echoed, while a long tail emerges only through the most fine-grained methods. Automatic methods thus act as orientation devices, producing cues of circulation to be interpreted rather than a historical truth, within a reproducible framework generalizable to other collections.",
+      "langue": "fr",
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 1329,
+      "tokens_est_embedding": 56,
+      "tokens_est_analyse": 371,
+      "langue_detectee": "fr",
+      "pretri_score_theme": 0.7701,
+      "pretri_theme": "apprentissage automatique intelligence artificielle traitement automatique du langage vision robotique",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Plafond Thèses reconnues atteint (4 fiches max)",
+      "pretri_bucket": "these",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A384"
+    },
+    {
+      "article_id": "A385",
+      "categorie": "Thèses reconnues",
+      "source": "HAL (Thèses doctorat informatique)",
+      "titre": "Flexible querying of musical score databases : from theoretical foundations to the design and implementation in a digital score library Interrogation flexible des bases de données de partitions musicales : des fondements théoriques à la conception et à la mise en œuvre dans une bibliothèque de partitions numériques",
+      "lien": "https://theses.hal.science/tel-05908543v1",
+      "date_locale": "2026-12-14T16:31:06+01:00",
+      "resume": "Auteurs: Adel Aly. This thesis addresses the representation and querying of symbolic musical scores from a database perspective, with a particular focus on flexible melodic pattern searching. Existing approaches fail to capture relevant musical variations or local note deviations. To overcome these limitations, we propose a framework for flexible querying, based on an algebraic model of musical data, where scores are represented as temporal structures and accessed via selection operators. Cette thèse traite de la représentation et de l’interrogation de partitions musicales symboliques dans une perspective bases de données, avec un accent particulier sur la recherche flexible de motifs mélodiques. Les approches existantes ne permettent pas de capturer des variations musicales pertinentes ou les écarts locaux de notes. Pour répondre à ces limites, nous proposons un cadre pour l’interrogation flexible, fondé sur un modèle algébrique des données musicales, où les partitions sont représentées comme des structures temporelles et interrogées via des opérateurs de sélection.",
+      "langue": "en",
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 350,
+      "tokens_est_embedding": 79,
+      "tokens_est_analyse": 394,
+      "langue_detectee": "en",
+      "pretri_score_theme": 0.7674,
+      "pretri_theme": "thèse doctorat informatique systèmes logiciels vérification formelle sécurité méthodes formelles",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Plafond Thèses reconnues atteint (4 fiches max)",
+      "pretri_bucket": "these",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A385"
+    },
+    {
+      "article_id": "A386",
+      "categorie": "Thèses reconnues",
+      "source": "HAL (Thèses doctorat informatique)",
+      "titre": "When emotions shape the perception of the virtual body : top-down modulation of the sense of embodiment in virtual reality Quand les émotions façonnent la perception du corps virtuel : modulation top-down du sentiment d'incarnation en réalité virtuelle",
+      "lien": "https://theses.hal.science/tel-05908472v1",
+      "date_locale": "2026-12-14T16:10:06+01:00",
+      "resume": "Auteurs: Benjamin Freeling. This thesis investigates the affective modulation of the Sense of Embodiment (SoE), defined as the experience of perceiving a virtual body as one’s own in Virtual Reality (VR). While SoE is traditionally explained through sensorimotor integration constrained by top-down processes, we propose that emotions can dynamically shape the perception of the virtual body. Three studies examine this hypothesis. The first shows that, in certain contexts, intense emotions can enhance Body Ownership, regardless of avatar appearance. The other two investigate Agency, distinguishing Body Agency, related to movement control, from External Agency, related to control over action outcomes. Results reveal that emotions induced by social feedback following an action can influence the interpretation of motor control and action authorship. These findings suggest that emotions modulate the weighting of bodily and contextual information and actively contribute to the construction of SoE in VR. Cette thèse étudie la modulation affective du Sentiment d’Incarnation (SoE), l’expérience de percevoir un corps virtuel comme sien en Réalité Virtuelle (RV). Alors que le SoE est traditionnellement expliqué par une intégration sensorimotrice contrainte par des processus top-down, nous proposons que les émotions façonnent la perception du corps virtuel. Trois études examinent cette hypothèse. La première montre que des émotions intenses peuvent renforcer l’appropriation corporelle. Les deux autres étudient l’Agentivité, distinguant l’Agentivité Corporelle, liée au contrôle des mouvements, de l’Agentivité Externe, liée au contrôle des conséquences de l’action. Les résultats montrent que les émotions induites socialement après l’action peuvent influencer l’interprétation du contrôle moteur et l’attribution de la responsabilité. Ces résultats suggèrent que les émotions modulent la pondération des informations corporelles et contextuelles, contribuant ainsi à la construction du SoE en RV.",
+      "langue": "en",
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 566,
+      "tokens_est_embedding": 63,
+      "tokens_est_analyse": 378,
+      "langue_detectee": "en",
+      "pretri_score_theme": 0.7545,
+      "pretri_theme": "apprentissage automatique intelligence artificielle traitement automatique du langage vision robotique",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Plafond Thèses reconnues atteint (4 fiches max)",
+      "pretri_bucket": "these",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A386"
+    },
+    {
+      "article_id": "A387",
+      "categorie": "Thèses reconnues",
+      "source": "HAL (Thèses doctorat informatique)",
+      "titre": "Marcheurs dispersés dans des réseaux de rues : rassemblements décentralisés robustes Walkers Scattered in Street Networks : Robust Decentralized Gatherings",
+      "lien": "https://theses.hal.science/tel-05908401v1",
+      "date_locale": "2026-12-14T15:51:06+01:00",
+      "resume": "Auteurs: Guillaume Moinard. Comment se retrouver si l'on est dispersé dans une ville ? Se coordonner, en échangeant nos positions grâce aux moyens de communications modernes, semble facile. Mais comment parvenir au même résultat si les communications sont impossibles et qu'aucun point de rendez-vous n'est identifiable? C'est le cas, par exemple, lors d'un mouvement social réprimé ou d'un black-out. L'objectif de ma thèse est de trouver les ingrédients clés pour qu'une tactique de déplacement garantisse que des marcheurs se retrouveront au même endroit, quelles que soient leurs positions de départ. Je les modélise donc par des marches aléatoires, sur un réseau de rues, biaisées par divers observables. Ayant identifié des règles suffisantes pour garantir la formation de tels groupes, j'ai par la suite amélioré ce modèle, et obtenu des tactiques plus efficaces, en incorporant une vision plus réaliste chez les marcheurs. Enfin, dans le cas des contre-mesures ou de mouvements de foule, je montre que ces marches offrent des garanties quant à la reformation des groupes après une dispersion. How to meet if we are dispersed in a city? Coordinating, by exchanging our positions thanks to modern means of communication, seems easy. But how to achieve the same result if communications are impossible and no meeting point is identifiable? This is the case, for example, during a repressed social movement or a blackout. The objective of my thesis is to find the key ingredients for a movement tactic to ensure that walkers will meet in the same place, regardless of their starting positions. I therefore model them as random walks, on a street network, biased by various observables. Having identified sufficient rules to guarantee the formation of such groups, I subsequently improved this model, and obtained more effective tactics, by incorporating a more realistic vision in the walkers. Finally, in the case of countermeasures or crowd movements, I show that these walks offer guarantees regarding the reformation of groups after a dispersion.",
+      "langue": "fr",
+      "statut": "skip_pretri",
+      "analyse": null,
+      "tentatives": 0,
+      "tokens_est_titre_resume": 553,
+      "tokens_est_embedding": 39,
+      "tokens_est_analyse": 354,
+      "langue_detectee": "fr",
+      "pretri_score_theme": 0.7493,
+      "pretri_theme": "systèmes distribués cloud bases de données réseaux cybersécurité optimisation performance",
+      "pretri_decision": "skip_budget",
+      "pretri_reason": "Plafond Thèses reconnues atteint (4 fiches max)",
+      "pretri_bucket": "these",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A387"
+    },
+    {
+      "article_id": "A388",
+      "categorie": "Thèses reconnues",
+      "source": "HAL (Thèses doctorat informatique)",
+      "titre": "Natural Language Inference for clinical trials Inférence en langue naturelle pour les essais cliniques",
+      "lien": "https://theses.hal.science/tel-05908283v1",
+      "date_locale": "2026-12-14T15:13:05+01:00",
+      "resume": "Auteurs: Mathilde Aguiar. Clinical trials are essential for developing novel treatments that are both efficient and safe for patients. Clinical trials provide detailed information about the interventions being evaluated, the study populations involved, the outcome measures assessed, and the adverse events observed. Interpreting and analyzing this information requires substantial domain expertise and a deep understanding of clinical research. Automating the interpretation of clinical trial reports remains challenging, even for language models, as the relevant evidence is often spread across multiple sections and expressed through complex semantic relationships. Natural Language Inference (NLI), which determines whether a hypothesis is entailed or contradicted by a given premise, provides a natural framework for reasoning over such evidence. The example applications of NLI in this context include clinical evidence assessment and the improvement of the patient-trial matching process. This thesis focuses on enhancing the interpretation of clinical trials by using Natural Language Inference. It provides a comparative analysis of several approaches based on model finetuning and prompting in this context. The analysis shows that generative language models outperform masked language models, which have traditionally been used for the NLI task, even without additional finetuning, solely through prompting. This thesis also provides additional annotations for the NLI4CT dataset to enable a fine-grained evaluation of language models across different types of inference. Our experiments demonstrate that models vary in their sensitivity to the types of inferences involved. However, for models that are sensitive to inference types, logical and numerical inferences are often the ones that negatively impact performance.Finally, this thesis proposes a novel dataset, NLI4PR, which addresses the patient-to-trial matching. This dataset uses NLI to assess whether a patient profile, expressed in medical or lay language, meets the trial's eligibility criteria. The results show that, across the best-performing models tested, using lay language results in only a slight decrease in performance. This suggests that lay language could also be used for NLP-based tools designed for patient-trial matching. Codebases and datasets resulting from this thesis are all freely available on GitHub (https://github.com/CTInfer). Les essais cliniques sont essentiels pour développer de nouveaux traitements à la fois sûrs et efficaces pour soigner au mieux les patients. Les essais cliniques fournissent des informations sur les interventions réalisées, la population étudiée, les résultats et les effets secondaires recensés. L'interprétation et l'analyse de ces informations nécessitent une expertise et une grande compréhension du domaine de la recherche clinique. Une autre étape cruciale consiste à trouver un nombre suffisant de patients éligibles. Dans cette thèse, nous proposons d'utiliser le Traitement Automatique des Langues (TAL) afin d'améliorer l'interprétation des rapports d'essais cliniques ainsi que l'appariement des patients. L'automatisation de l'interprétation des essais cliniques reste complexe, y compris pour les modèles de langue. En effet, les informations sont souvent réparties dans les différentes sections et exprimées via des relations sémantiques complexes. L'Inférence en Langue Naturelle (ILN), qui détermine si une hypothèse est en opposition avec une prémisse donnée ou non, fournit un cadre naturel pour le raisonnement dans ce contexte. Les applications concrètes de l'ILN comprennent l'évaluation de la pertinence d'affirmations cliniques et l'amélioration du processus d'appariement entre patients et essais. Cette thèse se focalise sur l'amélioration de l'interprétation des essais cliniques en utilisant l'ILN. Elle présente une analyse comparative de plusieurs approches basées sur des techniques d'amorçage et d'affinage de modèles de langue. Les résultats montrent que les grands modèles de langue génératifs sont plus performants que les modèles de langue masqués traditionnellement utilisés pour la tâche d'ILN. Ce constat est valable pour de grands modèles de langue utilisés simplement avec une amorce, même sans affinage. Cette thèse propose également des annotations supplémentaires au jeu de données NLI4CT afin de permettre une évaluation fine des grands modèles de langue face aux différents types d'inférences. Nos expériences démontrent que tous les modèles ne sont pas sujets à une dégradation de leurs performances et que ce sont souvent les inférences logiques et numériques qui ont un impact négatif. Enfin, cette thèse met à disposition un nouveau jeu de données, NLI4PR, portant sur l'appariement de patients aux critères d'éligibilité des essais cliniques. Ce jeu de données utilise l'ILN pour confronter un profil de patient, exprimé soit en langage médical, soit en langage patient, aux critères d'éligibilité. Nos résultats montrent que les meilleurs modèles testés ne subissent qu'une légère baisse de performance lors de l'utilisation du langage patient, ce qui suggère que son utilisation pour l'appariement des patients pourrait également être intégrée à des outils basés sur le TAL pour cette application. Les scripts et jeux de données issus de cette thèse sont librement disponibles sur GitHub (https://github.com/CTInfer).",
+      "langue": "en",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Natural Language Inference for clinical trials",
+        "resume_court": "Cette thèse de Mathilde Aguiar explore l'inférence en langue naturelle pour l'analyse et le développement d'essais cliniques sécurisés et efficaces.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 0,
+          "importance_info": 7,
+          "impact_temporel_actuel": 3,
+          "profondeur_technique_ou_scientifique": 8,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0,
+      "tokens_est_titre_resume": 1375,
+      "tokens_est_embedding": 26,
+      "tokens_est_analyse": 341,
+      "langue_detectee": "en",
+      "pretri_score_theme": 0.8011,
+      "pretri_theme": "apprentissage automatique intelligence artificielle traitement automatique du langage vision robotique",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.801, coût estimé 341 tokens)",
+      "pretri_bucket": "these",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A388"
+    },
+    {
+      "article_id": "A389",
+      "categorie": "Thèses reconnues",
+      "source": "HAL (Thèses doctorat informatique)",
+      "titre": "Natural language processing methods for innovation assessment : an application to energy startups Méthodes du traitement automatique des langues pour l’évaluation de l’innovation : une application aux start-ups du secteur de l’énergie",
+      "lien": "https://theses.hal.science/tel-05908092v1",
+      "date_locale": "2026-12-14T13:33:06+01:00",
+      "resume": "Auteurs: Connor Mac Lean. The automatic analysis of specialized text corpora is increasingly relevant to technology scouting and innovation analysis. However, extracting information from such corpora remains challenging. Scientific and company data are heterogeneous and sparse, leading to representations that are difficult to translate into actionable indicators for innovation analysis. This thesis investigates Natural Language Processing (NLP) methods for the automatic analysis of specialized corporain the context of innovation analysis, with a focus on energy startups. The proposed approach demonstrates how NLP can transform heterogeneous text data into structured data for innovation analysis. The thesis contributes to NLP through new approaches to syntactic text representation applied to topic modeling as well as studies on optimizing specialized NER models, while contributing to innovation studies through their integration into a scalable framework for technology scouting and innovation assessment. L’analyse de corpus spécialisés joue un rôle croissant dans la veille technologique et l’étude de l’innovation. Pourtant, l’extraction d’informations reste difficile : les données scientifiques et industrielles sont hétérogènes et peu abondantes, et se prêtent mal à la production d’indicateurs exploitables. Cette thèse étudie l’application du traitement automatique des langues (TAL) à l’analyse de corpus spécialisés, en se concentrant sur les start-ups du secteur de l’énergie. Elle montre comment le TAL transforme des données textuelles hétérogènes en données structurées utiles à l’analyse de l’innovation. Ses contributions au TAL portent sur de nouvelles représentations syntaxiques des textes pour la modélisation thématique (topic modeling) et sur l’optimisation de modèles spécialisés de reconnaissance d’entités nommées (REN). Elle contribue aussi aux études sur l’innovation en intégrant ces méthodes dans un cadre évolutif de veille technologique et d’évaluation de l’innovation.",
+      "langue": "en",
+      "statut": "analyse_ok",
+      "analyse": {
+        "titre_reformule": "Natural language processing methods for innovation assessment : an application to energy startups",
+        "resume_court": "La thèse de Connor Mac Lean examine l'application de méthodes de TAL à l'évaluation de l'innovation au sein des start-ups de l'énergie.",
+        "ids_articles_proches": [],
+        "est_doublon_probable": false,
+        "scores": {
+          "incitation_au_clic": 0,
+          "importance_info": 6,
+          "impact_temporel_actuel": 2,
+          "profondeur_technique_ou_scientifique": 8,
+          "fiabilite_et_factuel": 9
+        }
+      },
+      "tentatives": 0,
+      "tokens_est_titre_resume": 562,
+      "tokens_est_embedding": 59,
+      "tokens_est_analyse": 374,
+      "langue_detectee": "en",
+      "pretri_score_theme": 0.8067,
+      "pretri_theme": "apprentissage automatique intelligence artificielle traitement automatique du langage vision robotique",
+      "pretri_decision": "select",
+      "pretri_reason": "Sélectionné (score thème 0.807, coût estimé 374 tokens)",
+      "pretri_bucket": "these",
+      "pretri_is_duplicate": false,
+      "pretri_representant_id": "A389"
     }
   ],
   "paires": [
@@ -9265,6 +10535,26 @@
       0.952
     ],
     [
+      "A56",
+      "A373",
+      0.944
+    ],
+    [
+      "A17",
+      "A365",
+      0.939
+    ],
+    [
+      "A145",
+      "A379",
+      0.938
+    ],
+    [
+      "A51",
+      "A373",
+      0.934
+    ],
+    [
       "A64",
       "A71",
       0.932
@@ -9275,13 +10565,43 @@
       0.929
     ],
     [
+      "A51",
+      "A374",
+      0.929
+    ],
+    [
+      "A373",
+      "A374",
+      0.926
+    ],
+    [
       "A98",
       "A122",
       0.925
     ],
     [
+      "A40",
+      "A373",
+      0.924
+    ],
+    [
+      "A42",
+      "A373",
+      0.924
+    ],
+    [
       "A42",
       "A51",
+      0.923
+    ],
+    [
+      "A69",
+      "A368",
+      0.923
+    ],
+    [
+      "A133",
+      "A378",
       0.923
     ],
     [
@@ -9298,6 +10618,11 @@
       "A139",
       "A143",
       0.919
+    ],
+    [
+      "A42",
+      "A374",
+      0.918
     ],
     [
       "A83",
@@ -9320,9 +10645,19 @@
       0.911
     ],
     [
+      "A147",
+      "A375",
+      0.908
+    ],
+    [
       "A42",
       "A56",
       0.906
+    ],
+    [
+      "A48",
+      "A374",
+      0.905
     ],
     [
       "A246",
@@ -9355,6 +10690,11 @@
       0.896
     ],
     [
+      "A103",
+      "A378",
+      0.896
+    ],
+    [
       "A244",
       "A248",
       0.896
@@ -9362,6 +10702,11 @@
     [
       "A40",
       "A51",
+      0.894
+    ],
+    [
+      "A48",
+      "A373",
       0.894
     ],
     [
@@ -9385,6 +10730,11 @@
       0.892
     ],
     [
+      "A40",
+      "A374",
+      0.892
+    ],
+    [
       "A34",
       "A37",
       0.891
@@ -9392,6 +10742,21 @@
     [
       "A44",
       "A64",
+      0.89
+    ],
+    [
+      "A56",
+      "A374",
+      0.89
+    ],
+    [
+      "A100",
+      "A375",
+      0.89
+    ],
+    [
+      "A126",
+      "A375",
       0.89
     ],
     [
@@ -9430,6 +10795,11 @@
       0.886
     ],
     [
+      "A65",
+      "A372",
+      0.885
+    ],
+    [
       "A41",
       "A71",
       0.884
@@ -9443,6 +10813,11 @@
       "A246",
       "A247",
       0.884
+    ],
+    [
+      "A123",
+      "A375",
+      0.883
     ],
     [
       "A42",
@@ -9488,6 +10863,11 @@
       "A146",
       "A148",
       0.874
+    ],
+    [
+      "A4",
+      "A370",
+      0.871
     ],
     [
       "A41",
@@ -9663,6 +11043,11 @@
       "A123",
       "A146",
       0.851
+    ],
+    [
+      "A161",
+      "A375",
+      0.851
     ]
   ],
   "scopes_traites": [
@@ -9712,11 +11097,51 @@
       "ts": "2026-12-15T01:22:01.378447+00:00",
       "type": "export",
       "detail": "52 analyse(s), 0 restante(s), 312 ignorée(s), 0 en échec"
+    },
+    {
+      "ts": "2026-12-15T04:59:16.839801+00:00",
+      "type": "recuperation_rss",
+      "detail": "25 nouvel/aux article(s)"
+    },
+    {
+      "ts": "2026-12-15T04:59:18.052128+00:00",
+      "type": "embedding",
+      "detail": "25 embedding(s) généré(s)"
+    },
+    {
+      "ts": "2026-12-15T04:59:18.116256+00:00",
+      "type": "pretri",
+      "detail": "selection={'info': 33, 'global': 16, 'these': 6} skips={'skip_duplicate': 57, 'skip_budget': 78, 'skip_pre_embedding_lang': 147}"
+    },
+    {
+      "ts": "2026-12-15T04:59:29.978933+00:00",
+      "type": "analyse_lot",
+      "detail": "20/20 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-15T04:59:46.659686+00:00",
+      "type": "analyse_lot",
+      "detail": "20/20 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-15T04:59:56.374197+00:00",
+      "type": "analyse_lot",
+      "detail": "9/9 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-15T05:00:05.645327+00:00",
+      "type": "analyse_lot",
+      "detail": "6/6 article(s) analysé(s)"
+    },
+    {
+      "ts": "2026-12-15T05:00:05.664813+00:00",
+      "type": "export",
+      "detail": "107 analyse(s), 0 restante(s), 282 ignorée(s), 0 en échec"
     }
   ],
   "pretri_avant_embedding": {
-    "candidats_total": 200,
-    "retenus": 53,
+    "candidats_total": 207,
+    "retenus": 60,
     "ignores_langue": 147,
     "ignores_type_arxiv": 0,
     "ignores_plafond": 0,
@@ -9738,17 +11163,17 @@
       "these": 2500
     },
     "budgets_restants": {
-      "info": 7,
-      "global": 189,
-      "these": 1810
+      "info": 239,
+      "global": 215,
+      "these": 376
     },
     "selectionnes": {
-      "info": 34,
+      "info": 33,
       "global": 16,
-      "these": 2
+      "these": 6
     },
     "selectionnes_par_categorie_these": {
-      "Thèses reconnues": 0,
+      "Thèses reconnues": 4,
       "Recherche informatique": 2
     },
     "caps_categorie_these": {
@@ -9756,8 +11181,8 @@
       "Recherche informatique": 2
     },
     "skips": {
-      "skip_duplicate": 51,
-      "skip_budget": 114,
+      "skip_duplicate": 57,
+      "skip_budget": 78,
       "skip_pre_embedding_lang": 147
     }
   }
