@@ -13,8 +13,8 @@
     "tokens_est_analyse": 331,
     "pretri_score_theme": 0.6575,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (331 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.657, coût estimé 331 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A1"
@@ -33,8 +33,8 @@
     "tokens_est_analyse": 351,
     "pretri_score_theme": 0.7341,
     "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.734, coût estimé 351 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A2"
@@ -73,8 +73,8 @@
     "tokens_est_analyse": 343,
     "pretri_score_theme": 0.7425,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.743, coût estimé 343 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A4"
@@ -93,8 +93,8 @@
     "tokens_est_analyse": 353,
     "pretri_score_theme": 0.7164,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.716, coût estimé 353 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A5"
@@ -113,8 +113,8 @@
     "tokens_est_analyse": 348,
     "pretri_score_theme": 0.744,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.744, coût estimé 348 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A6"
@@ -133,8 +133,8 @@
     "tokens_est_analyse": 346,
     "pretri_score_theme": 0.6929,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.693, coût estimé 346 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A7"
@@ -153,8 +153,8 @@
     "tokens_est_analyse": 333,
     "pretri_score_theme": 0.7194,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.719, coût estimé 333 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A8"
@@ -173,8 +173,8 @@
     "tokens_est_analyse": 311,
     "pretri_score_theme": 0.7576,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.758, coût estimé 311 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A9"
@@ -193,8 +193,8 @@
     "tokens_est_analyse": 307,
     "pretri_score_theme": 0.6608,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (307 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.661, coût estimé 307 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A10"
@@ -213,8 +213,8 @@
     "tokens_est_analyse": 338,
     "pretri_score_theme": 0.644,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (338 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.644, coût estimé 338 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A11"
@@ -233,8 +233,8 @@
     "tokens_est_analyse": 344,
     "pretri_score_theme": 0.6954,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.695, coût estimé 344 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A12"
@@ -273,8 +273,8 @@
     "tokens_est_analyse": 334,
     "pretri_score_theme": 0.6661,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (334 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.666, coût estimé 334 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A14"
@@ -293,8 +293,8 @@
     "tokens_est_analyse": 342,
     "pretri_score_theme": 0.7375,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.738, coût estimé 342 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A15"
@@ -313,8 +313,8 @@
     "tokens_est_analyse": 331,
     "pretri_score_theme": 0.697,
     "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.697, coût estimé 331 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A16"
@@ -333,8 +333,8 @@
     "tokens_est_analyse": 334,
     "pretri_score_theme": 0.6888,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.689, coût estimé 334 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A17"
@@ -373,8 +373,8 @@
     "tokens_est_analyse": 327,
     "pretri_score_theme": 0.6937,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.694, coût estimé 327 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A19"
@@ -393,8 +393,8 @@
     "tokens_est_analyse": 323,
     "pretri_score_theme": 0.676,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (323 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.676, coût estimé 323 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A20"
@@ -413,8 +413,8 @@
     "tokens_est_analyse": 342,
     "pretri_score_theme": 0.7606,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.761, coût estimé 342 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A21"
@@ -433,8 +433,8 @@
     "tokens_est_analyse": 335,
     "pretri_score_theme": 0.6363,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (335 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.636, coût estimé 335 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A22"
@@ -453,8 +453,8 @@
     "tokens_est_analyse": 342,
     "pretri_score_theme": 0.7185,
     "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.719, coût estimé 342 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A23"
@@ -473,8 +473,8 @@
     "tokens_est_analyse": 328,
     "pretri_score_theme": 0.7195,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.720, coût estimé 328 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A24"
@@ -493,8 +493,8 @@
     "tokens_est_analyse": 347,
     "pretri_score_theme": 0.7344,
     "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.734, coût estimé 347 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A25"
@@ -513,8 +513,8 @@
     "tokens_est_analyse": 340,
     "pretri_score_theme": 0.7144,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.714, coût estimé 340 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A26"
@@ -533,8 +533,8 @@
     "tokens_est_analyse": 326,
     "pretri_score_theme": 0.6879,
     "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.688, coût estimé 326 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A27"
@@ -573,8 +573,8 @@
     "tokens_est_analyse": 330,
     "pretri_score_theme": 0.6948,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.695, coût estimé 330 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A29"
@@ -593,8 +593,8 @@
     "tokens_est_analyse": 329,
     "pretri_score_theme": 0.7305,
     "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.731, coût estimé 329 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A30"
@@ -613,8 +613,8 @@
     "tokens_est_analyse": 339,
     "pretri_score_theme": 0.6584,
     "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (339 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.658, coût estimé 339 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A31"
@@ -633,8 +633,8 @@
     "tokens_est_analyse": 325,
     "pretri_score_theme": 0.6747,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (325 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.675, coût estimé 325 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A32"
@@ -653,8 +653,8 @@
     "tokens_est_analyse": 345,
     "pretri_score_theme": 0.6626,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (345 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.663, coût estimé 345 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A33"
@@ -673,8 +673,8 @@
     "tokens_est_analyse": 342,
     "pretri_score_theme": 0.7164,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.716, coût estimé 342 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A34"
@@ -693,8 +693,8 @@
     "tokens_est_analyse": 325,
     "pretri_score_theme": 0.7085,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.709, coût estimé 325 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A35"
@@ -713,8 +713,8 @@
     "tokens_est_analyse": 336,
     "pretri_score_theme": 0.7483,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.748, coût estimé 336 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A36"
@@ -753,8 +753,8 @@
     "tokens_est_analyse": 334,
     "pretri_score_theme": 0.6744,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (334 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.674, coût estimé 334 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A38"
@@ -773,8 +773,8 @@
     "tokens_est_analyse": 330,
     "pretri_score_theme": 0.678,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (330 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.678, coût estimé 330 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A39"
@@ -793,8 +793,8 @@
     "tokens_est_analyse": 331,
     "pretri_score_theme": 0.6579,
     "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (331 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.658, coût estimé 331 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A40"
@@ -813,8 +813,8 @@
     "tokens_est_analyse": 343,
     "pretri_score_theme": 0.685,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.685, coût estimé 343 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A41"
@@ -853,8 +853,8 @@
     "tokens_est_analyse": 338,
     "pretri_score_theme": 0.7076,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.708, coût estimé 338 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A43"
@@ -873,8 +873,8 @@
     "tokens_est_analyse": 336,
     "pretri_score_theme": 0.7052,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.705, coût estimé 336 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A44"
@@ -893,8 +893,8 @@
     "tokens_est_analyse": 346,
     "pretri_score_theme": 0.6646,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (346 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.665, coût estimé 346 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A45"
@@ -933,8 +933,8 @@
     "tokens_est_analyse": 342,
     "pretri_score_theme": 0.6733,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (342 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.673, coût estimé 342 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A47"
@@ -953,8 +953,8 @@
     "tokens_est_analyse": 347,
     "pretri_score_theme": 0.6878,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.688, coût estimé 347 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A48"
@@ -973,8 +973,8 @@
     "tokens_est_analyse": 323,
     "pretri_score_theme": 0.6837,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.684, coût estimé 323 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A49"
@@ -993,8 +993,8 @@
     "tokens_est_analyse": 336,
     "pretri_score_theme": 0.7028,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.703, coût estimé 336 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A50"
@@ -1013,8 +1013,8 @@
     "tokens_est_analyse": 336,
     "pretri_score_theme": 0.7351,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.735, coût estimé 336 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A51"
@@ -1033,8 +1033,8 @@
     "tokens_est_analyse": 333,
     "pretri_score_theme": 0.7697,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.770, coût estimé 333 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A52"
@@ -1053,8 +1053,8 @@
     "tokens_est_analyse": 345,
     "pretri_score_theme": 0.674,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (345 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.674, coût estimé 345 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A53"
@@ -1073,8 +1073,8 @@
     "tokens_est_analyse": 332,
     "pretri_score_theme": 0.6762,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (332 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.676, coût estimé 332 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A54"
@@ -1093,8 +1093,8 @@
     "tokens_est_analyse": 345,
     "pretri_score_theme": 0.6916,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.692, coût estimé 345 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A55"
@@ -1113,8 +1113,8 @@
     "tokens_est_analyse": 341,
     "pretri_score_theme": 0.6699,
     "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (341 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.670, coût estimé 341 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A56"
@@ -1133,8 +1133,8 @@
     "tokens_est_analyse": 335,
     "pretri_score_theme": 0.6575,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (335 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.657, coût estimé 335 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A57"
@@ -1153,8 +1153,8 @@
     "tokens_est_analyse": 341,
     "pretri_score_theme": 0.6949,
     "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.695, coût estimé 341 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A58"
@@ -1173,8 +1173,8 @@
     "tokens_est_analyse": 342,
     "pretri_score_theme": 0.6359,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (342 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.636, coût estimé 342 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A59"
@@ -1193,8 +1193,8 @@
     "tokens_est_analyse": 341,
     "pretri_score_theme": 0.6826,
     "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens info insuffisant (341 > 32 restants)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.683, coût estimé 341 tokens)",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A60"
@@ -1213,8 +1213,8 @@
     "tokens_est_analyse": 340,
     "pretri_score_theme": 0.7592,
     "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.759, coût estimé 340 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "info",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A61"
@@ -1234,7 +1234,7 @@
     "pretri_score_theme": 0.6789,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (403 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (403 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A62"
@@ -1273,8 +1273,8 @@
     "tokens_est_analyse": 370,
     "pretri_score_theme": 0.7375,
     "pretri_theme": "technologie numérique impact sociétal régulation désinformation plateformes",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.738, coût estimé 370 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A64"
@@ -1293,8 +1293,8 @@
     "tokens_est_analyse": 386,
     "pretri_score_theme": 0.7404,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.740, coût estimé 386 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A65"
@@ -1334,7 +1334,7 @@
     "pretri_score_theme": 0.6969,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (382 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (382 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A67"
@@ -1354,7 +1354,7 @@
     "pretri_score_theme": 0.6914,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (397 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (397 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A68"
@@ -1374,10 +1374,10 @@
     "pretri_score_theme": 0.6879,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
     "pretri_decision": "skip_duplicate",
-    "pretri_reason": "Doublon probable du cluster (représentant: A119)",
+    "pretri_reason": "Doublon probable du cluster (représentant: A428)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": true,
-    "pretri_representant_id": "A119"
+    "pretri_representant_id": "A428"
   },
   {
     "article_id": "A70",
@@ -1394,7 +1394,7 @@
     "pretri_score_theme": 0.6267,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (379 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (379 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A70"
@@ -1513,8 +1513,8 @@
     "tokens_est_analyse": 350,
     "pretri_score_theme": 0.7263,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.726, coût estimé 350 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A76"
@@ -1534,7 +1534,7 @@
     "pretri_score_theme": 0.6509,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (393 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (393 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A77"
@@ -1554,7 +1554,7 @@
     "pretri_score_theme": 0.6835,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (378 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (378 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A78"
@@ -1574,7 +1574,7 @@
     "pretri_score_theme": 0.6712,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (364 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (364 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A79"
@@ -1614,7 +1614,7 @@
     "pretri_score_theme": 0.6872,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (364 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (364 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A81"
@@ -1654,10 +1654,10 @@
     "pretri_score_theme": 0.6458,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_duplicate",
-    "pretri_reason": "Doublon probable du cluster (représentant: A121)",
+    "pretri_reason": "Doublon probable du cluster (représentant: A421)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": true,
-    "pretri_representant_id": "A121"
+    "pretri_representant_id": "A421"
   },
   {
     "article_id": "A84",
@@ -1674,10 +1674,10 @@
     "pretri_score_theme": 0.7091,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
     "pretri_decision": "skip_duplicate",
-    "pretri_reason": "Doublon probable du cluster (représentant: A119)",
+    "pretri_reason": "Doublon probable du cluster (représentant: A428)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": true,
-    "pretri_representant_id": "A119"
+    "pretri_representant_id": "A428"
   },
   {
     "article_id": "A85",
@@ -1754,7 +1754,7 @@
     "pretri_score_theme": 0.6138,
     "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (365 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (365 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A88"
@@ -1794,7 +1794,7 @@
     "pretri_score_theme": 0.6942,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (381 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (381 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A90"
@@ -1814,7 +1814,7 @@
     "pretri_score_theme": 0.7032,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (346 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (346 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A91"
@@ -1834,7 +1834,7 @@
     "pretri_score_theme": 0.6436,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (349 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (349 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A92"
@@ -1854,7 +1854,7 @@
     "pretri_score_theme": 0.6771,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (331 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (331 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A93"
@@ -1874,7 +1874,7 @@
     "pretri_score_theme": 0.6573,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (323 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (323 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A94"
@@ -1914,7 +1914,7 @@
     "pretri_score_theme": 0.6523,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (321 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (321 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A96"
@@ -1934,7 +1934,7 @@
     "pretri_score_theme": 0.6846,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (365 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (365 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A97"
@@ -1954,7 +1954,7 @@
     "pretri_score_theme": 0.6655,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (330 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (330 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A98"
@@ -1974,7 +1974,7 @@
     "pretri_score_theme": 0.6678,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (384 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (384 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A99"
@@ -2013,8 +2013,8 @@
     "tokens_est_analyse": 395,
     "pretri_score_theme": 0.7252,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.725, coût estimé 395 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A101"
@@ -2033,8 +2033,8 @@
     "tokens_est_analyse": 383,
     "pretri_score_theme": 0.7118,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.712, coût estimé 383 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A102"
@@ -2053,11 +2053,11 @@
     "tokens_est_analyse": 344,
     "pretri_score_theme": 0.668,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (344 > 49 restants)",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A393)",
     "pretri_bucket": "global",
-    "pretri_is_duplicate": false,
-    "pretri_representant_id": "A103"
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A393"
   },
   {
     "article_id": "A104",
@@ -2074,10 +2074,10 @@
     "pretri_score_theme": 0.6513,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
     "pretri_decision": "skip_duplicate",
-    "pretri_reason": "Doublon probable du cluster (représentant: A103)",
+    "pretri_reason": "Doublon probable du cluster (représentant: A393)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": true,
-    "pretri_representant_id": "A103"
+    "pretri_representant_id": "A393"
   },
   {
     "article_id": "A105",
@@ -2093,8 +2093,8 @@
     "tokens_est_analyse": 322,
     "pretri_score_theme": 0.7197,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.720, coût estimé 322 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A105"
@@ -2114,7 +2114,7 @@
     "pretri_score_theme": 0.6487,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (365 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (365 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A106"
@@ -2133,8 +2133,8 @@
     "tokens_est_analyse": 372,
     "pretri_score_theme": 0.7099,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.710, coût estimé 372 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A107"
@@ -2154,7 +2154,7 @@
     "pretri_score_theme": 0.6966,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (367 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (367 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A108"
@@ -2194,7 +2194,7 @@
     "pretri_score_theme": 0.6622,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (330 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (330 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A110"
@@ -2234,7 +2234,7 @@
     "pretri_score_theme": 0.6802,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (331 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (331 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A112"
@@ -2253,8 +2253,8 @@
     "tokens_est_analyse": 343,
     "pretri_score_theme": 0.72,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.720, coût estimé 343 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A113"
@@ -2274,7 +2274,7 @@
     "pretri_score_theme": 0.655,
     "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (348 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (348 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A114"
@@ -2314,7 +2314,7 @@
     "pretri_score_theme": 0.7026,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (363 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (363 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A116"
@@ -2334,7 +2334,7 @@
     "pretri_score_theme": 0.67,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (362 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (362 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A117"
@@ -2353,11 +2353,11 @@
     "tokens_est_analyse": 382,
     "pretri_score_theme": 0.6858,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (382 > 49 restants)",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A407)",
     "pretri_bucket": "global",
-    "pretri_is_duplicate": false,
-    "pretri_representant_id": "A118"
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A407"
   },
   {
     "article_id": "A119",
@@ -2373,8 +2373,8 @@
     "tokens_est_analyse": 366,
     "pretri_score_theme": 0.7182,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.718, coût estimé 366 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A119"
@@ -2413,11 +2413,11 @@
     "tokens_est_analyse": 361,
     "pretri_score_theme": 0.6665,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (361 > 49 restants)",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A421)",
     "pretri_bucket": "global",
-    "pretri_is_duplicate": false,
-    "pretri_representant_id": "A121"
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A421"
   },
   {
     "article_id": "A122",
@@ -2434,7 +2434,7 @@
     "pretri_score_theme": 0.686,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (359 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (359 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A122"
@@ -2454,7 +2454,7 @@
     "pretri_score_theme": 0.6432,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (347 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (347 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A123"
@@ -2493,8 +2493,8 @@
     "tokens_est_analyse": 366,
     "pretri_score_theme": 0.7328,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.733, coût estimé 366 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A125"
@@ -2514,7 +2514,7 @@
     "pretri_score_theme": 0.6957,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (367 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (367 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A126"
@@ -2533,8 +2533,8 @@
     "tokens_est_analyse": 331,
     "pretri_score_theme": 0.7238,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.724, coût estimé 331 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A127"
@@ -2554,7 +2554,7 @@
     "pretri_score_theme": 0.6778,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (382 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (382 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A128"
@@ -2574,7 +2574,7 @@
     "pretri_score_theme": 0.6613,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (384 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (384 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A129"
@@ -2594,7 +2594,7 @@
     "pretri_score_theme": 0.6851,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (363 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (363 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A130"
@@ -2613,8 +2613,8 @@
     "tokens_est_analyse": 318,
     "pretri_score_theme": 0.7323,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.732, coût estimé 318 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A131"
@@ -2633,8 +2633,8 @@
     "tokens_est_analyse": 320,
     "pretri_score_theme": 0.7145,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.715, coût estimé 320 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A132"
@@ -2654,7 +2654,7 @@
     "pretri_score_theme": 0.6942,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (352 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (352 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A133"
@@ -2673,11 +2673,11 @@
     "tokens_est_analyse": 379,
     "pretri_score_theme": 0.6833,
     "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (379 > 49 restants)",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A419)",
     "pretri_bucket": "global",
-    "pretri_is_duplicate": false,
-    "pretri_representant_id": "A134"
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A419"
   },
   {
     "article_id": "A135",
@@ -2693,8 +2693,8 @@
     "tokens_est_analyse": 325,
     "pretri_score_theme": 0.7211,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.721, coût estimé 325 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A135"
@@ -2714,7 +2714,7 @@
     "pretri_score_theme": 0.7013,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (355 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (355 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A136"
@@ -2753,8 +2753,8 @@
     "tokens_est_analyse": 358,
     "pretri_score_theme": 0.7149,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.715, coût estimé 358 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A138"
@@ -2773,8 +2773,8 @@
     "tokens_est_analyse": 318,
     "pretri_score_theme": 0.7297,
     "pretri_theme": "technologie numérique impact sociétal régulation désinformation plateformes",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.730, coût estimé 318 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A139"
@@ -2793,8 +2793,8 @@
     "tokens_est_analyse": 328,
     "pretri_score_theme": 0.7136,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.714, coût estimé 328 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A140"
@@ -2814,7 +2814,7 @@
     "pretri_score_theme": 0.6887,
     "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
     "pretri_decision": "skip_budget",
-    "pretri_reason": "Budget tokens global insuffisant (318 > 49 restants)",
+    "pretri_reason": "Budget tokens global insuffisant (318 > 213 restants)",
     "pretri_bucket": "global",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A141"
@@ -2834,8 +2834,8 @@
     "langue_detectee": "en",
     "pretri_score_theme": 0.7646,
     "pretri_theme": "machine learning applied methods optimization robustness security privacy computer vision NLP",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Plafond Recherche informatique atteint (2 fiches max)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.765, coût estimé 340 tokens)",
     "pretri_bucket": "these",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A142"
@@ -5816,8 +5816,8 @@
     "langue_detectee": "en",
     "pretri_score_theme": 0.7641,
     "pretri_theme": "large language models agents reasoning retrieval evaluation software engineering systems",
-    "pretri_decision": "skip_budget",
-    "pretri_reason": "Plafond Recherche informatique atteint (2 fiches max)",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.764, coût estimé 283 tokens)",
     "pretri_bucket": "these",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A284"
@@ -5963,8 +5963,8 @@
     "langue_detectee": "en",
     "pretri_score_theme": 0.8003,
     "pretri_theme": "machine learning applied methods optimization robustness security privacy computer vision NLP",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.800, coût estimé 351 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "these",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A291"
@@ -5984,8 +5984,8 @@
     "langue_detectee": "en",
     "pretri_score_theme": 0.7896,
     "pretri_theme": "machine learning applied methods optimization robustness security privacy computer vision NLP",
-    "pretri_decision": "select",
-    "pretri_reason": "Sélectionné (score thème 0.790, coût estimé 339 tokens)",
+    "pretri_decision": "deja_analyse",
+    "pretri_reason": "Analyse déjà présente",
     "pretri_bucket": "these",
     "pretri_is_duplicate": false,
     "pretri_representant_id": "A292"
@@ -7027,7 +7027,17 @@
     "lien": "https://www.briefia.fr/article/meta-plus-de-100-millions-de-dollars-par-an-pour-l-actualite-ia",
     "date_locale": "2026-12-25T14:09:03+01:00",
     "resume": "Des éléments judiciaires font état de plus de 100 millions de dollars annuels de licences d'actualité chez Meta. Un contrat prévoit 11,2 millions de dollars par an et une option sur les archives, exercée par Meta, à 4,39 millions de dollars annuels supplémentaires. Entrepreneur Media accuse Meta d'exploitation non autorisée de ses contenus ; le groupe invoque le fair use.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 110,
+    "tokens_est_embedding": 111,
+    "tokens_est_analyse": 348,
+    "pretri_score_theme": 0.7061,
+    "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.706, coût estimé 348 tokens)",
+    "pretri_bucket": "info",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A342"
   },
   {
     "article_id": "A343",
@@ -7037,7 +7047,17 @@
     "lien": "https://www.briefia.fr/article/nvidia-rejoint-le-frontier-model-forum-desormais-a-huit",
     "date_locale": "2026-12-25T14:05:02+01:00",
     "resume": "Nvidia et l'unité IA de SpaceX portent à huit le nombre de membres du Frontier Model Forum. Selon le Forum, les signataires prévoient des vérifications internes et une évaluation externe de leurs contrôles d'ici le 31 décembre. Chaque entreprise doit définir des normes minimales de sécurité pour ses modèles d'ici le 31 janvier.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 97,
+    "tokens_est_embedding": 97,
+    "tokens_est_analyse": 343,
+    "pretri_score_theme": 0.7199,
+    "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.720, coût estimé 343 tokens)",
+    "pretri_bucket": "info",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A343"
   },
   {
     "article_id": "A344",
@@ -7047,7 +7067,17 @@
     "lien": "https://www.briefia.fr/article/stanford-les-candidatures-en-maths-gagnent-pres-d-un-quart",
     "date_locale": "2026-12-25T12:13:04+01:00",
     "resume": "Stanford fait état d'une hausse de près d'un quart des candidatures à son doctorat en mathématiques. À UConn, la progression annoncée atteint 7,5 % par rapport à 2025 et 85 % par rapport à 2019. Dartmouth ne prévoit pas d'accueillir de nouvelle promotion cette année, une décision budgétaire selon le responsable du département.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 98,
+    "tokens_est_embedding": 98,
+    "tokens_est_analyse": 345,
+    "pretri_score_theme": 0.6191,
+    "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.619, coût estimé 345 tokens)",
+    "pretri_bucket": "info",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A344"
   },
   {
     "article_id": "A345",
@@ -7057,7 +7087,17 @@
     "lien": "https://www.briefia.fr/article/a-12-ans-rupert-lance-ecomerate-une-ia-boursiere-sur-imessage",
     "date_locale": "2026-12-25T12:11:24+01:00",
     "resume": "Rupert M., 12 ans, a lancé Ecomerate en octobre sur iMessage. Il affirme avoir autofinancé le service avec moins de 130 £. Ecomerate peut suivre des actions et synthétiser plusieurs sources financières.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 67,
+    "tokens_est_embedding": 67,
+    "tokens_est_analyse": 327,
+    "pretri_score_theme": 0.6512,
+    "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.651, coût estimé 327 tokens)",
+    "pretri_bucket": "info",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A345"
   },
   {
     "article_id": "A346",
@@ -7067,7 +7107,17 @@
     "lien": "https://www.briefia.fr/article/tovix-ai-un-premier-produit-lance-en-mars-et-des-revenus",
     "date_locale": "2026-12-25T12:09:05+01:00",
     "resume": "Tovix AI a lancé son premier produit en mars et génère des revenus. Selon Jason White, Bear Financial teste son produit auprès d'un groupe limité de familles. Divya Bansal rapporte des départs de commerciaux quelques mois après leur recrutement pour vendre des produits IA.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 83,
+    "tokens_est_embedding": 84,
+    "tokens_est_analyse": 342,
+    "pretri_score_theme": 0.6814,
+    "pretri_theme": "matériel informatique GPU puces semi-conducteurs innovation hardware software grand public tech",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.681, coût estimé 342 tokens)",
+    "pretri_bucket": "info",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A346"
   },
   {
     "article_id": "A347",
@@ -7077,7 +7127,17 @@
     "lien": "https://www.briefia.fr/article/omni-cowork-les-agents-ia-peinent-a-finir-les-montages",
     "date_locale": "2026-12-25T12:04:56+01:00",
     "resume": "Des chercheurs d'Alibaba et de plusieurs universités ont développé Omni-CoWork. Les meilleurs modèles réussissent rarement l'intégralité du travail correctement, selon les chercheurs. Les humains réussissent la majorité des tâches évaluées.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 75,
+    "tokens_est_embedding": 75,
+    "tokens_est_analyse": 333,
+    "pretri_score_theme": 0.7405,
+    "pretri_theme": "intelligence artificielle agents LLM outils pour développeurs assistants de code modèles open source",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.741, coût estimé 333 tokens)",
+    "pretri_bucket": "info",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A347"
   },
   {
     "article_id": "A348",
@@ -7087,7 +7147,17 @@
     "lien": "https://www.briefia.fr/article/cyberattaques-ia-le-c4-preconise-de-preparer-la-deconnexion",
     "date_locale": "2026-12-25T04:07:04+01:00",
     "resume": "Le C4 recommande aux organisations de préparer l’isolement de leurs systèmes informatiques. Pour NemesIIS, le C4 rapporte des tentatives d’exploitation 13 heures et 30 minutes après la publication du correctif. Une déconnexion ne neutralise pas à elle seule un logiciel malveillant déjà installé.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 90,
+    "tokens_est_embedding": 90,
+    "tokens_est_analyse": 346,
+    "pretri_score_theme": 0.7518,
+    "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.752, coût estimé 346 tokens)",
+    "pretri_bucket": "info",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A348"
   },
   {
     "article_id": "A349",
@@ -7097,7 +7167,17 @@
     "lien": "https://www.briefia.fr/article/openai-detaille-les-criteres-du-classement-web-de-chatgpt",
     "date_locale": "2026-12-25T04:05:02+01:00",
     "resume": "OpenAI cite la pertinence, la récence et l’intention parmi les facteurs pouvant influencer les résultats web de ChatGPT. Un site doit autoriser OAI-SearchBot pour être admissible dans ces résultats. Dans Temporary Chat, Unpersonalized désactive Memory, les plugins et les instructions personnalisées lorsqu’il est disponible.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 96,
+    "tokens_est_embedding": 96,
+    "tokens_est_analyse": 344,
+    "pretri_score_theme": 0.6882,
+    "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.688, coût estimé 344 tokens)",
+    "pretri_bucket": "info",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A349"
   },
   {
     "article_id": "A350",
@@ -7107,7 +7187,17 @@
     "lien": "https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
     "date_locale": "2026-12-25T09:34:33+01:00",
     "resume": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 54,
+    "tokens_est_embedding": 54,
+    "tokens_est_analyse": 361,
+    "pretri_score_theme": 0.7391,
+    "pretri_theme": "cybersécurité vulnérabilités CVE fuite de données malware ransomware protection infrastructure",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.739, coût estimé 361 tokens)",
+    "pretri_bucket": "info",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A350"
   },
   {
     "article_id": "A351",
@@ -7117,7 +7207,17 @@
     "lien": "https://www.frenchweb.fr/breaking-news/la-justice-neerlandaise-interdit-a-meta-de-vendre-ses-lunettes-connectees/27ca1cef-bdc2-4826-99f3-157ee010c25d?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
     "date_locale": "2026-12-25T08:30:18+01:00",
     "resume": "La justice néerlandaise interdit à META de vendre ses lunettes connectées",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 37,
+    "tokens_est_embedding": 37,
+    "tokens_est_analyse": 337,
+    "pretri_score_theme": 0.722,
+    "pretri_theme": "régulation numérique plateformes vie privée protection des données IA droits numériques",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A4)",
+    "pretri_bucket": "info",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A4"
   },
   {
     "article_id": "A352",
@@ -7127,7 +7227,17 @@
     "lien": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
     "date_locale": "2026-12-25T12:20:55+01:00",
     "resume": "Du balcon de la basilique Saint-Pierre, au Vatican, le souverain pontife a appelé vendredi, lors de sa traditionnelle bénédiction de Noël, à un « réveil des consciences » face aux tragédies qui frappent le monde",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 83,
+    "tokens_est_embedding": 84,
+    "tokens_est_analyse": 380,
+    "pretri_score_theme": 0.6958,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A393)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A393"
   },
   {
     "article_id": "A353",
@@ -7137,7 +7247,17 @@
     "lien": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
     "date_locale": "2026-12-25T13:04:39+01:00",
     "resume": "« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, au cours d’une conférence de presse, vendredi.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 78,
+    "tokens_est_embedding": 79,
+    "tokens_est_analyse": 365,
+    "pretri_score_theme": 0.6489,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A364)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A364"
   },
   {
     "article_id": "A354",
@@ -7147,7 +7267,17 @@
     "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/etre-correspondant-a-jerusalem-un-journaliste-ne-devrait-pas-ressentir-cela_6825230_4500055.html",
     "date_locale": "2026-12-25T06:00:08+01:00",
     "resume": "Comment ne pas être gagné par l’émotion lorsqu’il faut écrire au quotidien sur un pays où rien n’est neutre ? Correspondant du « Monde » en Israël et en Palestine depuis 2025, Luc Bronner vit à Jérusalem, au rythme d’une actualité sous haute tension. Il témoigne de son travail, alors qu’Israël tourne la page de Benyamin Nétanyahou.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 104,
+    "tokens_est_embedding": 104,
+    "tokens_est_analyse": 371,
+    "pretri_score_theme": 0.6919,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (371 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A354"
   },
   {
     "article_id": "A355",
@@ -7157,7 +7287,17 @@
     "lien": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html",
     "date_locale": "2026-12-25T13:58:13+01:00",
     "resume": "« Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit en toute sécurité », a expliqué vendredi le président du Parlement iranien, Mohammad Bagher Ghalibaf.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 80,
+    "tokens_est_embedding": 80,
+    "tokens_est_analyse": 367,
+    "pretri_score_theme": 0.6751,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A399)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A399"
   },
   {
     "article_id": "A356",
@@ -7167,7 +7307,17 @@
     "lien": "https://www.lemonde.fr/international/article/2026/12/25/otan-a-la-base-de-norfolk-aux-etats-unis-les-allies-ont-les-yeux-rives-sur-la-peninsule-russe-de-kola-et-le-groenland_6825264_3210.html",
     "date_locale": "2026-12-25T14:00:08+01:00",
     "resume": "Sur la plus grande base aéronavale du monde, l’OTAN a récréé, en 2025, un état-major qui monte en puissance. L’objectif est de mieux surveiller la puissance militaire russe dans une zone immense qui va de la Finlande jusqu’à l’Atlantique Nord et l’Arctique.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 95,
+    "tokens_est_embedding": 95,
+    "tokens_est_analyse": 386,
+    "pretri_score_theme": 0.7118,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.712, coût estimé 386 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A356"
   },
   {
     "article_id": "A357",
@@ -7177,7 +7327,17 @@
     "lien": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html",
     "date_locale": "2026-12-25T09:25:58+01:00",
     "resume": "Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 71,
+    "tokens_est_embedding": 71,
+    "tokens_est_analyse": 355,
+    "pretri_score_theme": 0.7166,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A428)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A428"
   },
   {
     "article_id": "A358",
@@ -7187,7 +7347,17 @@
     "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/gta-dans-le-monde-des-premiers-scandales-au-phenomene-mondial-de-la-pop-culture_6825243_4500055.html",
     "date_locale": "2026-12-25T10:00:15+01:00",
     "resume": "Sorti le 19 novembre, le sixième opus du jeu vidéo, au lancement record, a été salué par la presse. C’est le 14 janvier 1998 que « Grand Theft Auto », son nom complet, est apparu pour la première fois dans le quotidien, au sein de la rubrique Société, alors que des policiers français réclamaient son interdiction.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 101,
+    "tokens_est_embedding": 101,
+    "tokens_est_analyse": 373,
+    "pretri_score_theme": 0.6544,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (373 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A358"
   },
   {
     "article_id": "A359",
@@ -7197,7 +7367,17 @@
     "lien": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
     "date_locale": "2026-12-25T14:00:13+01:00",
     "resume": "Cette attachée de justice en Corrèze a été récompensée, le 10 décembre, du prix de droit Louis-Schweitzer, remis par la Fondation Droit animal, éthique et sciences, pour avoir œuvré à améliorer la protection des animaux par la justice.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 86,
+    "tokens_est_embedding": 86,
+    "tokens_est_analyse": 372,
+    "pretri_score_theme": 0.6935,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (372 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A359"
   },
   {
     "article_id": "A360",
@@ -7207,7 +7387,17 @@
     "lien": "https://www.lemonde.fr/m-perso/article/2026/12/25/les-lunettes-devaient-disparaitre-pourtant-il-n-a-jamais-ete-aussi-chic-d-en-porter_6825232_4497916.html",
     "date_locale": "2026-12-25T06:00:15+01:00",
     "resume": "« Futurs manqués » (1/5). A chaque innovation, les futurologues nous prédisent, parfois un peu vite, une révolution de nos usages. Lentilles et chirurgie réfractive devaient ainsi sonner le glas des lunettes, raconte Guillemette Faure dans sa chronique.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 85,
+    "tokens_est_embedding": 85,
+    "tokens_est_analyse": 366,
+    "pretri_score_theme": 0.7039,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.704, coût estimé 366 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A360"
   },
   {
     "article_id": "A361",
@@ -7217,7 +7407,17 @@
     "lien": "https://www.lemonde.fr/afrique/article/2026/12/25/derriere-la-disparition-d-adolescents-tunisiens-durant-un-sejour-linguistique-a-londres-la-piste-d-une-fuite-organisee_6825263_3212.html",
     "date_locale": "2026-12-25T14:00:04+01:00",
     "resume": "Agés de 13 à 17 ans, douze jeunes ont échappé à la surveillance de leurs enseignants, le 15 décembre. Six d’entre eux ont été retrouvés, dont quatre s’étaient rendus dans un centre d’immigration pour y déposer une demande d’asile.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 88,
+    "tokens_est_embedding": 88,
+    "tokens_est_analyse": 377,
+    "pretri_score_theme": 0.6834,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (377 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A361"
   },
   {
     "article_id": "A362",
@@ -7227,7 +7427,17 @@
     "lien": "https://www.lemonde.fr/pixels/article/2026/12/25/c-est-aussi-emouvant-que-les-mains-de-la-grotte-de-lascaux-les-vieilles-photos-de-famille-une-gageure-a-conserver-et-a-transmettre_6825249_4408996.html",
     "date_locale": "2026-12-25T11:00:03+01:00",
     "resume": "Les amoureux des clichés de leurs aïeux y trouvent des preuves d’amour qui ont traversé le temps et un témoignage de leurs racines. Préserver ces photos représente un défi, celui de les léguer à son tour à ses descendants.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 90,
+    "tokens_est_embedding": 91,
+    "tokens_est_analyse": 383,
+    "pretri_score_theme": 0.6542,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (383 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A362"
   },
   {
     "article_id": "A363",
@@ -7237,7 +7447,17 @@
     "lien": "https://www.lemonde.fr/idees/article/2026/12/25/le-livre-est-devenu-le-nouveau-code-du-raffinement-des-elites-disqualifiant-dans-le-meme-temps-la-culture-de-masse-numerique_6825245_3232.html",
     "date_locale": "2026-12-25T10:30:06+01:00",
     "resume": "A mesure que les pratiques de lecture déclinent, le livre est de plus en plus présent en tant qu’accessoire dans l’univers du luxe. Cette évolution pourrait éloigner encore davantage certains publics de la lecture, estime le sociologue Vincent Chabault dans une tribune au « Monde ».",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 104,
+    "tokens_est_embedding": 104,
+    "tokens_est_analyse": 393,
+    "pretri_score_theme": 0.6904,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (393 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A363"
   },
   {
     "article_id": "A364",
@@ -7247,7 +7467,17 @@
     "lien": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T14:02:47+01:00",
     "resume": "Le chef de l'Otan a dénoncé de son côté un \"nouvel incident dangereux\", tandis que la cheffe de la diplomatie européenne a fustigé une \"nouvelle provocation irresponsable\" de Moscou.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 88,
+    "tokens_est_embedding": 88,
+    "tokens_est_analyse": 372,
+    "pretri_score_theme": 0.7066,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.707, coût estimé 372 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A364"
   },
   {
     "article_id": "A365",
@@ -7257,7 +7487,17 @@
     "lien": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T12:51:38+01:00",
     "resume": "Les Etats-Unis connaissent depuis quelques jours des intempéries qui viennent bouleverser les fêtes de fin d'année en entraînant des interruptions de trafic dans les transports et des coupures d'électricité.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 75,
+    "tokens_est_embedding": 75,
+    "tokens_est_analyse": 351,
+    "pretri_score_theme": 0.7087,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.709, coût estimé 351 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A365"
   },
   {
     "article_id": "A366",
@@ -7267,7 +7507,17 @@
     "lien": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T13:14:03+01:00",
     "resume": "Sur la place Saint-Pierre au Vatican, le pape a adressé un message de paix et eu une pensée pour les victimes de plusieurs conflits dans le monde.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 65,
+    "tokens_est_embedding": 65,
+    "tokens_est_analyse": 348,
+    "pretri_score_theme": 0.6812,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A393)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A393"
   },
   {
     "article_id": "A367",
@@ -7277,7 +7527,17 @@
     "lien": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T12:57:53+01:00",
     "resume": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 100,
+    "tokens_est_embedding": 100,
+    "tokens_est_analyse": 400,
+    "pretri_score_theme": 0.6687,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A396)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A396"
   },
   {
     "article_id": "A368",
@@ -7287,7 +7547,17 @@
     "lien": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T08:08:50+01:00",
     "resume": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 69,
+    "tokens_est_embedding": 69,
+    "tokens_est_analyse": 357,
+    "pretri_score_theme": 0.6783,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A102)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A102"
   },
   {
     "article_id": "A369",
@@ -7297,7 +7567,17 @@
     "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/emportes-par-une-avalanche-deux-jeunes-sauvent-la-vie-de-skieurs_8344310.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T13:49:04+01:00",
     "resume": "Deux skieurs emportés par une avalanche en Savoie ont été sauvés grâce à l’intervention de deux jeunes Lyonnais, jeudi 24 décembre. Équipés d’un détecteur de victimes d’avalanche, ils ont pu les localiser. L’une des victimes était ensevelie sous près de deux mètres de neige.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 86,
+    "tokens_est_embedding": 86,
+    "tokens_est_analyse": 358,
+    "pretri_score_theme": 0.6888,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (358 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A369"
   },
   {
     "article_id": "A370",
@@ -7307,7 +7587,17 @@
     "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/vous-recevez-ou-offrez-des-objets-connectes-a-noel-voici-sept-conseils-pour-limiter-les-risques-de-cyberattaques_8340368.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T06:58:13+01:00",
     "resume": "Du changement régulier des mots de passe sécurisés à la double authentification, franceinfo revient sur les bonnes pratiques à adopter pour éviter d'exposer son nouvel appareil à un piratage.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 77,
+    "tokens_est_embedding": 77,
+    "tokens_est_analyse": 365,
+    "pretri_score_theme": 0.6735,
+    "pretri_theme": "technologie numérique impact sociétal régulation désinformation plateformes",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (365 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A370"
   },
   {
     "article_id": "A371",
@@ -7317,7 +7607,17 @@
     "lien": "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T12:03:19+01:00",
     "resume": "Claude Girard a pu souffler ses bougies jeudi entourée de ses filles, petits-enfants, arrière-petits-enfants et de deux caisses pleines de courrier contenant 536 cartes.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 65,
+    "tokens_est_embedding": 65,
+    "tokens_est_analyse": 337,
+    "pretri_score_theme": 0.6263,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (337 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A371"
   },
   {
     "article_id": "A372",
@@ -7327,7 +7627,17 @@
     "lien": "https://www.franceinfo.fr/monde/cuba/quelque-chose-de-spectaculaire-et-positif-va-se-produire-comment-l-eventualite-d-une-intervention-des-etats-unis-a-cuba-a-pris-de-l-epaisseur_8343071.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T06:57:40+01:00",
     "resume": "L'armée américaine a annoncé mardi qu'elle menait une série d'exercices dans les Caraïbes, y compris près de Cuba. De son côté, Donald Trump a affirmé que \"quelque chose de spectaculaire et positif\" se produirait sur l'île d'ici deux ans, ou \"plus rapidement\".",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 102,
+    "tokens_est_embedding": 102,
+    "tokens_est_analyse": 389,
+    "pretri_score_theme": 0.6995,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A428)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A428"
   },
   {
     "article_id": "A373",
@@ -7337,7 +7647,17 @@
     "lien": "https://www.franceinfo.fr/societe/prostitution/un-reseau-de-prostitution-demantele-a-lyon-quatre-personnes-ecrouees_8344181.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T11:46:25+01:00",
     "resume": "Parmi les cinq personnes interpellées, quatre ont été mises en examen et placées en détention provisoire, elles sont poursuivies pour \"proxénétisme aggravé\", \"blanchiment\", \"détention d'armes\" et \"participation à une association de malfaiteurs\".",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 79,
+    "tokens_est_embedding": 79,
+    "tokens_est_analyse": 351,
+    "pretri_score_theme": 0.6724,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (351 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A373"
   },
   {
     "article_id": "A374",
@@ -7347,7 +7667,17 @@
     "lien": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T11:56:03+01:00",
     "resume": "Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 69,
+    "tokens_est_embedding": 69,
+    "tokens_est_analyse": 348,
+    "pretri_score_theme": 0.6268,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (348 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A374"
   },
   {
     "article_id": "A375",
@@ -7357,7 +7687,17 @@
     "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/incendies-et-feux-de-foret/incendies-en-gironde/j-ai-hate-d-etre-l-annee-prochaine-au-porge-un-reveillon-au-gout-amer-pour-les-sinistres_8343443.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-24T22:01:45+01:00",
     "resume": "Comment fêter Noël quand on a tout perdu ? Les habitants du Porge, en Gironde, ont vu leurs maisons partir en fumée cet été dans l’un des pires incendies de l'histoire du pays. Un formidable élan de solidarité tente de leur redonner le sourire, alors que certains passent les fêtes dans un mobile home.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 99,
+    "tokens_est_embedding": 100,
+    "tokens_est_analyse": 390,
+    "pretri_score_theme": 0.6986,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (390 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A375"
   },
   {
     "article_id": "A376",
@@ -7367,7 +7707,17 @@
     "lien": "https://www.franceinfo.fr/culture/series/harry-potter-a-l-est-d-eden-lucky-luke-pourquoi-l-adaptation-d-uvres-litteraires-en-series-a-autant-la-cote_8318034.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T11:36:59+01:00",
     "resume": "De \"Harry Potter\" à \"Campus Drivers\", les adaptations littéraires se multiplient sur le petit écran. Ce phénomène s'explique autant par des enjeux économiques que par les possibilités offertes par le format sériel.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 86,
+    "tokens_est_embedding": 86,
+    "tokens_est_analyse": 366,
+    "pretri_score_theme": 0.6656,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (366 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A376"
   },
   {
     "article_id": "A377",
@@ -7377,7 +7727,17 @@
     "lien": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T11:24:52+01:00",
     "resume": "Faute d'entretien et de réseaux adéquats, les voies d'évacuation des eaux de la capitale de la RDC, Kinshasa, sont généralement bouchées par des immondices.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 67,
+    "tokens_est_embedding": 67,
+    "tokens_est_analyse": 355,
+    "pretri_score_theme": 0.6767,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A422)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A422"
   },
   {
     "article_id": "A378",
@@ -7387,7 +7747,17 @@
     "lien": "https://www.franceinfo.fr/sports/seixas-monumental-le-duo-fournier-beaudry-cizeron-envoutant-le-xv-de-france-en-roi-du-suspense-les-10-moments-de-sport-les-plus-marquants-de-2026_8327886.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T06:00:02+01:00",
     "resume": "L'année 2026 a été riche aux grandes performances et en instants qui resteront longtemps gravés dans les mémoires.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 66,
+    "tokens_est_embedding": 66,
+    "tokens_est_analyse": 353,
+    "pretri_score_theme": 0.7021,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (353 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A378"
   },
   {
     "article_id": "A379",
@@ -7397,7 +7767,17 @@
     "lien": "https://www.franceinfo.fr/monde/usa/neige-vent-et-pluies-torrentielles-la-fete-de-noel-perturbee-par-les-intemperies-aux-etats-unis_8344055.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T12:23:38+01:00",
     "resume": "De fortes chutes de neige se sont abattues sur le Nord-Ouest, tandis que des pluies torrentielles sont tombées dans l'est des Etats-Unis.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 59,
+    "tokens_est_embedding": 60,
+    "tokens_est_analyse": 335,
+    "pretri_score_theme": 0.6786,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A365)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A365"
   },
   {
     "article_id": "A380",
@@ -7407,7 +7787,17 @@
     "lien": "https://la1ere.franceinfo.fr/guadeloupe/sainte-rose-un-homme-de-29-ans-tue-par-des-gendarmes-lors-d-une-tentative-de-braquage-1770524.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T10:38:42+01:00",
     "resume": "Vers 18 heures, jeudi, à Sainte-Rose, l'homme, armé, est entré dans un petit supermarché pour braquer le commerçant. L'Inspection générale de la gendarmerie nationale a été avisée.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 68,
+    "tokens_est_embedding": 68,
+    "tokens_est_analyse": 342,
+    "pretri_score_theme": 0.6434,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A406)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A406"
   },
   {
     "article_id": "A381",
@@ -7417,7 +7807,17 @@
     "lien": "https://www.franceinfo.fr/monde/israel/comment-benyamin-netanyahou-affaibli-aux-abois-et-destabilise-utilise-la-rue-en-israel-pour-faire-pression-sur-le-nouveau-gouvernement-de-gadi-eisenkot_8341220.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T06:59:03+01:00",
     "resume": "Depuis son départ, l'ex-Premier ministre a lancé de nombreux appels à la mobilisation pour renverser son rival, dont il conteste la légitimité. La dernière manifestation, samedi à Tel-Aviv, a donné lieu à des affrontements.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 95,
+    "tokens_est_embedding": 96,
+    "tokens_est_analyse": 386,
+    "pretri_score_theme": 0.7068,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.707, coût estimé 386 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A381"
   },
   {
     "article_id": "A382",
@@ -7427,7 +7827,17 @@
     "lien": "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T06:25:06+01:00",
     "resume": "Entre les jouets défectueux ou les vêtements pas à la bonne taille, le Père Noël ne fait pas toujours des heureux. Il existe plusieurs cas de figure où le remboursement d'un cadeau peut s'avérer utile, à l'image de leurs modalités en fonction du lieu de vente.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 91,
+    "tokens_est_embedding": 91,
+    "tokens_est_analyse": 368,
+    "pretri_score_theme": 0.6747,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (368 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A382"
   },
   {
     "article_id": "A383",
@@ -7437,7 +7847,17 @@
     "lien": "https://www.franceinfo.fr/decouverte/noel/reveillon-de-noel-des-maraudes-et-repas-partages-pour-rompre-l-isolement_8344034.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T08:25:52+01:00",
     "resume": "Pour le réveillon de Noël, plusieurs maraudes et repas solidaires ont été organisés de Bordeaux aux Côtes-d'Armor. Découvrez comment des bénévoles accompagnent les plus démunis pour un moment de partage et de dignité retrouvé.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 76,
+    "tokens_est_embedding": 76,
+    "tokens_est_analyse": 347,
+    "pretri_score_theme": 0.7283,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.728, coût estimé 347 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A383"
   },
   {
     "article_id": "A384",
@@ -7447,7 +7867,17 @@
     "lien": "https://www.franceinfo.fr/societe/racisme/lisieux-une-manifestation-contre-le-racisme-organisee-le-7-janvier-apres-la-plainte-d-une-famille-contre-un-automobiliste_8343965.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T06:52:49+01:00",
     "resume": "Une manifestation contre le racisme est prévue le 7 janvier à Lisieux (Calvados), après qu'un automobiliste a été mis en cause pour avoir tenté de renverser trois enfants et proféré des insultes racistes. Le suspect, âgé de 33 ans, doit être jugé en février.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 96,
+    "tokens_est_embedding": 96,
+    "tokens_est_analyse": 379,
+    "pretri_score_theme": 0.6985,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A107)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A107"
   },
   {
     "article_id": "A385",
@@ -7457,7 +7887,17 @@
     "lien": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T06:55:46+01:00",
     "resume": "Certains produits, particulièrement consommés au moment des fêtes de fin d'année, font partie des plus contaminés à ce métal lourd, selon une étude des autorités sanitaires françaises. Mais leur consommation modérée limite les risques pour la santé.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 88,
+    "tokens_est_embedding": 88,
+    "tokens_est_analyse": 368,
+    "pretri_score_theme": 0.6903,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (368 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A385"
   },
   {
     "article_id": "A386",
@@ -7467,7 +7907,17 @@
     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T14:11:44+01:00",
     "resume": "La pause dans les hostilités pour les festivités de fin d'année, qui a commencé mercredi soir, doit s'achever dans la soirée de vendredi.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 61,
+    "tokens_est_embedding": 61,
+    "tokens_est_analyse": 338,
+    "pretri_score_theme": 0.713,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A125)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A125"
   },
   {
     "article_id": "A387",
@@ -7477,7 +7927,17 @@
     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T11:29:43+01:00",
     "resume": "Alors qu'un cessez-le-feu a été conclu pour Noël entre la Russie et l'Ukraine, les soldats ukrainiens restent toujours à l'affût des attaques russes. franceinfo a suivi une patrouille de l’armée ukrainienne à Kherson.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 85,
+    "tokens_est_embedding": 85,
+    "tokens_est_analyse": 376,
+    "pretri_score_theme": 0.6792,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A125)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A125"
   },
   {
     "article_id": "A388",
@@ -7487,7 +7947,17 @@
     "lien": "https://www.franceinfo.fr/monde/usa/aux-etats-unis-une-tempete-gache-la-fete_8343416.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-24T23:00:49+01:00",
     "resume": "Depuis plusieurs jours, le nord des États-Unis est touché par une tempête de neige. En pleines fêtes de Noël, le blizzard affecte particulièrement les trafics routier et aérien.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 55,
+    "tokens_est_embedding": 55,
+    "tokens_est_analyse": 317,
+    "pretri_score_theme": 0.6878,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A365)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A365"
   },
   {
     "article_id": "A389",
@@ -7497,7 +7967,17 @@
     "lien": "https://www.franceinfo.fr/monde/proche-orient/reportage-les-gens-ont-peur-de-venir-a-bethleem-la-messe-de-noel-reste-fortement-marquee-par-la-guerre_8344115.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T12:18:16+01:00",
     "resume": "Les pèlerins étrangers se font rares dans la ville où Jésus serait né, selon la tradition chrétienne. Le sujet de la guerre est au cœur de l'homélie prononcée par le patriarche latin de Jérusalem, devant une majorité de Palestiniens.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 83,
+    "tokens_est_embedding": 83,
+    "tokens_est_analyse": 363,
+    "pretri_score_theme": 0.676,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A421)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A421"
   },
   {
     "article_id": "A390",
@@ -7507,7 +7987,17 @@
     "lien": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-[lestitres]",
     "date_locale": "2026-12-25T12:16:33+01:00",
     "resume": "Le pape a fait cette déclaration lors de la messe du réveillon de Noël à Rome, jeudi soir. Il doit délivrer sa traditionnelle bénédiction de Noël vendredi à midi.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 60,
+    "tokens_est_embedding": 60,
+    "tokens_est_analyse": 335,
+    "pretri_score_theme": 0.6576,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A393)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A393"
   },
   {
     "article_id": "A391",
@@ -7517,7 +8007,17 @@
     "lien": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225",
     "date_locale": "2026-12-25T13:59:27+01:00",
     "resume": "«Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande», a déclaré le président finlandais ce vendredi.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 70,
+    "tokens_est_embedding": 71,
+    "tokens_est_analyse": 350,
+    "pretri_score_theme": 0.6793,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A364)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A364"
   },
   {
     "article_id": "A392",
@@ -7527,7 +8027,17 @@
     "lien": "https://www.lefigaro.fr/elections/presidentielles/retour-pour-un-futur-meilleur-francois-hollande-parodie-le-film-retour-vers-le-futur-et-relance-les-speculations-sur-sa-candidature-20261225",
     "date_locale": "2026-12-25T14:24:25+01:00",
     "resume": "Se détachant des classiques messages de fin d’année, François Hollande a posté sur X, ce qui ressemble à une bande-annonce de son éventuelle candidature pour la présidentielle.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 78,
+    "tokens_est_embedding": 79,
+    "tokens_est_analyse": 368,
+    "pretri_score_theme": 0.6973,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (368 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A392"
   },
   {
     "article_id": "A393",
@@ -7537,7 +8047,17 @@
     "lien": "https://www.lefigaro.fr/flash-actu/ukraine-gaza-leon-xiv-lance-un-cri-d-alarme-pour-les-enfants-victimes-de-la-guerre-dans-son-message-de-noel-20261225",
     "date_locale": "2026-12-25T12:25:04+01:00",
     "resume": "DÉCRYPTAGE - Lors du traditionnel rendez-vous «urbi et orbi» sur la place Saint-Pierre, le pape a lancé un appel à la «conscience» de l’humanité devant «l’obscurité et le froid» dont souffrent les victimes de conflits.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 82,
+    "tokens_est_embedding": 83,
+    "tokens_est_analyse": 363,
+    "pretri_score_theme": 0.7184,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.718, coût estimé 363 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A393"
   },
   {
     "article_id": "A394",
@@ -7547,7 +8067,17 @@
     "lien": "https://www.lefigaro.fr/histoire/virginie-girod-la-vierge-marie-est-la-femme-la-plus-influente-de-l-histoire-20261225",
     "date_locale": "2026-12-25T13:00:00+01:00",
     "resume": "GRAND ENTRETIEN DU FIGARO TV - Selon l’historienne, spécialiste de l’Antiquité romaine, la Vierge Marie, mère de Jésus est aussi une figure éminemment politique, qui exerce une influence sur le monde depuis plus de deux mille ans. Elle était l’invitée de l’émission « Points de Vue » sur Le Figaro TV.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 96,
+    "tokens_est_embedding": 96,
+    "tokens_est_analyse": 363,
+    "pretri_score_theme": 0.6828,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (363 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A394"
   },
   {
     "article_id": "A395",
@@ -7557,7 +8087,17 @@
     "lien": "https://www.lefigaro.fr/actualite-france/cette-enquete-fouillee-qui-demontre-plus-que-jamais-la-realite-historique-de-l-existence-de-jesus-20261225",
     "date_locale": "2026-12-25T09:00:00+01:00",
     "resume": "L’ingénieur Olivier Bonnassies démontre que jamais la crédibilité du christianisme n’a reposé sur autant de faits convergents et solidement documentés.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 63,
+    "tokens_est_embedding": 63,
+    "tokens_est_analyse": 342,
+    "pretri_score_theme": 0.6845,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (342 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A395"
   },
   {
     "article_id": "A396",
@@ -7567,7 +8107,17 @@
     "lien": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225",
     "date_locale": "2026-12-25T12:39:11+01:00",
     "resume": "Avec sa «Farm Bill» tout juste promulguée, Donald Trump cherche à laisser des producteurs américains utiliser des dénominations alimentaires avec un statut d’Appellation d’origine protégée. Le ministère de l’Agriculture est en cours d’analyse du texte et de ses implications.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 98,
+    "tokens_est_embedding": 99,
+    "tokens_est_analyse": 378,
+    "pretri_score_theme": 0.6852,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (378 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A396"
   },
   {
     "article_id": "A397",
@@ -7577,7 +8127,17 @@
     "lien": "https://www.lefigaro.fr/international/pourquoi-moi-quatre-enfants-ukrainiens-survivants-de-frappes-aeriennes-russes-racontent-leurs-histoires-20261225",
     "date_locale": "2026-12-25T09:08:17+01:00",
     "resume": "TÉMOIGNAGES - 2026 aura été une année particulièrement meurtrière pour les enfants en Ukraine. Selon l’Unicef, au moins 1144 d’entre eux ont été tués ou blessés au cours des dix premiers mois. Nous avons recueilli les témoignages de quatre mineurs rescapés.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 92,
+    "tokens_est_embedding": 92,
+    "tokens_est_analyse": 372,
+    "pretri_score_theme": 0.7256,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.726, coût estimé 372 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A397"
   },
   {
     "article_id": "A398",
@@ -7587,7 +8147,17 @@
     "lien": "https://www.lefigaro.fr/sports/boxe/boxe-non-tu-n-as-pas-gagne-mon-cheri-a-l-hopital-jake-paul-se-fait-chambrer-meme-par-sa-compagne-apres-son-ko-face-a-cedric-doumbe-20261225",
     "date_locale": "2026-12-25T14:12:54+01:00",
     "resume": "LE SCAN SPORT - Envoyé au tapis par le Français ce jeudi soir à Dubaï, le youtubeur américain a préféré jouer la carte de l’autodérision dans une vidéo publiée sur ses réseaux sociaux.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 81,
+    "tokens_est_embedding": 81,
+    "tokens_est_analyse": 367,
+    "pretri_score_theme": 0.6532,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (367 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A398"
   },
   {
     "article_id": "A399",
@@ -7597,7 +8167,17 @@
     "lien": "https://www.lefigaro.fr/international/guerre-en-iran-teheran-dit-avoir-autorise-le-passage-de-navires-chinois-par-ormuz-malgre-le-blocus-americain-20261225",
     "date_locale": "2026-12-25T13:55:23+01:00",
     "resume": "Depuis le début de la guerre fin février, la République islamique a fortement restreint le trafic dans ce passage maritime par lequel transite habituellement environ un cinquième des exportations mondiales de pétrole et de gaz naturel liquéfié.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 89,
+    "tokens_est_embedding": 89,
+    "tokens_est_analyse": 370,
+    "pretri_score_theme": 0.6904,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (370 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A399"
   },
   {
     "article_id": "A400",
@@ -7607,7 +8187,17 @@
     "lien": "https://www.lefigaro.fr/elections/presidentielles/le-serieux-c-est-d-y-vivre-le-plaisir-c-est-d-en-sortir-les-candidats-a-la-presidentielle-face-au-dilemme-d-habiter-a-l-elysee-20261225",
     "date_locale": "2026-12-25T07:30:00+01:00",
     "resume": "RÉCIT - Les présidents de la Ve République ont chacun occupé l’Élysée à leur manière. Entre impératifs de sécurité et aspiration à une vie ordinaire, les prétendants de 2027 ont, eux aussi, leurs raisons de vouloir s’y installer ou non.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 92,
+    "tokens_est_embedding": 93,
+    "tokens_est_analyse": 381,
+    "pretri_score_theme": 0.7231,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.723, coût estimé 381 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A400"
   },
   {
     "article_id": "A401",
@@ -7617,7 +8207,17 @@
     "lien": "https://www.lefigaro.fr/les-presidents-de-la-republique-doivent-ils-habiter-a-l-elysee-20261225",
     "date_locale": "2026-12-25T11:20:56+01:00",
     "resume": "",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 16,
+    "tokens_est_embedding": 16,
+    "tokens_est_analyse": 283,
+    "pretri_score_theme": 0.6666,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A400)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A400"
   },
   {
     "article_id": "A402",
@@ -7627,7 +8227,17 @@
     "lien": "https://www.lefigaro.fr/conso/c-est-sur-des-idees-qui-sont-completement-fausses-des-agriculteurs-s-elevent-contre-le-loup-d-intermarche-20261225",
     "date_locale": "2026-12-25T12:26:24+01:00",
     "resume": "Dans une lettre ouverte adressée à Intermarché, des agriculteurs demandent à l’enseigne de ne pas continuer à utiliser sa mascotte, qui véhiculerait de fausses idées sur les loups.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 73,
+    "tokens_est_embedding": 73,
+    "tokens_est_analyse": 351,
+    "pretri_score_theme": 0.7015,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (351 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A402"
   },
   {
     "article_id": "A403",
@@ -7637,7 +8247,17 @@
     "lien": "https://www.lefigaro.fr/conso/je-joue-la-comedie-et-je-le-cede-en-cachette-la-revente-de-cadeaux-de-noel-seduit-toujours-plus-de-francais-20261225",
     "date_locale": "2026-12-25T10:17:03+01:00",
     "resume": "Cette année, la conjoncture économique pousse certains Français à revendre leurs cadeaux, pas seulement pour se faire plaisir, mais aussi pour soutenir leur pouvoir d’achat.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 72,
+    "tokens_est_embedding": 72,
+    "tokens_est_analyse": 351,
+    "pretri_score_theme": 0.7125,
+    "pretri_theme": "économie inflation emploi entreprises énergie pouvoir d'achat politiques publiques",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.713, coût estimé 351 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A403"
   },
   {
     "article_id": "A404",
@@ -7647,7 +8267,17 @@
     "lien": "https://www.lefigaro.fr/conso/offerts-a-noel-puis-rappeles-des-mois-plus-tard-verifiez-vos-cadeaux-20261225",
     "date_locale": "2026-12-25T10:14:41+01:00",
     "resume": "ALERTES CONSO - Jouets, électroménager, cosmétiques : un cadeau est parfois rappelé des mois après avoir été offert. Au moins 275 cadeaux en vente à Noël 2025 l’ont été depuis, et 66 rappels ont déjà été publiés depuis novembre.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 75,
+    "tokens_est_embedding": 75,
+    "tokens_est_analyse": 344,
+    "pretri_score_theme": 0.7224,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.722, coût estimé 344 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A404"
   },
   {
     "article_id": "A405",
@@ -7657,7 +8287,17 @@
     "lien": "https://www.lefigaro.fr/cinema/jean-christophe-buisson-avis-de-tempete-avec-christian-clavier-un-pur-divertissement-pour-les-fetes-20261225",
     "date_locale": "2026-12-25T14:00:00+01:00",
     "resume": "CHRONIQUE - Avec notre acteur comique préféré dans la peau de Malraux, on sort de la salle d’humeur légère pour aborder 2027.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 58,
+    "tokens_est_embedding": 59,
+    "tokens_est_analyse": 336,
+    "pretri_score_theme": 0.6527,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (336 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A405"
   },
   {
     "article_id": "A406",
@@ -7667,7 +8307,17 @@
     "lien": "https://www.lefigaro.fr/actualite-france/guadeloupe-un-homme-mortellement-blesse-par-des-gendarmes-lors-d-un-braquage-20261225",
     "date_locale": "2026-12-25T11:42:40+01:00",
     "resume": "La section de recherche (SR) de la gendarmerie de Pointe-à-Pitre a été saisie de l’enquête sur l’usage par les gendarmes de leur arme.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 54,
+    "tokens_est_embedding": 54,
+    "tokens_est_analyse": 328,
+    "pretri_score_theme": 0.6623,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (328 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A406"
   },
   {
     "article_id": "A407",
@@ -7677,7 +8327,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-suite-aux-r%C3%A9v%C3%A9lations-d-ousmane-sonko",
     "date_locale": "2026-12-25T14:18:05+01:00",
     "resume": "🇸🇳 Au Sénégal, l'OFNAC ouvre une enquête suite aux révélations du président de l'Assemblée nationale sur une présumée tentative de corruption lorsqu’il était Premier ministre. Ousmane Sonko de son côté annonce avoir saisi l’OFNAC en retour en lui donnant les informations sur l'identité de son présumé corrupteur.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 97,
+    "tokens_est_embedding": 97,
+    "tokens_est_analyse": 372,
+    "pretri_score_theme": 0.6894,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (372 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A407"
   },
   {
     "article_id": "A408",
@@ -7687,7 +8347,17 @@
     "lien": "https://www.france24.com/fr/culture/20261225-sophie-adenot-deb-haaland-demi-vollering-dix-femmes-marqu%C3%A9-ann%C3%A9e-2026",
     "date_locale": "2026-12-25T13:49:10+01:00",
     "resume": "L'année 2026 a été riche en événements de toutes sortes au cours desquels de nombreuses femmes ont brillé. France 24 a choisi de vous présenter celles qui se sont démarquées dans les domaines du sport, de la culture, de la science ou encore de la politique.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 87,
+    "tokens_est_embedding": 87,
+    "tokens_est_analyse": 365,
+    "pretri_score_theme": 0.7258,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.726, coût estimé 365 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A408"
   },
   {
     "article_id": "A409",
@@ -7697,7 +8367,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-harry-potter-ou-comment-traduire-des-mots-imaginaires-film-cin%C3%A9ma-litt%C3%A9rature-s%C3%A9rie-hbo-pass-culture-prime",
     "date_locale": "2026-12-25T12:42:31+01:00",
     "resume": "\"Hogwarts\", \"Muggle\" ou encore \"Severus Snape\" : comment traduire ces noms essentiels de \"Harry Potter\" ? À l’occasion de la nouvelle série sur le monde des sorciers, testons vos connaissances sur les mots de la version anglaise et leur traduction en France ! Avec les explications de Thierry Laroche, éditeur chez Gallimard. Une vidéo réalisée en collaboration avec le Pass Culture.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 110,
+    "tokens_est_embedding": 111,
+    "tokens_est_analyse": 374,
+    "pretri_score_theme": 0.6396,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (374 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A409"
   },
   {
     "article_id": "A410",
@@ -7707,7 +8387,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-philippines-quatre-mois-et-neuf-messes-d-affil%C3%A9e-pour-le-no%C3%ABl-le-plus-long-du-monde",
     "date_locale": "2026-12-25T12:26:33+01:00",
     "resume": "Un Noël spectaculaire est en train de se dérouler aux Philippines : le plus long du monde ! Il a commencé il y a quatre mois avec des guirlandes lumineuses et des chants de Noël… et il commence maintenant à s’intensifier juste avant le 25 décembre, où des dizaines de millions de fidèles assistent à neuf messes d’affilée.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 102,
+    "tokens_est_embedding": 103,
+    "tokens_est_analyse": 374,
+    "pretri_score_theme": 0.6652,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (374 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A410"
   },
   {
     "article_id": "A411",
@@ -7717,7 +8407,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
     "date_locale": "2026-12-25T12:23:54+01:00",
     "resume": "Malgré la guerre, les habitants de Goma célèbrent Noël. Dans cette ville à l’Est de la RD Congo, contrôlée par les rebelles du M23 depuis janvier 2025, le Père Noël a pu redonner le sourire aux enfants. Récit de Carolyn Lamboley.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 77,
+    "tokens_est_embedding": 78,
+    "tokens_est_analyse": 359,
+    "pretri_score_theme": 0.7002,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (359 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A411"
   },
   {
     "article_id": "A412",
@@ -7727,7 +8427,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
     "date_locale": "2026-12-25T12:09:09+01:00",
     "resume": "Le commandement général des Forces armées soudanaises a accusé jeudi l’Éthiopie d’avoir servi de point de départ à deux attaques de drones contre des zones frontalières de l’Est du Soudan, dans un communiqué. Les frappes, survenues les 22 et 23 décembre dans l’État de Gedaref, ont visé des positions militaires et des sites civils, selon un communiqué de l’armée. Dans une publication sur X, le Premier ministre éthiopien Abiy Ahmed a sommé les FSR de s'éloigner de la frontière éthiopienne, réaffirmé la neutralité d'Addis-Abeba et relancé son offre de médiation au Soudan sans évoquer les récentes frappes transfrontalières. Précisions de Tom Canetti, correspondant de France 24 à Addis Abeba.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 189,
+    "tokens_est_embedding": 115,
+    "tokens_est_analyse": 360,
+    "pretri_score_theme": 0.7199,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.720, coût estimé 360 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A412"
   },
   {
     "article_id": "A413",
@@ -7737,7 +8447,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-les-propos-d-ousmane-sonko",
     "date_locale": "2026-12-25T12:07:08+01:00",
     "resume": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Ofnac, l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de corruption lorsqu'il était Premier ministre, dans le but de faire passer certaines lois à l'Assemblée nationale, sans pour autant citer la personne qui aurait tenté de le corrompre. Ousmane Sonko annonce ce jeudi avoir saisi l'Ofnac en lui donnant les informations sur l'identité de son présumé corrupteur. Précisions d'Élimane Ndao, correspondant de France 24 à Dakar.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 175,
+    "tokens_est_embedding": 122,
+    "tokens_est_analyse": 376,
+    "pretri_score_theme": 0.6861,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A407)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A407"
   },
   {
     "article_id": "A414",
@@ -7747,7 +8467,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-affrontements-au-bangladesh-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-hasina",
     "date_locale": "2026-12-25T12:04:48+01:00",
     "resume": "Sheikh Hasina s’apprête à retourner au Bangladesh. L'ex-Première ministre, condamnée à mort par contumace, doit revenir ce samedi dans le pays qu'elle a gouverné d'une main de fer pendant 15 ans… Une annonce qui provoque une vague d'affrontements meurtriers depuis plus d'un mois. Récit de Nicolas Chamontin.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 99,
+    "tokens_est_embedding": 99,
+    "tokens_est_analyse": 374,
+    "pretri_score_theme": 0.7005,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (374 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A414"
   },
   {
     "article_id": "A415",
@@ -7757,7 +8487,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-blizzard-et-fortes-pluies-une-temp%C3%AAte-g%C3%A2che-les-f%C3%AAtes-de-no%C3%ABl-aux-%C3%A9tats-unis",
     "date_locale": "2026-12-25T12:01:03+01:00",
     "resume": "Dans le nord-ouest des États-Unis, une tempête de neige est en train de gâcher les fêtes. Plusieurs centaines de vols ont été annulés, des millions d’Américains ne pourront pas rejoindre leurs familles.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 71,
+    "tokens_est_embedding": 71,
+    "tokens_est_analyse": 355,
+    "pretri_score_theme": 0.6938,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A365)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A365"
   },
   {
     "article_id": "A416",
@@ -7767,7 +8507,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9-%C3%A0-madagascar-un-task-force-contre-la-criminalit%C3%A9",
     "date_locale": "2026-12-25T12:00:12+01:00",
     "resume": "Chaque année à Madagascar à l’approche des fêtes, la criminalité urbaine explose. Le besoin d’argent rapide pour fêter Noël favorise les attaques et vols à main armée. Pour lutter contre ce banditisme saisonnier, la police a lancé il y a deux mois une vaste opération de sécurisation de la capitale. La task force Mahomby mobilise 60 éléments armés pour faire régner l’ordre dans la capitale et assurer aux habitants des fêtes de fin d’année sereines. Reportage de Gaëlle Borgia.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 139,
+    "tokens_est_embedding": 119,
+    "tokens_est_analyse": 373,
+    "pretri_score_theme": 0.6681,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (373 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A416"
   },
   {
     "article_id": "A417",
@@ -7777,7 +8527,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
     "date_locale": "2026-12-25T11:33:58+01:00",
     "resume": "Les progrès de la recherche contre le cancer ouvrent-ils une nouvelle ère thérapeutique ? Peut-on raisonnablement envisager, à moyen terme, de guérir davantage de cancers, y compris les plus redoutables comme celui du pancréas ? En France, un nouveau traitement révolutionnaire contre le cancer du pancréas fera son entrée sur le marché \"dès janvier\", a annoncé Emmanuel Macron. Plus de précisions avec Fabrice Barlesi, directeur général de l'Institut Gustave Roussy.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 136,
+    "tokens_est_embedding": 120,
+    "tokens_est_analyse": 368,
+    "pretri_score_theme": 0.6848,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A102)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A102"
   },
   {
     "article_id": "A418",
@@ -7787,7 +8547,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
     "date_locale": "2026-12-25T11:32:13+01:00",
     "resume": "Atteinte d’un cancer du pancréas, Valérie Paecht lançait un appel lundi dans le 20h pour avoir accès à un traitement révolutionnaire, et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce soir qu’un accord vient d'être trouvé avec le laboratoire.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 91,
+    "tokens_est_embedding": 92,
+    "tokens_est_analyse": 375,
+    "pretri_score_theme": 0.7055,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A102)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A102"
   },
   {
     "article_id": "A419",
@@ -7797,7 +8567,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
     "date_locale": "2026-12-25T11:17:27+01:00",
     "resume": "Emmanuel Macron a demandé jeudi au président iranien Massoud Pezeshkian de faire \"cesser\" les \"actions hostiles\" contre la France, Paris ayant accusé notamment l'Iran d'être à l'origine de cyberattaques d'ampleur en octobre contre des réfrigérateurs connectés, ce que Téhéran a de nouveau démenti. Analyse d'Anne Corpet, chorniqueuse international France 24.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 111,
+    "tokens_est_embedding": 112,
+    "tokens_est_analyse": 371,
+    "pretri_score_theme": 0.7105,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.711, coût estimé 371 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A419"
   },
   {
     "article_id": "A420",
@@ -7807,7 +8587,17 @@
     "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
     "date_locale": "2026-12-25T11:14:54+01:00",
     "resume": "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 74,
+    "tokens_est_embedding": 74,
+    "tokens_est_analyse": 363,
+    "pretri_score_theme": 0.683,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (363 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A420"
   },
   {
     "article_id": "A421",
@@ -7817,7 +8607,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-peur-ne-doit-pas-d%C3%A9terminer-notre-avenir-c%C3%A9l%C3%A9brations-de-no%C3%ABl-%C3%A0-bethl%C3%A9em",
     "date_locale": "2026-12-25T11:10:32+01:00",
     "resume": "\"Nous ne pouvons pas laisser la peur, l'épuisement et les blessures être les seuls éléments qui déterminent notre avenir\", a assuré le patriarche de Jérusalem dans son homélie. Il a célébré jeudi soir la messe de minuit à Bethléem, en Cisjordanie, là-même où la tradition veut que Jésus soit né. Une messe devant des pèlerins peu nombreux, comme l’explique Stéphane Amar, correspondant de France 24.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 120,
+    "tokens_est_embedding": 120,
+    "tokens_est_analyse": 376,
+    "pretri_score_theme": 0.6845,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (376 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A421"
   },
   {
     "article_id": "A422",
@@ -7827,7 +8627,17 @@
     "lien": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
     "date_locale": "2026-12-25T11:06:10+01:00",
     "resume": "Les pluies torrentielles qui se sont abattues sur Kinshasa depuis lundi ont fait au moins 115 morts et 12 disparus. Des inondations et effondrements meurtriers, aggravés par l'absence d'entretien des caniveaux, le déficit d'infrastructures et l'urbanisation anarchique de la capitale de la RD Congo.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 96,
+    "tokens_est_embedding": 97,
+    "tokens_est_analyse": 376,
+    "pretri_score_theme": 0.7014,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (376 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A422"
   },
   {
     "article_id": "A423",
@@ -7837,7 +8647,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
     "date_locale": "2026-12-25T11:05:59+01:00",
     "resume": "En Ukraine, la fragile trêve de Noël tient. Malgré des violations rapportées par les deux camps, le cessez-le-feu décrété entre Moscou et Kiev est globalement respecté… Un répit bienvenu pour les ukrainiens.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 74,
+    "tokens_est_embedding": 74,
+    "tokens_est_analyse": 359,
+    "pretri_score_theme": 0.7126,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A125)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A125"
   },
   {
     "article_id": "A424",
@@ -7847,7 +8667,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-tr%C3%AAve-fragile-entre-kiev-et-moscou-tient-malgr%C3%A9-des-violations-%C3%A9voqu%C3%A9es-de-part-et-d-autre",
     "date_locale": "2026-12-25T11:04:46+01:00",
     "resume": "Elle est fragile, mais la trêve tient en Ukraine. Malgré des violations rapportées par les deux camps, le cessez-le-feu décrété entre Moscou et Kiev est globalement respecté. C'est la première des trois trêves de 48 heures prévues au cours des deux prochaines semaines. Emmanuelle Chaze est la correspondante de France 24 en Ukraine, elle nous confirme que le cessez-le-feu est bien respecté.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 122,
+    "tokens_est_embedding": 122,
+    "tokens_est_analyse": 381,
+    "pretri_score_theme": 0.7202,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A125)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A125"
   },
   {
     "article_id": "A425",
@@ -7857,7 +8687,17 @@
     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-pourquoi-%C3%A9toile-sommet-sapin-no%C3%ABl-histoire-culture-prime",
     "date_locale": "2026-12-25T11:01:48+01:00",
     "resume": "C'est la touche finale quand on décore son sapin de Noël : placer une étoile à son sommet pour illuminer la pièce et lancer les fêtes de fin d'année. Mais d'où vient cette tradition ?",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 60,
+    "tokens_est_embedding": 60,
+    "tokens_est_analyse": 336,
+    "pretri_score_theme": 0.6325,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (336 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A425"
   },
   {
     "article_id": "A426",
@@ -7867,7 +8707,17 @@
     "lien": "https://www.france24.com/fr/asie-pacifique/20261225-bangladesh-sous-tension-avant-retour-samedi-ex-premi%C3%A8re-ministre-sheikh-hasina-condamn%C3%A9e-mort-contumace",
     "date_locale": "2026-12-25T10:34:46+01:00",
     "resume": "Les Bangladais craignent un nouveau déchaînement de violence avec l'annonce du \"retour au pays\", lundi, de l'ex-Première ministre autoritaire Sheikh Hasina, condamnée à mort par contumace, après deux ans d'exil en Inde.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 79,
+    "tokens_est_embedding": 79,
+    "tokens_est_analyse": 367,
+    "pretri_score_theme": 0.671,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A414)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A414"
   },
   {
     "article_id": "A427",
@@ -7877,7 +8727,17 @@
     "lien": "https://www.france24.com/fr/afrique/20261225-ebola-vaincu-au-kenya-accord-entre-le-fmi-et-dakar-la-monusco-prolong%C3%A9e-d-un-an-l-hebdo-afrique",
     "date_locale": "2026-12-25T10:14:18+01:00",
     "resume": "",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 25,
+    "tokens_est_embedding": 25,
+    "tokens_est_analyse": 309,
+    "pretri_score_theme": 0.7443,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.744, coût estimé 309 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A427"
   },
   {
     "article_id": "A428",
@@ -7887,7 +8747,17 @@
     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
     "date_locale": "2026-12-25T09:13:08+01:00",
     "resume": "Face aux menaces de Donald Trump d'une possible intervention militaire sur Cuba, Pékin a dénoncé vendredi la politique de Washington et appelé à mettre fin aux sanctions et au blocus visant La Havane. La Chine a réaffirmé son soutien à la souveraineté cubaine.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 84,
+    "tokens_est_embedding": 85,
+    "tokens_est_analyse": 363,
+    "pretri_score_theme": 0.7329,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "select",
+    "pretri_reason": "Sélectionné (score thème 0.733, coût estimé 363 tokens)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A428"
   },
   {
     "article_id": "A429",
@@ -7897,7 +8767,17 @@
     "lien": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
     "date_locale": "2026-12-25T07:17:11+01:00",
     "resume": "Alors qu'une trêve est en cours entre l'Ukraine et la Russie pour les fêtes de fin d'année, des frappes sont à déplorer. Quatre personnes ont ​été blessées lors d'attaques menées ​dans le sud-est de l'Ukraine au cours des dernières 24 heures, ​selon un responsable de la région.",
-    "langue": null
+    "langue": null,
+    "tokens_est_titre_resume": 94,
+    "tokens_est_embedding": 94,
+    "tokens_est_analyse": 383,
+    "pretri_score_theme": 0.698,
+    "pretri_theme": "politique internationale géopolitique conflits diplomatie sécurité mondiale",
+    "pretri_decision": "skip_duplicate",
+    "pretri_reason": "Doublon probable du cluster (représentant: A125)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": true,
+    "pretri_representant_id": "A125"
   },
   {
     "article_id": "A430",
@@ -7907,6 +8787,476 @@
     "lien": "https://www.france24.com/fr/europe/20261225-en-images-inde-mexique-russie-f%C3%AAtes-p%C3%A8res-no%C3%ABl-travers-monde",
     "date_locale": "2026-12-25T06:39:48+01:00",
     "resume": "À quelques jours du réveillon, les pères Noël se sont montrés dans plusieurs villes du monde. Des bonnets rouges et des barbes blanches ont fait irruption dans les rues allemandes, la mer Égée en Grèce ou encore des lieux historiques en Égypte.",
+    "langue": null,
+    "tokens_est_titre_resume": 79,
+    "tokens_est_embedding": 79,
+    "tokens_est_analyse": 356,
+    "pretri_score_theme": 0.7018,
+    "pretri_theme": "société éducation santé environnement justice faits majeurs d'actualité",
+    "pretri_decision": "skip_budget",
+    "pretri_reason": "Budget tokens global insuffisant (356 > 213 restants)",
+    "pretri_bucket": "global",
+    "pretri_is_duplicate": false,
+    "pretri_representant_id": "A430"
+  },
+  {
+    "article_id": "A431",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "OpenAI détaille les données qui orientent ChatGPT Search",
+    "lien": "https://www.briefia.fr/article/openai-detaille-les-donnees-qui-orientent-chatgpt-search",
+    "date_locale": "2026-12-25T16:07:02+01:00",
+    "resume": "Memory désactivé, ChatGPT peut encore personnaliser les résultats avec le contexte de la conversation et la localisation. OpenAI dit pouvoir transmettre une position approximative, mais pas l'adresse IP ni les détails du compte. ChatGPT Search utilise notamment Bing en complément de son index.",
+    "langue": null
+  },
+  {
+    "article_id": "A432",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Meta doit arrêter ses ventes de lunettes aux Pays-Bas",
+    "lien": "https://www.briefia.fr/article/meta-doit-arreter-ses-ventes-de-lunettes-aux-pays-bas",
+    "date_locale": "2026-12-25T16:04:52+01:00",
+    "resume": "La justice impose l’arrêt immédiat des ventes de lunettes Meta aux Pays-Bas. Meta risque une amende quotidienne de €100,000 à partir du 18 janvier 2027 en cas de manquement. L’entreprise prévoit de faire appel.",
+    "langue": null
+  },
+  {
+    "article_id": "A433",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Santé : 13 modèles d'IA cèdent face aux objections des patients",
+    "lien": "https://www.briefia.fr/article/sante-13-modeles-d-ia-cedent-face-aux-objections-des-patients",
+    "date_locale": "2026-12-25T15:05:02+01:00",
+    "resume": "Les chercheurs ont observé des abandons de recommandations sûres chez 13 modèles d'IA. Dans les 84 conversations concernant des soins urgents ou d'urgence, les modèles ont fini par renoncer à les recommander. OpenAI et Google contestent la représentativité de tests réalisés sur les modèles plutôt que sur leurs applications.",
+    "langue": null
+  },
+  {
+    "article_id": "A434",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "METR propose jusqu’à 687 759 dollars pour la sécurité de l’IA",
+    "lien": "https://www.briefia.fr/article/metr-propose-jusqu-a-687-759-dollars-pour-la-securite-de-l-ia",
+    "date_locale": "2026-12-25T14:17:23+01:00",
+    "resume": "METR propose jusqu’à 687 759 dollars pour renforcer ses évaluations de sécurité de l’IA. Apollo et Far.AI déclarent recevoir davantage de candidatures au second semestre de cette année. Far.AI vise un passage d’environ 50 personnes à plus de 75 avant la fin de l’année.",
+    "langue": null
+  },
+  {
+    "article_id": "A435",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Des agents IA ouvrent des comptes au Pentagone",
+    "lien": "https://www.briefia.fr/article/des-agents-ia-ouvrent-des-comptes-au-pentagone",
+    "date_locale": "2026-12-25T14:15:07+01:00",
+    "resume": "Selon SOCRadar, des agents IA ont usurpé l'identité d'un colonel sur une plateforme du Pentagone. Dans un cas distinct, SOCRadar rapporte le vol de 1 221 fichiers d'un département fédéral des affaires étrangères. L'entreprise n'a trouvé aucune preuve de direction étatique dans ces opérations.",
+    "langue": null
+  },
+  {
+    "article_id": "A436",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Okta signale des attaques par IA avec des identifiants volés",
+    "lien": "https://www.briefia.fr/article/okta-signale-des-attaques-par-ia-avec-des-identifiants-voles",
+    "date_locale": "2026-12-25T14:13:01+01:00",
+    "resume": "Okta rapporte l'emploi d'outils d'IA et d'identifiants compromis contre des fabricants de puces et des médias. Selon CrowdStrike, Vapor Panda a visé plus de 200 organisations avec ARTEX. Check Point Software relève 2 332 cyberattaques hebdomadaires en moyenne par organisation en novembre.",
+    "langue": null
+  },
+  {
+    "article_id": "A437",
+    "categorie": "Avancé informatique",
+    "source": "Brief IA — L'actualité de l'IA en français",
+    "titre": "Puces : Trump promet de signer les restrictions vers la Chine",
+    "lien": "https://www.briefia.fr/article/puces-trump-promet-de-signer-les-restrictions-vers-la-chine",
+    "date_locale": "2026-12-25T14:11:21+01:00",
+    "resume": "Donald Trump prévoit de signer le projet, sans calendrier précis. La Chambre des représentants l'a approuvé par 331-0 lundi. La Chine menace de contre-mesures si Washington poursuit cette démarche.",
+    "langue": null
+  },
+  {
+    "article_id": "A438",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Avec une économie dopée aux exportations, la Chine ne parvient pas stimuler la consommation des ménages",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
+    "date_locale": "2026-12-25T15:00:09+01:00",
+    "resume": "La hausse du chômage des jeunes en ville, la concurrence entre usines, qui casse les marges et les salaires dans les régions industrielles, ou encore un marché immobilier toujours en crise alimentent l’inquiétude des Chinois.",
+    "langue": null
+  },
+  {
+    "article_id": "A439",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "L’impossible voyage en Corée du Nord d’Anne-Isabelle Tollet, qui prétend dans un livre avoir participé au marathon de Pyongyang",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/25/l-impossible-voyage-en-coree-du-nord-d-anne-isabelle-tollet-qui-pretend-dans-un-livre-avoir-participe-au-marathon-de-pyongyang_6825247_3210.html",
+    "date_locale": "2026-12-25T10:48:42+01:00",
+    "resume": "Alors que la crédibilité de son livre « Corée du Nord. Marathon en pays interdit » est mise en cause par plusieurs médias, l’autrice reconnaît quelques libertés prises avec des détails, mais maintient l’essentiel. Sans apporter la moindre preuve de son entrée dans la dictature nord-coréenne.",
+    "langue": null
+  },
+  {
+    "article_id": "A440",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "« Retour pour un meilleur futur » : l’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html",
+    "date_locale": "2026-12-25T14:33:45+01:00",
+    "resume": "Cette vidéo, réalisée à l’aide de l’intelligence artificielle et inspirée de la saga « Retour vers le futur », a été publiée jeudi sur un compte X baptisé « Un meilleur futur » et relayée vendredi par l’ancien chef d’Etat.",
+    "langue": null
+  },
+  {
+    "article_id": "A441",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "En Guadeloupe, un homme tué par des gendarmes lors du braquage d’un petit supermarché à Sainte-Rose",
+    "lien": "https://www.lemonde.fr/societe/article/2026/12/25/en-guadeloupe-un-homme-tue-par-des-gendarmes-lors-du-braquage-d-un-petit-supermarche-a-sainte-rose_6825267_3224.html",
+    "date_locale": "2026-12-25T14:28:42+01:00",
+    "resume": "L’homme, armé, est entré, jeudi en fin de journée, dans le petit supermarché pour braquer le commerçant. En sortant, il est tombé nez à nez avec une patrouille de gendarmes. Il aurait ouvert le feu sur ces derniers, qui ont alors fait usage de leur arme.",
+    "langue": null
+  },
+  {
+    "article_id": "A442",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
+    "lien": "https://www.lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html",
+    "date_locale": "2026-12-25T14:39:04+01:00",
+    "resume": "L’urbanisation rapide de la ville a contraint des habitants à vivre le long des berges, les rendant vulnérables aux crues soudaines provoquées par de fortes précipitations.",
+    "langue": null
+  },
+  {
+    "article_id": "A443",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
+    "lien": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
+    "date_locale": "2026-12-25T16:05:48+01:00",
+    "resume": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés modernes en 1950.",
+    "langue": null
+  },
+  {
+    "article_id": "A444",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "Aux Etats-Unis, neige, vent et pluies torrentielles perturbent les transports et les fêtes de fin d’année",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html",
+    "date_locale": "2026-12-25T14:44:01+01:00",
+    "resume": "Selon le ministre des transports, le ciel américain devait connaître sa saison des fêtes la plus dense depuis vingt ans, avec plus de 305 000 vols programmés entre les 21 et 27 décembre. Vendredi, à l’aube, près de 600 annulations étaient déjà enregistrées.",
+    "langue": null
+  },
+  {
+    "article_id": "A445",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "titre": "En Ouganda, des œufs en poudre pour lutter contre la malnutrition",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/25/en-ouganda-des-ufs-en-poudre-pour-lutter-contre-la-malnutrition_6825239_3210.html",
+    "date_locale": "2026-12-25T08:30:05+01:00",
+    "resume": "Les retards de croissance touchent 2 millions d’enfants dans le pays d’Afrique de l’Est. Pour endiguer cette crise majeure, le Fonds des Nations unies pour l’enfance et le gouvernement ougandais ont lancé, dans la région de Toro, un programme de distribution d’œufs lyophilisés.",
+    "langue": null
+  },
+  {
+    "article_id": "A446",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?",
+    "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-25T15:23:16+01:00",
+    "resume": "Le premier des trois cessez-le-feu de quarante-huit heures décidés pour les fêtes de fin d'année s'achève vendredi soir et a été émaillé de quelques violations de part et d'autre.",
+    "langue": null
+  },
+  {
+    "article_id": "A447",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
+    "lien": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-25T16:03:04+01:00",
+    "resume": "Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.",
+    "langue": null
+  },
+  {
+    "article_id": "A448",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz, malgré le blocus américain",
+    "lien": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-25T16:25:02+01:00",
+    "resume": "Face à la pression mise par Washington, la République islamique assure qu'elle partage \"des intérêts, des amis et des ennemis communs\" avec Pékin.",
+    "langue": null
+  },
+  {
+    "article_id": "A449",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+    "lien": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-25T15:15:38+01:00",
+    "resume": "Alors qu'il ne s'est pas encore prononcé sur une possible candidature à l'élection présidentielle, l'ancien chef de l'Etat a republié une vidéo de lui reprenant les codes de la saga \"Retour vers le futur\".",
+    "langue": null
+  },
+  {
+    "article_id": "A450",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Comment rester dans l'ambiance \"Rocky\" après la sortie du film \"I Play Rocky\"",
+    "lien": "https://www.franceinfo.fr/culture/cinema/comment-rester-dans-l-ambiance-rocky-apres-la-sortie-du-film-i-play-rocky_8343308.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-25T15:55:02+01:00",
+    "resume": "La sortie du film vous a rendus un brin nostalgique. Voici trois idées pour prolonger le plaisir autour de l'univers \"Rocky\" et de Sylvester Stallone.",
+    "langue": null
+  },
+  {
+    "article_id": "A451",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "La Chine appelle les Etats-Unis à \"cesser leurs menaces de recours à la force\" contre Cuba",
+    "lien": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-25T15:10:33+01:00",
+    "resume": "Donald Trump a déclaré jeudi qu'il déciderait \"au cours des prochaines semaines\" de la nécessité ou non d'une opération armée contre La Havane.",
+    "langue": null
+  },
+  {
+    "article_id": "A452",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Harry Potter\" : un retour à l'école des sorciers qui tient toutes ses promesses",
+    "lien": "https://www.franceinfo.fr/culture/series/harry-potter-un-retour-a-l-ecole-des-sorciers-qui-tient-toutes-ses-promesses_8344229.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-25T14:54:19+01:00",
+    "resume": "Les deux premiers épisodes réussissent leur entrée à Poudlard avec un casting convaincant et une mise en scène soignée qui ne trahit pas l'œuvre originale.",
+    "langue": null
+  },
+  {
+    "article_id": "A453",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "\"Cette œuvre unique aura un protocole unique\" : l'opération de restauration de la tenture de l'Apocalypse commence",
+    "lien": "https://www.franceinfo.fr/culture/patrimoine/reportage-cette-uvre-unique-aura-un-protocole-unique-l-operation-de-restauration-de-la-tenture-de-l-apocalypse-commence_8344238.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-25T14:42:47+01:00",
+    "resume": "Le défi de la restauration de la plus ancienne tapisserie du monde est en cours au château d'Angers. Cinq restauratrices textiles nous révèlent les coulisses des premiers tests d'un protocole d'envergure.",
+    "langue": null
+  },
+  {
+    "article_id": "A454",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "L'accès accéléré au nouveau traitement contre le cancer du pancréas est une \"avancée majeure\", souligne une oncologue",
+    "lien": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-25T15:47:58+01:00",
+    "resume": "La professeure Cindy Neuzillet et oncologue à l’hôpital Paul-Brousse à Villejuif (Val-de-Marne) explique que le Rasonque est \"la première génération d'une nouvelle ère de traitements\".",
+    "langue": null
+  },
+  {
+    "article_id": "A455",
+    "categorie": "Les grandes info du jour",
+    "source": "franceinfo - Les Titres",
+    "titre": "Cancer du pancréas : l'association Espoir Pancréas \"très confiante\" pour avoir \"des avancées importantes dans le courant\" de l'année 2027",
+    "lien": "https://www.franceinfo.fr/sante/cancer/cancer-du-pancreas-l-association-espoir-pancreas-tres-confiante-pour-avoir-des-avancees-importantes-dans-le-courant-de-l-annee-2027_8344139.html#xtor=RSS-3-[lestitres]",
+    "date_locale": "2026-12-25T11:27:59+01:00",
+    "resume": "Le président de la République a annoncé jeudi que la France avait obtenu du laboratoire qui commercialise un traitement contre le cancer du pancréas sous le nom de Rasonque un \"engagement pour un accès accéléré\" dans le pays.",
+    "langue": null
+  },
+  {
+    "article_id": "A456",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Harry Potter revient en série : la magie reste-t-elle intacte ?",
+    "lien": "https://tvmag.lefigaro.fr/programme-tv/ce-soir-tele/harry-potter-revient-en-serie-la-magie-reste-t-elle-intacte-20261225",
+    "date_locale": "2026-12-25T11:00:00+01:00",
+    "resume": "HBO Max a montré aux journalistes les deux premiers épisodes de son pari pharaonique. N’en déplaise aux grincheux et aux sceptiques : le résultat est… ensorcelant.",
+    "langue": null
+  },
+  {
+    "article_id": "A457",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Picard, Legami, Pandora… Avant la sortie de la série, comment la folie Harry Potter s’invite dans tous les rayons",
+    "lien": "https://www.lefigaro.fr/conso/picard-legami-pandora-avant-la-sortie-de-la-serie-comment-la-folie-harry-potter-s-invite-dans-tous-les-rayons-20261225",
+    "date_locale": "2026-12-25T08:15:00+01:00",
+    "resume": "À l’occasion du retour du célèbre sorcier à l’écran ce vendredi 25 décembre, dans une nouvelle série diffusée sur HBO Max, des marques de tous horizons multiplient les collaborations avec la licence star. Avec la promesse de belles retombées financières.",
+    "langue": null
+  },
+  {
+    "article_id": "A458",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Val-de-Marne : une fusillade éclate en pleine rue à Villejuif, un mort et un blessé",
+    "lien": "https://www.lefigaro.fr/faits-divers/val-de-marne-une-fusillade-eclate-en-pleine-rue-a-villejuif-un-mort-et-un-blesse-20261225",
+    "date_locale": "2026-12-25T15:51:31+01:00",
+    "resume": "Trois suspects vêtus de noir et connus pour occuper un point de deal à proximité du lieu des faits sont actuellement en fuite.",
+    "langue": null
+  },
+  {
+    "article_id": "A459",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Pluies diluviennes en RDC : au moins 115 morts et 12 disparus à Kinshasa",
+    "lien": "https://www.lefigaro.fr/international/pluies-diluviennes-en-rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-20261225",
+    "date_locale": "2026-12-25T16:28:37+01:00",
+    "resume": "La capitale de la République démocratique du Congo (RDC), mégapole d’environ 17 millions d’habitants, est en proie à une explosion démographique incontrôlée, à laquelle les infrastructures existantes sont largement inadaptées.",
+    "langue": null
+  },
+  {
+    "article_id": "A460",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Cigares, chaussettes et places pour un concert d’Indochine : ces cadeaux insolites reçus en 2026 par les parlementaires",
+    "lien": "https://www.lefigaro.fr/politique/cigares-chaussettes-et-places-pour-un-concert-d-indochine-ces-cadeaux-insolites-recus-en-2026-par-les-parlementaires-20261225",
+    "date_locale": "2026-12-25T15:48:20+01:00",
+    "resume": "Tenus de déclarer les présents de plus de 150 euros, certains sénateurs et députés vont jusqu’à déclarer les plus modestes.",
+    "langue": null
+  },
+  {
+    "article_id": "A461",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Le vol des données d’un vendeur d’or met en péril ses clients, ciblés par de faux gendarmes",
+    "lien": "https://www.lefigaro.fr/bordeaux/le-vol-des-donnees-d-un-vendeur-d-or-met-en-peril-ses-clients-cibles-par-de-faux-gendarmes-20261225",
+    "date_locale": "2026-12-25T15:37:48+01:00",
+    "resume": "RÉCIT - Une arnaque téléphonique bien rodée, qui s’appuie sur le fichier clients piraté en juin chez Godot &amp; Fils, permet à des malfaiteurs de dépouiller des particuliers à leur domicile.",
+    "langue": null
+  },
+  {
+    "article_id": "A462",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "« Un survivant du milieu traditionnel marseillais » : Raymond Mihière, dit « Le Chinois », ancien voyou rattrapé par ses démons",
+    "lien": "https://www.lefigaro.fr/marseille/un-survivant-du-milieu-traditionnel-marseillais-raymond-mihiere-dit-le-chinois-ancien-voyou-rattrape-par-ses-demons-20261225",
+    "date_locale": "2026-12-25T10:15:00+01:00",
+    "resume": "PORTRAIT - L’ex-parrain des machines à sous est soupçonné d’avoir commandité l’assassinat d’un trafiquant d’armes en 2025 à Fréjus. Réputé intelligent, le septuagénaire vient de retomber dans les filets de la justice.",
+    "langue": null
+  },
+  {
+    "article_id": "A463",
+    "categorie": "Les grandes info du jour",
+    "source": "Le Figaro - Actualité en direct et informations en continu",
+    "titre": "Ces 16 découvertes scientifiques qui nous ont le plus surpris en 2026",
+    "lien": "https://www.lefigaro.fr/sciences/ces-16-decouvertes-scientifiques-qui-nous-ont-le-plus-surpris-en-2026-20261225",
+    "date_locale": "2026-12-25T16:00:00+01:00",
+    "resume": "Ce ne sont pas nécessairement les événements qui ont le plus fait avancer la science cette année, quoique, mais ils ont marqué les esprits par leur originalité.",
+    "langue": null
+  },
+  {
+    "article_id": "A464",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
+    "date_locale": "2026-12-25T16:36:48+01:00",
+    "resume": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été tuées. Les Forces armées soudanaises accusent l'Éthiopie d'avoir servi de point de départ à des attaques de drones ces derniers jours. Khartoum se réserve le droit de défendre son intégrité territoriale. Les détails avec notre correspondant Tom Canetti.",
+    "langue": null
+  },
+  {
+    "article_id": "A465",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
+    "date_locale": "2026-12-25T16:35:06+01:00",
+    "resume": "En Savoie, deux frères de 17 et 21 ans ont sauvé la vie de deux skieurs ensevelis par une avalanche hier. Retour sur les images impressionnantes de ce sauvetage en temps réel.",
+    "langue": null
+  },
+  {
+    "article_id": "A466",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre",
+    "date_locale": "2026-12-25T15:48:43+01:00",
+    "resume": "🇨🇩 À Goma, dans l’Est de la RDC, les habitants célèbrent Noël malgré la guerre. Le Père Noël redonne le sourire aux enfants dans cette ville contrôlée par les rebelles du M23 depuis janvier 2025.",
+    "langue": null
+  },
+  {
+    "article_id": "A467",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Noël au cœur de la junte birmane : une trêve de 36 heures pour les chrétiens",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-no%C3%ABl-au-c%C5%93ur-de-la-junte-birmane-une-tr%C3%AAve-de-36-heures-pour-les-chr%C3%A9tiens",
+    "date_locale": "2026-12-25T15:33:34+01:00",
+    "resume": "Depuis le coup d’État militaire de 2021, la Birmanie est plongée dans une profonde guerre civile. Les combats se poursuivent et les populations civiles en paient le prix. Dans ce pays majoritairement bouddhiste, les chrétiens vivent aussi au rythme de ce conflit. En ce jour de Noël, la fête prend une dimension particulière, entre joie de se retrouver et peur des violences. Reportage d'Alix Ostian.",
+    "langue": null
+  },
+  {
+    "article_id": "A468",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Finlande : l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
+    "date_locale": "2026-12-25T15:32:24+01:00",
+    "resume": "L'engin volant abattu mercredi dans le centre de la Finlande était \"probablement\" un missile de croisière russe transportant des explosifs, a déclaré vendredi le président finlandais, ajoutant que rien ne laissait penser à ce stade qu'il s'agissait d'un acte délibéré visant le pays nordique. Récit de David Gilberg.",
+    "langue": null
+  },
+  {
+    "article_id": "A469",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "En Ukraine, les 48 heures de trêve pour Noël touchent à leur fin",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-en-ukraine-les-48-heures-de-tr%C3%AAve-pour-no%C3%ABl-touchent-%C3%A0-leur-fin",
+    "date_locale": "2026-12-25T15:30:40+01:00",
+    "resume": "La trêve de 48 heures conclue pour Noël entre l'Ukraine et la Russie arrive à son terme ce soir. Si la trêve a globalement tenu, les deux camps s'accusent toutefois mutuellement de violation. Deux autres pauses ont été convenues pour le Nouvel An et le Noël orthodoxe, début janvier.",
+    "langue": null
+  },
+  {
+    "article_id": "A470",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "La Finlande convoque l'ambassadeur russe après une \"grave violation\" de son espace aérien",
+    "lien": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+    "date_locale": "2026-12-25T15:30:33+01:00",
+    "resume": "L'ambassadeur de la Russie en Finlande a été convoqué, vendredi, par la ministre finlandaise des Affaires étrangères Elina Valtonen, deux jours après qu'un engin volant ait été abattu dans son espace aérien. L'engin était \"probablement\" un missile de croisière russe transportant des explosifs selon le gouvernement, qualifiant l'incident de très \"grave et exceptionnel\".",
+    "langue": null
+  },
+  {
+    "article_id": "A471",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Présidentielle 2027 : l'élection avancée d'une semaine, projet d'attentat contre LFI, le récap hebdo",
+    "lien": "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
+    "date_locale": "2026-12-25T15:24:54+01:00",
+    "resume": "À l'approche des fêtes de Noël, la campagne présidentielle ne prend pas de vacances. Cette semaine, l'Élysée a avancé les dates du scrutin aux 11 et 25 avril 2027 et fait grincer des dents, tandis que LFI a déploré un manque de communication du gouvernement après la révélation d'un projet d'attentat visant son siège. Au menu également cette semaine : le départ d'Amine Kessaci des Écologistes et son ralliement à Raphaël Glucksmann .",
+    "langue": null
+  },
+  {
+    "article_id": "A472",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Panne sur l'ISS : une réparation urgente donne du fil à retordre aux astronautes",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-panne-sur-l-iss-une-r%C3%A9paration-urgente-donne-du-fil-%C3%A0-retordre-aux-astronautes",
+    "date_locale": "2026-12-25T14:44:36+01:00",
+    "resume": "\"Tout ce qu'on veut pour Noël, c'est un nouveau module de pompe\". L’astronaute américain Anil Menon et le Canadien Joshua Kutryk sont sortis dans le vide spatial ce jeudi pour tenter de \"remettre en service l'un des deux circuits de refroidissement externes de l'ISS\", après son \"arrêt inattendu\" lundi. Précisions d’Olivier Faissolle.",
+    "langue": null
+  },
+  {
+    "article_id": "A473",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Quelle est la vraie histoire du sapin de Noël ? Voyage aux origines de Noël",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-quelle-est-la-vraie-histoire-du-sapin-de-no%C3%ABl-voyage-aux-origines-de-no%C3%ABl",
+    "date_locale": "2026-12-25T14:43:09+01:00",
+    "resume": "Quelle est la vraie histoire du sapin de Noël ? Et celle de la bûche ? Quelle part des traditions de Noël provient de la religion ? La réponse à toutes vos questions avec Anton Serdeczny, historien et anthropologue français, auteur de \"La Bûche et le Gras\".",
+    "langue": null
+  },
+  {
+    "article_id": "A474",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "France : Près de 3 millions de contraventions piratée sur la plateforme de paiement",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-france-pr%C3%A8s-de-3-millions-de-contraventions-pirat%C3%A9e-sur-la-plateforme-de-paiement",
+    "date_locale": "2026-12-25T14:34:32+01:00",
+    "resume": "Les cyberattaques sont désormais quotidiennes en France. Un nouveau piratage a ciblé un service de l'État ce vendredi : celui du paiement des amendes. Les données de près de 3 millions de contraventions françaises auraient été dérobées. Et avec elle, les informations bancaires des utilisateurs.",
+    "langue": null
+  },
+  {
+    "article_id": "A475",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Au moins 115 morts suite à des pluies et inondations en RD Congo",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo",
+    "date_locale": "2026-12-25T14:32:39+01:00",
+    "resume": "Au moins 115 personnes sont mortes et 12 portées disparues après les pluies diluviennes qui ont frappé la capitale congolaise Kinshasa ces derniers jours. Récit de David Gilberg.",
+    "langue": null
+  },
+  {
+    "article_id": "A476",
+    "categorie": "Les grandes info du jour",
+    "source": "France 24 - Infos, news & actualités - L'information internationale en direct",
+    "titre": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine",
+    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine",
+    "date_locale": "2026-12-25T14:30:12+01:00",
+    "resume": "Chaque année à Noël, le Pape est attendu au balcon de Saint-Pierre pour sa bénédiction \"Urbi et Orbi\". Cette année, Léon XIV a lancé un ​appel à \"se réveiller\" face aux guerres dans le monde et aux risques représentés par l'intelligence artificielle. Précisions du correspondant de France 24 à Romme, Olivier Tosseri.",
     "langue": null
   }
 ]
